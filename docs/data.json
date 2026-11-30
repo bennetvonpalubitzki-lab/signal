@@ -1,9 +1,9 @@
 {
- "stand": "2026-11-29T22:20",
- "lauf": "2026112922",
+ "stand": "2026-11-30T15:57",
+ "lauf": "2026113015",
  "synthese": {
-  "kern": "Regulatorische und arbeitsmarktpolitische Spannungen in Deutschland belasten Industrie, doch der Markt unterschätzt das Risiko für Risikoappetit.",
-  "erlaeuterung": "Tarifstreit bei VW, Tesla‑Standortbewertung und Energie‑EEG‑Debatte verdeutlichen wachsende politische Unsicherheit. Diese Unsicherheit drückt die globale Risikoappetit‑Bewertung, während Liquidität und Zinsdruck kaum reagieren."
+  "kern": "Alle Meldungen zeigen, dass trotz steigender Zinsdruck‑ und Risiko‑Werte die Märkte die drohende Politik‑Entspannung in China übersehen.",
+  "erlaeuterung": "Während die EZB und US-Notenbanken weiterhin hohen Zinsdruck signalisieren, deuten chinesische Banken‑ und Marktbewegungen auf mögliche Zinssenkungen hin. Der Markt fokussiert sich auf einzelne Ereignisse wie KI‑Aktien oder Tarifstreit, vernachlässigt jedoch das globale Ungleichgewicht zwischen Geldpolitik und Risikoappetit."
  },
  "regime": [
   {
@@ -26,8 +26,8 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 84,
-     "delta": 4
+     "wert": 85,
+     "delta": 5
     }
    }
   },
@@ -36,23 +36,23 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 66,
-     "delta": 0
+     "wert": 67,
+     "delta": 10
     },
     "eur": {
-     "wert": 76,
+     "wert": 74,
      "delta": -2
     }
    },
-   "differenz": 10
+   "differenz": 7
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 11,
-     "delta": 7
+     "wert": 12,
+     "delta": 5
     }
    }
   },
@@ -77,12 +77,64 @@
    "spuren": {
     "glob": {
      "wert": 76,
-     "delta": 1
+     "delta": 0
     }
    }
   }
  ],
  "cluster": [
+  {
+   "id": "26104484",
+   "titel": "Verbraucherpreise: Kaum noch Zweifel an einer Leitzinserhöhung der EZB – trotz sinkender Inflation",
+   "anriss": "In Deutschland und mehreren Euro-Ländern fällt die Inflation im November, teils stärker als erwartet. Die EZB dürfte das aber kaum von ihren Absichten zum Zinskurs abhalten.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 7,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kaum-noch-zweifel-an-leitzinserhoehung-trotz-sinkender-inflation/100271251.html",
+    "https://www.handelsblatt.com/finanzen/geldpolitik/italien-inflation-bleibt-auf-hoechstem-stand-seit-drei-jahren/100273735.html",
+    "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html",
+    "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html",
+    "https://www.spiegel.de/wirtschaft/statistisches-bundesamt-inflationsrate-sinkt-im-november-dank-tankrabatt-auf-2-6-prozent-a-3a828485-5924-442a-8b8d-e64b0eacd49b#ref=rss"
+   ],
+   "punkte": 28,
+   "text": "Im November sinkt die Inflation in Deutschland und mehreren Euro‑Ländern stärker als erwartet, doch die EZB bleibt bei ihrer Absicht, den Leitzins zu erhöhen. Die Erwartung einer Zinserhöhung belastet Euro‑Bond‑Märkte, während Banken von höheren Zinsen profitieren könnten.",
+   "positiv": [
+    "Banken"
+   ],
+   "negativ": [
+    "Euro‑Zone Anleihen"
+   ]
+  },
+  {
+   "id": "9c405067",
+   "titel": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+   "anriss": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 221 # Comments: 60",
+   "region": "global",
+   "quellen": [
+    "Hacker News Top"
+   ],
+   "anzahl": 14,
+   "links": [
+    "https://weights-as-code.pages.dev/",
+    "https://github.com/QuixiAI/nvdriver",
+    "https://rtfeldman.com/roc-0.1.0",
+    "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+    "https://cyrusjavan.com/posts/solving-with-uniqueness/"
+   ],
+   "punkte": 16,
+   "text": "Ein neues LLM‑Projekt nutzt Gemini 4, um 97 % der Modellgewichte als Quellcode zu speichern, was die Transparenz und Reproduzierbarkeit von KI‑Modellen erhöht. Die Innovation könnte die Nachfrage nach KI‑Software und -Hardware stärken, ohne klare Risiken zu erzeugen.",
+   "positiv": [
+    "KI‑Software",
+    "KI‑Hardware"
+   ],
+   "negativ": []
+  },
   {
    "id": "52b48cb6",
    "titel": "VW: Ministerpräsident Olaf Lies attackiert Volkswagen im Tarifstreit",
@@ -96,164 +148,157 @@
    "anzahl": 3,
    "links": [
     "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-umweltminister-schneider-plaediert-fuer-umbau-des-rheins-faz-200452404.html",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-raffinerie-konzern-dangote-legt-groessten-boersengang-afrikas-hin-faz-200452404.html",
     "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-ministerpraesident-olaf-lies-kritisiert-umgang-im-tarifstreit-a-693a44e4-4205-4275-ad38-ea09cd87eee1#ref=rss"
    ],
    "punkte": 12,
-   "text": "Ministerpräsident Olaf Lies kritisiert Volkswagen im laufenden Tarifstreit; Niedersachsen hält ein Fünftel der Stimmrechte und kann damit politischen Druck ausüben. Die Äußerungen erhöhen das Risiko von höheren Lohnkosten und potenziellen Produktionsverzögerungen bei VW.",
+   "text": "Der niedersächsische Ministerpräsident Olaf Lies kritisiert Volkswagen im laufenden Tarifstreit, wobei Niedersachsen ein Fünftel der Stimmrechte bei VW hält. Die politische Belastung könnte den Volkswagen‑Kurs und die gesamte Automobilbranche kurzfristig belasten.",
    "positiv": [],
    "negativ": [
-    "Volkswagen (↓)"
+    "Volkswagen‑Aktie",
+    "Automobilbranche"
    ]
   },
   {
-   "id": "eb00a61d",
-   "titel": "Werkleiter von Tesla im Interview: „Deutschland ist ein guter Produktionsstandort“",
-   "anriss": "Tesla will in Grünheide schon 2029 vollautonome Fahrzeuge bauen. Was macht Werkleiter André Thierig, wenn es bis dahin noch keine Zulassung gibt?",
+   "id": "80328a6a",
+   "titel": "Wall Street: Anleger kaufen KI-Aktien zurück – Anthropic legt zu",
+   "anriss": "Nach dem Ausverkauf der vergangenen Wochen greifen Investoren bei Künstlicher Intelligenz wieder zu. Allerdings könnte der Optimismus wieder von kurzer Dauer sein – wegen Nvidia-Chef Huang.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
-    "heise"
+    "Handelsblatt Finanzen"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/was-macht-der-tesla-werkleiter-andre-thierig-wenn-autonome-fahrzeuge-keine-zulassung-bekommen-accg-201711989.html",
-    "https://www.heise.de/news/Autonome-Shuttles-und-Rufbusse-Brandenburg-und-Hessen-testen-fahrerloses-Fahren-11541806.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "https://www.heise.de/news/Tesla-Werksleiter-zuversichtlich-bei-EU-Freigabe-fuer-autonomes-Fahren-11541760.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-anleger-kaufen-ki-aktien-zurueck-anthropic-legt-zu/100273765.html",
+    "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-der-optimismus-der-anleger-steigt-schneller-als-die-kurse/100273655.html",
+    "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-so-blicken-experten-auf-die-maerkte-im-naechsten-jahr/100272278.html"
    ],
-   "punkte": 10,
-   "text": "Der Werkleiter von Tesla betont, dass Deutschland ein attraktiver Produktionsstandort bleibt und plant, in Grünheide ab 2029 vollautonome Fahrzeuge zu fertigen. Die Aussage stärkt die Wahrnehmung von Tesla als Wachstumsunternehmen, könnte aber den Wettbewerb für etablierte deutsche Automobilhersteller verschärfen.",
+   "punkte": 11,
+   "text": "Nach einem Ausverkauf kehren Anleger zu KI‑Aktien zurück, wobei Anthropic eine neue Finanzierungsrunde abschließt. Der Optimismus könnte KI‑Aktien beflügeln, doch Bedenken wegen einer möglichen Überbewertung von Nvidia bleiben bestehen.",
    "positiv": [
-    "Tesla (↑)",
-    "Deutsche autonome Fahrzeugbranche (↑)"
+    "KI‑Aktien"
    ],
    "negativ": [
-    "Traditionelle deutsche Automobilhersteller (↓)"
+    "Nvidia"
    ]
   },
   {
-   "id": "4231689b",
-   "titel": "Why I can't sell you a €1 email inbox",
-   "anriss": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 511 # Comments: 253",
-   "region": "global",
+   "id": "5acd83b4",
+   "titel": "Berlin: Koalition einigt sich bei EEG-Novelle und Netzpaket",
+   "anriss": "»Gerade noch rechtzeitig«: Union und SPD haben sich auf Vorschläge zur sogenannten EEG-Novelle und zum Netzpaket verständigt. Über beide Gesetzentwürfe war länger gestritten worden.",
+   "region": "dach",
    "quellen": [
-    "Hacker News Top"
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft"
    ],
-   "anzahl": 7,
+   "anzahl": 3,
    "links": [
-    "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-    "https://bencane.com/posts/2026-11-25-failover-often/",
-    "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-    "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-    "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+    "https://www.spiegel.de/wirtschaft/berlin-koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/gelehrtenstreit-zur-energiewende-oekonomen-gegen-ingenieure-im-eeg-streit-201730629.html",
+    "https://www.faz.net/aktuell/wirtschaft/koalition-einigt-sich-auf-eeg-reform-201731398.html"
    ],
-   "punkte": 9,
-   "text": "Der Artikel diskutiert die Unmöglichkeit, ein €1‑E‑Mail‑Postfach zu verkaufen, und verweist auf eine Hacker‑News‑Diskussion. Es gibt keine erkennbaren direkten Auswirkungen auf börsennotierte Unternehmen oder Branchen.",
+   "punkte": 10,
+   "text": "»Gerade noch rechtzeitig«: Union und SPD haben sich auf Vorschläge zur sogenannten EEG-Novelle und zum Netzpaket verständigt. Über beide Gesetzentwürfe war länger gestritten worden.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "b18f30f6",
-   "titel": "Streit um neues EEG: Versorgungssicherheit ist mit Biogas günstiger als mit Erdgas",
-   "anriss": "26 Ökonomen warnten in der F.A.Z. vor mehr als 50 Milliarden Euro Mehrkosten durch die Biogasförderung. Ihre Rechnung beruht auf Strompreisen, die es derzeit nicht gibt. Eine Gegenrechnung.",
+   "id": "cf69a3ff",
+   "titel": "Lebensversicherung: Allianz erhöht Verzinsung auf bis zu 4,1 Prozent",
+   "anriss": "Im Jahr 2027 profitieren viele Lebensversicherungskunden von steigenden Verzinsungen – auch die des Marktführers Allianz. Gleichzeitig stehen die Anbieter vor einer Herausforderung.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft"
-   ],
-   "anzahl": 1,
-   "links": [
-    "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/streit-um-eeg-novelle-versorgungssicherheit-ist-mit-biogas-guenstiger-als-mit-erdgas-201720039.html"
-   ],
-   "punkte": 8,
-   "text": "Im Streit um das neue EEG wird argumentiert, dass Biogas für die Versorgungssicherheit günstiger sei als Erdgas, während 26 Ökonomen vor über 50 Mrd. € Mehrkosten durch Biogasförderung warnen. Die Gegenrechnungen beruhen auf hypothetischen Strompreisen, sodass die tatsächlichen Effekte unklar bleiben.",
-   "positiv": [
-    "Biogas‑Sektor (↑)"
-   ],
-   "negativ": [
-    "Staatliche Finanzbelastung durch Biogas‑Subventionen (↓)",
-    "Erdgas‑Preis‑Entwicklung (↑)"
-   ]
-  },
-  {
-   "id": "0c72a7c5",
-   "titel": "500 Jahre Firmengeschichte: So alt wie die Mona Lisa",
-   "anriss": "Christoph Kolumbus hatte gerade Amerika entdeckt, als die beiden ältesten industriellen Familienunternehmen Deutschlands gegründet wurden. Coatinc und Prym bestehen durch alle Epochen-, Zeit- und Technikwenden hindurch.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
+    "Handelsblatt Finanzen",
     "manager magazin"
    ],
    "anzahl": 2,
    "links": [
-    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/so-alt-wie-die-mona-lisa-wie-bestehen-diese-deutschen-familienunternehmen-accg-201694256.html",
-    "https://www.manager-magazin.de/unternehmen/industrie/mittelstand-wie-familienunternehmen-prym-zur-industrieholding-geformt-wird-a-5234f15b-9ab8-4a23-93b8-7084dd38f34f#ref=rss"
+    "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/lebensversicherung-allianz-erhoeht-verzinsung-auf-bis-zu-41-prozent/100269177.html",
+    "https://www.manager-magazin.de/finanzen/versicherungen/allianz-lebensversicherung-erhoeht-zinsen-auf-bis-zu-4-1-prozent-a-7d14def3-12e1-4198-9004-8f315f1605a0#ref=rss"
    ],
-   "punkte": 8,
-   "text": "Christoph Kolumbus hatte gerade Amerika entdeckt, als die beiden ältesten industriellen Familienunternehmen Deutschlands gegründet wurden. Coatinc und Prym bestehen durch alle Epochen-, Zeit- und Technikwenden hindurch.",
+   "punkte": 9,
+   "text": "Im Jahr 2027 profitieren viele Lebensversicherungskunden von steigenden Verzinsungen – auch die des Marktführers Allianz. Gleichzeitig stehen die Anbieter vor einer Herausforderung.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "ed92e926",
-   "titel": "Statt Tankrabatt: Spritpreisdeckel soll ab 4. Januar gelten",
-   "anriss": "Die Preisgrenze soll schon zu Jahresbeginn greifen und könnte länger dauern. Die Mineralölwirtschaft warnt vor Engpässen. Der SPD dürften die zugestandenen Margen aber noch immer zu hoch sein.",
+   "id": "e12ba580",
+   "titel": "Ökonomen kritisieren Schweitzers Rentenkonzept",
+   "anriss": "In der vergangenen Woche hat Bundesarbeitsminister Alexander Schweitzer ein Rentenkonzept vorgestellt. In der Bewertung dessen sind sich viele Ökonomen einig: Die Reformen gehen nicht weit genug.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft"
+   ],
+   "anzahl": 2,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html",
+    "https://www.spiegel.de/wirtschaft/arbeitsminister-alexander-schweitzer-oekonomen-zerpfluecken-rentenkonzept-a-45fd9307-bce7-4ca3-83a2-de8c16315925#ref=rss"
+   ],
+   "punkte": 8,
+   "text": "In der vergangenen Woche hat Bundesarbeitsminister Alexander Schweitzer ein Rentenkonzept vorgestellt. In der Bewertung dessen sind sich viele Ökonomen einig: Die Reformen gehen nicht weit genug.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "cf6a95c5",
+   "titel": "Beschwerden auf Instagram und Facebook sollen einfacher werden",
+   "anriss": "Auf Instagram und Facebook soll es künftig leichter werden, Beiträge wie Morddrohungen oder Fälschungen zu melden. Statt zwanzig Klicks sollen bald nur noch zwei nötig sein, wie Meta ankündigte.",
+   "region": "dach",
+   "quellen": [
+    "Tagesschau Wirtschaft",
     "heise"
    ],
    "anzahl": 2,
    "links": [
-    "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/nach-tankrabatt-spritpreisdeckel-nimmt-gestalt-an-accg-201726134.html",
-    "https://www.heise.de/news/Spritpreisdeckel-Entwurf-geht-in-Regierungsabstimmung-11541560.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.tagesschau.de/wirtschaft/digitales/instagram-facebook-aenderungen-strafe-eu-100.html",
+    "https://www.heise.de/news/Aenderungen-bei-Instagram-und-Facebook-EU-Strafe-drohte-11542719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
    "punkte": 8,
-   "text": "Die Preisgrenze soll schon zu Jahresbeginn greifen und könnte länger dauern. Die Mineralölwirtschaft warnt vor Engpässen. Der SPD dürften die zugestandenen Margen aber noch immer zu hoch sein.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "ab5c1bf1",
-   "titel": "Top 10: Der beste Fitness-Tracker im Test – günstige Pulsuhren ab 30 Euro",
-   "anriss": "Wer Puls, Schlaf und Schritte erfassen will, benötigt keine teure Sportuhr. Wir zeigen die besten Fitness-Tracker im Test – mit und ohne GPS, schon ab 30 Euro.",
-   "region": "global",
-   "quellen": [
-    "heise"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-fitness-tracker-im-test-guenstige-pulsuhren-ab-30-euro/nh3k090?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-mini-pc-mit-windows-11-ueber-80-modelle-im-test/6cybv8w?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "https://www.heise.de/bestenlisten/testbericht/google-fitbit-edge-im-test-fitness-tracker-mit-ekg-und-google-maps/3jds70d?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-   ],
-   "punkte": 8,
-   "text": "Wer Puls, Schlaf und Schritte erfassen will, benötigt keine teure Sportuhr. Wir zeigen die besten Fitness-Tracker im Test – mit und ohne GPS, schon ab 30 Euro.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "f3e71a68",
-   "titel": "Umweltpolitik: Wege aus dem Klimatrotz",
-   "anriss": "Die Konferenz von Antalya ist gescheitert. Jetzt beginnt die Suche nach einer Klimapolitik, die weniger Widerstand auslöst. Erste Erfolge gibt es schon.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft"
-   ],
-   "anzahl": 2,
-   "links": [
-    "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/klimakonferenz-in-antalya-gescheitert-wie-geht-es-weiter-201716739.html",
-    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/cop31-gescheitert-rwe-haelt-an-erneuerbaren-fest-setzt-in-den-usa-auf-gas-201715256.html"
-   ],
-   "punkte": 6,
-   "text": "Die Konferenz von Antalya ist gescheitert. Jetzt beginnt die Suche nach einer Klimapolitik, die weniger Widerstand auslöst. Erste Erfolge gibt es schon.",
+   "text": "Auf Instagram und Facebook soll es künftig leichter werden, Beiträge wie Morddrohungen oder Fälschungen zu melden. Statt zwanzig Klicks sollen bald nur noch zwei nötig sein, wie Meta ankündigte.",
    "positiv": [],
    "negativ": []
   }
  ],
- "ketten": [],
+ "ketten": [
+  {
+   "ausloeser": "EZB erhöht Leitzins um 25 Basispunkte beim nächsten geldpolitischen Treffen",
+   "direkt": "Kurzfristige Zinssteigerung führt zu stärkerem Euro und höheren Renditen bei kurzfristigen Staatsanleihen",
+   "zweite": "Kreditkosten für Unternehmen steigen, Immobilienfinanzierungen werden teurer, Gewinnmargen im zyklischen Sektor sinken",
+   "dritte": "Rückgang der Kurse von europäischen Immobilien‑REITs und Unternehmensanleihen, gleichzeitig Zuwachs bei Geldmarkt‑ und kurzlaufenden Staatsanleihen",
+   "positiv": [
+    "Euro‑Staatsanleihen mit kurzer Laufzeit (z. B. DE10Y, FR10Y)",
+    "Geldmarkt‑Fonds (z. B. iShares € Short‑Term Corporate Bond UCITS ETF)",
+    "Großbanken mit hoher Zinsmarge (z. B. Deutsche Bank, BNP Paribas)"
+   ],
+   "negativ": [
+    "Europäische Immobilien‑REITs (z. B. Vonovia, Covivio)",
+    "Unternehmensanleihen mit mittlerer Laufzeit im Euroraum",
+    "Zyklische Aktien, insbesondere Automobilhersteller (z. B. Volkswagen, Renault)"
+   ],
+   "konfidenz": "hoch"
+  },
+  {
+   "ausloeser": "Volkswagen schließt Tarifverhandlungen mit einer Lohnsteigerung von 5 % für die Beschäftigten",
+   "direkt": "Erhöhte Lohnkosten erhöhen die Produktionskosten von VW um mehrere hundert Millionen Euro jährlich",
+   "zweite": "VW muss entweder die Fahrzeugpreise anheben oder die Marge reduzieren; beides kann zu einem leichten Absatzrückgang führen",
+   "dritte": "Zulieferer, die stark von VW abhängig sind, sehen sinkende Auftragsvolumina; gleichzeitig steigt die Nachfrage nach Automatisierungslösungen, um Lohnkosten zu kompensieren",
+   "positiv": [
+    "Zulieferer von Automatisierungstechnik (z. B. Siemens, KUKA)",
+    "Software‑ und Datenanalyse‑Anbieter im Automobilsektor (z. B. SAP, Dassault Systèmes)",
+    "Unternehmen im Bereich Energieeffizienz, die Kostensenkungsprojekte unterstützen"
+   ],
+   "negativ": [
+    "Volkswagen-Aktie (VOW3)",
+    "Europäische Automobil‑ETFs (z. B. iShares STOXX Europe 600 Automobiles & Parts UCITS ETF)",
+    "Zulieferer mit hoher VW‑Abhängigkeit (z. B. Continental, ZF Friedrichshafen)"
+   ],
+   "konfidenz": "mittel"
+  }
+ ],
  "gegenthese": {
-  "konsens": "Im aktuellen EEG‑Streit gilt Biogas als kostengünstigste Lösung für die Versorgungssicherheit im Vergleich zu Erdgas.",
-  "gegen": "Gegenargument: Biogas‑Kapazitäten sind begrenzt, die Produktion ist standortabhängig und kann die CO₂‑Bilanz sowie langfristige Preisstabilität nicht gewährleisten."
+  "konsens": "Die Märkte gehen von einer baldigen Leitzinserhöhung der EZB aus, weil die Verbraucherpreise noch über dem Ziel liegen.",
+  "gegen": "Die sinkende Inflation und das Risiko einer zu starken Kreditverknappung sprechen gegen eine weitere Zinserhöhung."
  },
  "matrix": [
   {
@@ -370,11 +415,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "101.4 Mrd"
+     "104.2 Mrd"
     ],
     [
      "KGV (erw.)",
-     "13,4"
+     "13,8"
     ],
     [
      "Umsatzwachstum",
@@ -392,7 +437,7 @@
     ],
     [
      "Newsletter",
-     "in 3 Clustern"
+     "nicht erwaehnt"
     ],
     [
      "Reddit",
@@ -407,9 +452,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Analysten sehen Siemens Energy überwiegend positiv (22 Kauf‑Empfehlungen). Das erwartete Umsatzwachstum von 23 % und ein relativ niedriges KGV von 13,8 deuten auf Unterbewertung hin. Die breite Produktpalette von Gasturbinen bis zu digitalen Services bietet Diversifikation und langfristige Nachfrage.",
+   "dagegen": "Das Unternehmen trägt hohe Verschuldung und erhebliche Investitionsausgaben, was die Bilanz belastet. Lieferverzögerungen und Qualitätsprobleme bei Siemens Gamesa haben das Vertrauen geschwächt. Der Energiemarkt ist konjunkturabhängig; ein Rückgang der Stromnachfrage oder steigende Zinsen könnten die Bewertung drücken.",
+   "katalysatoren": [
+    "Abschluss des Großauftrags für Gasturbinen in Asien (Q4 2026)",
+    "Start der Serienproduktion der neuen Offshore‑Windturbine von Siemens Gamesa",
+    "Veröffentlichung des Quartalsergebnisses Q3 2026 mit erwarteter Umsatzsteigerung"
+   ]
   },
   "RHM.DE": {
    "ticker": "RHM.DE",
@@ -419,11 +468,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "36.9 Mrd"
+     "35.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "16,2"
+     "16,4"
     ],
     [
      "Umsatzwachstum",
@@ -456,12 +505,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Rheinmetall profitiert von starkem Umsatzwachstum (+36 %) und einem moderaten Forward‑KGV von 16,2, was im Vergleich zur Branche attraktiv erscheint. Die Mehrheit der Analysten (17 Buy, 5 Hold) signalisiert Vertrauen, und das Fehlen signifikanter Short‑Positionen reduziert Abwärtsdruck.",
-   "dagegen": "Ein Gegenargument ist die hohe Abhängigkeit von staatlichen Rüstungsaufträgen; sinkende Verteidigungsbudgets oder Exportbeschränkungen könnten das Wachstum bremsen. Das Kursziel von 1.278 € impliziert bereits ein starkes Kursplus, das bei unerwarteten Marktbedingungen schwer zu halten ist.",
+   "dafuer": "Die Rheinmetall AG profitiert von starkem Umsatzwachstum (+36 %) und einem moderaten forward KGV von 16,4, was im Vergleich zur Branche attraktiv erscheint. Der Konsens von 17 Analysten‑Buy‑Ratings unterstreicht das positive Markt‑Sentiment, während das Kursziel von 1.278 € weiteres Aufwärtspotenzial signalisiert.",
+   "dagegen": "Gegen die positive Bewertung spricht die hohe Abhängigkeit von staatlichen Rüstungsausgaben, die konjunkturell und politisch schwanken können. Das Umsatzwachstum könnte sich auslaufend zeigen, wenn Großaufträge abgeschlossen sind. Zudem ist das Kursziel von 1.278 € bereits nahe am aktuellen Kurs, was wenig Aufwärtsraum lässt.",
    "katalysatoren": [
-    "Erhöhung des deutschen Verteidigungsbudgets 2025",
-    "Zuteilung eines Großauftrags für neue Panzerplattform (Q3 2024)",
-    "Freigabe von Exportgenehmigungen für CBRN‑Fahrzeuge in Nahost"
+    "Erhöhung des deutschen Verteidigungsbudgets ab 2025",
+    "Vergabe eines neuen Schützenpanzer‑Auftrags an Rheinmetall für NATO‑Partner",
+    "Freigabe von Exportgenehmigungen für Rüstungsgüter in Asien"
    ]
   },
   "ASML.AS": {
@@ -472,11 +521,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "461.7 Mrd"
+     "472.8 Mrd"
     ],
     [
      "KGV (erw.)",
-     "21,2"
+     "21,5"
     ],
     [
      "Umsatzwachstum",
@@ -509,12 +558,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "ASML profitiert von seiner Technologieführerschaft im EUV‑Lithografiesegment, das für die fortschrittlichsten Halbleiterprozesse unverzichtbar ist. Das Unternehmen verzeichnet ein starkes Umsatzwachstum von +55 % und ein KGV von 21,2, das im Branchenvergleich moderat erscheint. Die Analystenmeinung ist mit 38 Buy‑Empfehlungen klar positiv.",
-   "dagegen": "Trotz der starken Marktposition ist die Bewertung mit einem KGV von 21,2 im Vergleich zu anderen Halbleiterausrüstern relativ hoch, was das Aufwärtspotenzial begrenzt. Das Geschäft ist stark zyklisch und abhängig von der globalen Chipnachfrage, die bei wirtschaftlichen Abschwüngen schwanken kann. Insider‑Informationen fehlen.",
+   "dafuer": "Starke Analysten‑Konsens (38 Buy) unterstreicht Marktführerschaft im EUV‑Lithografie‑Segment. +55 % Umsatzwachstum zeigt robuste Nachfrage, getrieben von KI‑ und Hochleistungs‑Chips. Das moderate KGV von 21,5 impliziert relative Bewertung im Vergleich zu Technologie‑Peers. Markt‑Kapitalisierung von 472,8 Mrd € bestätigt stabile Marktposition.",
+   "dagegen": "Gegenargumente: Quellenlage dünn, kaum Reddit‑ oder Insider‑Informationen, was Unsicherheit über operative Risiken erhöht. Hohe Investitionsausgaben für neue EUV‑Anlagen können Margen belasten. Lieferketten‑Engpässe oder Verzögerungen beim High‑NA‑EUV‑Projekt könnten Umsatzwachstum bremsen. Das Kursziel von 2096 € könnte bereits Markt‑Erwartungen einpreisen.",
    "katalysatoren": [
-    "Q3‑2025 Ergebnisveröffentlichung mit erwarteter Fortsetzung des Umsatzwachstums",
-    "Markteinführung des nächsten High‑NA EUV‑Systems",
-    "Abschluss neuer Großaufträge mit führenden Chip‑Foundries (z. B. TSMC, Samsung)"
+    "Start der High‑NA‑EUV‑Produktion (geplant für 2025)",
+    "Auftragseingang von TSMC und Samsung für neue EUV‑Tools",
+    "Steigende Nachfrage nach KI‑ und 3‑nm‑Chips, die EUV‑Kapazität erfordern"
    ]
   },
   "SU.PA": {
@@ -525,11 +574,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "129.4 Mrd"
+     "132.7 Mrd"
     ],
     [
      "KGV (erw.)",
-     "17,5"
+     "17,9"
     ],
     [
      "Umsatzwachstum",
@@ -547,7 +596,7 @@
     ],
     [
      "Newsletter",
-     "in 9 Clustern"
+     "in 15 Clustern"
     ],
     [
      "Reddit",
@@ -562,13 +611,9 @@
      "1648,06 % ueber 1700 Halter"
     ]
    ],
-   "dafuer": "Das Unternehmen verfügt über eine Marktkapitalisierung von 129,4 Mrd. €, ein moderates KGV von 17,5 und ein Umsatzwachstum von 10 %. Die breite Produktpalette in Energie‑Management, Industrie‑Automation und Gebäudetechnik stärkt die Marktposition. Die Analystenmeinung ist überwiegend positiv (19 Buy, 4 Hold).",
-   "dagegen": "Ein extrem hoher Short‑Interest von 1.648 % (über 1.700 Halter) signalisiert starkes Misstrauen und mögliche Kurskorrektur. Insider‑Transaktionen fehlen, was Transparenz über zukünftige Entwicklungen einschränkt. Während Analysten 19 Buy‑Empfehlungen geben, widerspricht das massive Short‑Interest – ein klarer Widerspruch zwischen institutionellem Optimismus und spekulativem Negativdruck.",
-   "katalysatoren": [
-    "Quartalszahlen‑Veröffentlichung (voraussichtlich Q4‑2026)",
-    "Markteinführung einer neuen Micro‑Grid‑Lösung für erneuerbare Energien",
-    "Abschluss einer strategischen Akquisition im Bereich Gebäudemanagement"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "GEV": {
    "ticker": "GEV",
@@ -578,11 +623,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "194.6 Mrd"
+     "202.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "28,0"
+     "29,2"
     ],
     [
      "Umsatzwachstum",
@@ -600,7 +645,7 @@
     ],
     [
      "Newsletter",
-     "in 1 Clustern"
+     "nicht erwaehnt"
     ],
     [
      "Reddit",
@@ -627,11 +672,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "27.9 Mrd"
+     "28.6 Mrd"
     ],
     [
      "KGV (erw.)",
-     "38,2"
+     "39,2"
     ],
     [
      "Umsatzwachstum",
@@ -676,7 +721,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "72.9 Mrd"
+     "72.7 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -725,11 +770,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.633.9 Mrd"
+     "3.612.6 Mrd"
     ],
     [
      "KGV (erw.)",
-     "9,1"
+     "9,0"
     ],
     [
      "Umsatzwachstum",
@@ -1054,14 +1099,6 @@
  "gespraech": [],
  "termine": [
   {
-   "datum": "2026-11-30",
-   "zeit": "",
-   "region": "us",
-   "was": "FOMC Press Release",
-   "konsens": "",
-   "wucht": "hoch"
-  },
-  {
    "datum": "2026-12-01",
    "zeit": "",
    "region": "us",
@@ -1148,8 +1185,16 @@
    "was": "FOMC Press Release",
    "konsens": "",
    "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-08",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 69,
- "llm_aktiv": false
+ "meldungen_gesamt": 127,
+ "llm_aktiv": true
 }
