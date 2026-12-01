@@ -1,9 +1,9 @@
 {
- "stand": "2026-11-30T19:48",
- "lauf": "2026113019",
+ "stand": "2026-12-01T22:57",
+ "lauf": "2026120122",
  "synthese": {
-  "kern": "Der Markt fokussiert Zins‑ und Energie‑Daten, übersieht jedoch die stark rückläufige Liquidität und geopolitische Unsicherheit.",
-  "erlaeuterung": "Während die EZB‑Erwartungen und steigende Energiepreise dominieren, zeigen die Regimewerte eine kritische Liquiditätslage (US 45, EUR 4) und ein geringes globales Risiko‑Appetit‑Perzentil (14). Diese Faktoren können die Marktstimmung stärker dämpfen, als aktuelle Preis‑ und Technologie‑Nachrichten vermuten lassen."
+  "kern": "Markt verkennt die anhaltende Inflationsvolatilität trotz sinkender Risikoappetits und steigender geopolitischer Unsicherheit.",
+  "erlaeuterung": "Die Meldungen zeigen, dass Inflation in EU‑Staaten schwankt, während US‑Zinsdruck hoch bleibt und geopolitische Spannungen stabil sind. Diese Faktoren drücken Liquidität und Risikoappetit, werden jedoch vom Markt vorwiegend durch kurzfristige Unternehmensnachrichten überschattet."
  },
  "regime": [
   {
@@ -11,15 +11,15 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 79,
-     "delta": 0
+     "wert": 81,
+     "delta": 3
     },
     "eur": {
      "wert": 89,
      "delta": -5
     }
    },
-   "differenz": 10
+   "differenz": 8
   },
   {
    "name": "wachstum",
@@ -36,23 +36,23 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 64,
-     "delta": 7
+     "wert": 70,
+     "delta": 8
     },
     "eur": {
-     "wert": 74,
+     "wert": 76,
      "delta": -2
     }
    },
-   "differenz": 10
+   "differenz": 6
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 14,
-     "delta": 7
+     "wert": 22,
+     "delta": 14
     }
    }
   },
@@ -61,12 +61,12 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 45,
-     "delta": 1
+     "wert": 44,
+     "delta": -1
     },
     "eur": {
-     "wert": 4,
-     "delta": 3
+     "wert": 3,
+     "delta": -1
     }
    },
    "differenz": 41
@@ -76,7 +76,7 @@
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 76,
+     "wert": 75,
      "delta": 0
     }
    }
@@ -84,224 +84,241 @@
  ],
  "cluster": [
   {
-   "id": "26104484",
-   "titel": "Verbraucherpreise: Kaum noch Zweifel an einer Leitzinserhöhung der EZB – trotz sinkender Inflation",
-   "anriss": "In Deutschland und mehreren Euro-Ländern fällt die Inflation im November, teils stärker als erwartet. Die EZB dürfte das aber kaum von ihren Absichten zum Zinskurs abhalten.",
+   "id": "47ebde33",
+   "titel": "Teuerung schwankt in Mitgliedsstaaten",
+   "anriss": "Die Inflationsrate in der Eurozone ist auf 3,7 Prozent gesunken. Grund ist Entspannung an den Energiemärkten. Doch die sehr unterschiedliche Entwicklung in den Mitgliedsstaaten wird zunehmend zur Belastung für die EZB. Von K.-R. Jackisch.",
    "region": "dach",
    "quellen": [
-    "Handelsblatt Finanzen",
     "SPIEGEL Wirtschaft",
     "Tagesschau Wirtschaft",
     "manager magazin"
    ],
    "anzahl": 7,
    "links": [
-    "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kaum-noch-zweifel-an-leitzinserhoehung-trotz-sinkender-inflation/100271251.html",
-    "https://www.handelsblatt.com/finanzen/geldpolitik/italien-inflation-bleibt-auf-hoechstem-stand-seit-drei-jahren/100273735.html",
+    "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html",
+    "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
     "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html",
     "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html",
     "https://www.spiegel.de/wirtschaft/statistisches-bundesamt-inflationsrate-sinkt-im-november-dank-tankrabatt-auf-2-6-prozent-a-3a828485-5924-442a-8b8d-e64b0eacd49b#ref=rss"
    ],
-   "punkte": 28,
-   "text": "Die Verbraucherpreise in Deutschland und mehreren Euro‑Ländern sind im November weiter gesunken, doch die EZB dürfte ihre geplante Leitzinserhöhung kaum aufgeben. Die anhaltende Zinserwartung wirkt sich auf die Euro‑Finanzmärkte aus, insbesondere auf Anleihen, Banken und die Währung.",
+   "punkte": 24,
+   "text": "Die Inflationsrate der Eurozone ist auf 3,7 % gesunken, weil die Energiepreise nachgelassen haben. Gleichzeitig entwickeln sich die Preisentwicklungen in den einzelnen Mitgliedsstaaten stark unterschiedlich, was die Geldpolitik erschwert.",
    "positiv": [
-    "Banken (Nettomargen)"
+    "Euro (stabile Kaufkraft)",
+    "Euro‑Staatsanleihen (geringere Inflationserwartungen)"
    ],
    "negativ": [
-    "Euro‑Staatsanleihen (Kursverlust)",
-    "Euro (Aufwertung)"
+    "Energiesektor (nachlassende Preise)",
+    "Länder mit persistenter Inflation (z. B. Südeuropa)"
    ]
   },
   {
-   "id": "f73d8a3a",
-   "titel": "Isar Aerospace: Eine 100 Meter hohe Rakete für schwere Lasten",
-   "anriss": "Isar Aerospace startet die Serienproduktion in Parsdorf. Das Start-up will Europas Weltraumhoffnungen erfüllen.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "heise",
-    "manager magazin"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/isar-aerospace-startet-serienproduktion-und-kuendigt-schwerlastrakete-an-201730802.html",
-    "https://www.manager-magazin.de/unternehmen/tech/raumfahrt-isar-aerospace-soll-europas-abhaengigkeit-von-spacex-verringern-a-f1d75fff-b930-4241-b688-1b60e12bb32e#ref=rss",
-    "https://www.heise.de/news/Isar-Aerospace-plant-Schwerlastrakete-Spectrum-Super-Heavy-11543307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-   ],
-   "punkte": 12,
-   "text": "Isar Aerospace hat die Serienproduktion einer 100 Meter‑hohen Trägerrakete in Parsdorf aufgenommen, um schwere Nutzlasten in den Orbit zu bringen. Das Projekt stärkt das europäische Raumfahrt‑Ökosystem, könnte aber den Wettbewerb für etablierte Anbieter erhöhen.",
-   "positiv": [
-    "Isar Aerospace (Umsatz)",
-    "Europäischer Raumfahrtsektor (Kapazität)"
-   ],
-   "negativ": [
-    "Konkurrenten im Launch‑Business (Marktanteil)"
-   ]
-  },
-  {
-   "id": "3202ad7f",
-   "titel": "Berlin: Koalition verhandelt weiter über Details bei Ökostrom und Netzpaket",
-   "anriss": "Erst hieß es, die Einigung sei da, dann Kommando zurück: Union und SPD streiten offenbar weiter über letzte Details zur sogenannten EEG-Novelle und zum Netzpaket. Informationen über eine Einigung seien vorzeitig an Medien geraten.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "SPIEGEL Wirtschaft"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.spiegel.de/wirtschaft/berlin-koalition-verhandelt-weiter-ueber-details-bei-oekostrom-und-netzpaket-a-e006542e-428b-4958-be27-e61ee9c126d0#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/gelehrtenstreit-zur-energiewende-oekonomen-gegen-ingenieure-im-eeg-streit-201730629.html",
-    "https://www.faz.net/aktuell/wirtschaft/koalition-einigt-sich-auf-eeg-reform-201731398.html"
-   ],
-   "punkte": 10,
-   "text": "Die Koalition in Berlin verhandelt weiter über die letzten Details der EEG‑Novelle und des Netzpakets, nachdem zuvor eine Einigung angekündigt wurde. Die noch offene Gesetzgebung erzeugt Unsicherheit für die erneuerbare‑Energien‑Branche und die klassischen Versorgungsunternehmen.",
-   "positiv": [
-    "Erneuerbare‑Energien (mögliche Förderungen)"
-   ],
-   "negativ": [
-    "Versorgungsunternehmen (Kosten‑ und Planungsunsicherheit)"
-   ]
-  },
-  {
-   "id": "d13d7bca",
-   "titel": "FIRE: „Wer finanziell unabhängig wird, gerät oft in eine Existenzkrise“",
-   "anriss": "US-Autorin Vicki Robin gilt als geistige Vordenkerin der FIRE-Bewegung. Wie es ihr gelang, schon früh finanziell unabhängig zu werden – und warum sie die Frugalisten-Szene heute kritisch sieht.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen",
-    "Tagesschau Wirtschaft"
-   ],
-   "anzahl": 2,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/vorsorge/fire-das-wichtigste-prinzip-ist-geld-ist-gleich-lebensenergie/100149007.html",
-    "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html"
-   ],
-   "punkte": 9,
-   "text": "Vicki Robin, Mitbegründerin der FIRE‑Bewegung, warnt, dass finanzielle Unabhängigkeit häufig zu einer existenziellen Krise führen kann. Das wirft ein Licht auf die aktuelle Spar‑ und Konsumdynamik, deren Auswirkungen auf die Märkte jedoch schwer zu quantifizieren sind.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "cf69a3ff",
-   "titel": "Lebensversicherung: Allianz erhöht Verzinsung auf bis zu 4,1 Prozent",
-   "anriss": "Im Jahr 2027 profitieren viele Lebensversicherungskunden von steigenden Verzinsungen – auch die des Marktführers Allianz. Gleichzeitig stehen die Anbieter vor einer Herausforderung.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen",
-    "manager magazin"
-   ],
-   "anzahl": 2,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/lebensversicherung-allianz-erhoeht-verzinsung-auf-bis-zu-41-prozent/100269177.html",
-    "https://www.manager-magazin.de/finanzen/versicherungen/allianz-lebensversicherung-erhoeht-zinsen-auf-bis-zu-4-1-prozent-a-7d14def3-12e1-4198-9004-8f315f1605a0#ref=rss"
-   ],
-   "punkte": 9,
-   "text": "Im Jahr 2027 profitieren viele Lebensversicherungskunden von steigenden Verzinsungen – auch die des Marktführers Allianz. Gleichzeitig stehen die Anbieter vor einer Herausforderung.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "3205badf",
-   "titel": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-   "anriss": "Article URL: https://www.cdn77.com/blog/debugging-nginx-linux-contribution Comments URL: https://news.ycombinator.com/item?id=50699391 Points: 224 # Comments: 26",
-   "region": "global",
-   "quellen": [
-    "Hacker News Top"
-   ],
-   "anzahl": 7,
-   "links": [
-    "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-    "https://weights-as-code.pages.dev/",
-    "https://github.com/QuixiAI/nvdriver",
-    "https://rtfeldman.com/roc-0.1.0",
-    "https://cyrusjavan.com/posts/solving-with-uniqueness/"
-   ],
-   "punkte": 9,
-   "text": "Article URL: https://www.cdn77.com/blog/debugging-nginx-linux-contribution Comments URL: https://news.ycombinator.com/item?id=50699391 Points: 224 # Comments: 26",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "e12ba580",
-   "titel": "Ökonomen kritisieren Schweitzers Rentenkonzept",
-   "anriss": "In der vergangenen Woche hat Bundesarbeitsminister Alexander Schweitzer ein Rentenkonzept vorgestellt. In der Bewertung dessen sind sich viele Ökonomen einig: Die Reformen gehen nicht weit genug.",
+   "id": "0f707ba9",
+   "titel": "US-Autohersteller Ford beendet 2028 Autoproduktion in Köln",
+   "anriss": "Der US-Autobauer Ford stellt seine Fahrzeugproduktion 2028 in Köln ein. Etwa 2.300 Jobs sind betroffen. Ford begründet den Schritt mit anhaltenden Verlusten. Damit endet die rund 100-jährige Produktion von Ford-Fahrzeugen in Deutschland.",
    "region": "dach",
    "quellen": [
     "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft"
+    "Tagesschau Wirtschaft",
+    "heise",
+    "manager magazin"
    ],
-   "anzahl": 2,
+   "anzahl": 6,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html",
-    "https://www.spiegel.de/wirtschaft/arbeitsminister-alexander-schweitzer-oekonomen-zerpfluecken-rentenkonzept-a-45fd9307-bce7-4ca3-83a2-de8c16315925#ref=rss"
+    "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html",
+    "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss",
+    "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-rund-2300-arbeitsplaetze-betroffen-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2#ref=rss",
+    "https://www.manager-magazin.de/unternehmen/mobilitaet/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-b1b64220-a573-434f-9536-65eb0f9ffceb#ref=rss"
    ],
-   "punkte": 8,
-   "text": "In der vergangenen Woche hat Bundesarbeitsminister Alexander Schweitzer ein Rentenkonzept vorgestellt. In der Bewertung dessen sind sich viele Ökonomen einig: Die Reformen gehen nicht weit genug.",
+   "punkte": 20,
+   "text": "Ford wird die Fahrzeugproduktion im Werk Köln ab 2028 einstellen und etwa 2.300 Arbeitsplätze abbauen, weil das Werk dauerhaft Verluste erwirtschaftet. Der Schritt beendet fast ein Jahrhundert Automobilfertigung an diesem Standort.",
+   "positiv": [],
+   "negativ": [
+    "Ford-Aktie",
+    "Automobilhersteller in Deutschland",
+    "Zulieferer der Kölner Produktion"
+   ]
+  },
+  {
+   "id": "fd61fdd5",
+   "titel": "Vor Befragung im Kongress: Nvidia-Chef Huang weist Vorwürfe zurück",
+   "anriss": "Vor seiner Befragung im US-Kongress hat der Nvidia-Chef erklärt, er glaube nicht, seiner Geliebten vertrauliche Informationen verraten zu haben. Sein Unternehmen befolge alle Regeln, seine Affären hätten jedoch Unruhe in den Konzern gebracht.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 6,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html",
+    "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/wie-jensen-huang-die-nvidia-aktie-immer-weiter-nach-oben-getrieben-hat-a-714f9089-fee9-4366-8977-c2f77516bbb3#ref=rss",
+    "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-bestreitet-weitergabe-von-vertraulichen-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-sagt-vor-dem-kongress-aus-keine-spionage-keine-gesetzesverstoesse-201734475.html"
+   ],
+   "punkte": 20,
+   "text": "Nvidia‑CEO Jensen Huang hat vor seiner Befragung im US‑Kongress erklärt, er habe keine vertraulichen Informationen an Dritte weitergegeben und betont, dass das Unternehmen alle geltenden Vorschriften einhält. Die Aussage zielt darauf ab, mögliche regulatorische Risiken für das Unternehmen zu begrenzen.",
+   "positiv": [
+    "Nvidia (Vertrauenssignal)",
+    "Halbleiter‑Sektor (geringeres regulatorisches Risiko)"
+   ],
+   "negativ": []
+  },
+  {
+   "id": "b2371de2",
+   "titel": "Devisen: Eurokurs verharrt nahe dem Tiefstand seit anderthalb Jahren",
+   "anriss": "EZB-Präsidentin Lagarde bekräftigt ihren Kurs gegen die Inflation. Dem Euro hilft das nicht. Warum der Markt trotzdem fest mit einer Zinserhöhung im Dezember rechnet.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "Handelsblatt Finanzen",
+    "SPIEGEL Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 4,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/devisen-eurokurs-verharrt-nahe-dem-tiefstand-seit-anderthalb-jahren/100273999.html",
+    "https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden-a-a730a82f-3603-48ad-b14c-6249108eb38d#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ezb-chefin-lagarde-soll-vorsitzende-des-wef-werden-201734229.html",
+    "https://www.manager-magazin.de/politik/weltwirtschaft/christine-lagarde-ezb-praesidentin-soll-vorsitzende-des-weltwirtschaftsforums-werden-a-75989d90-ae66-433e-a3fa-89e77ed77176#ref=rss"
+   ],
+   "punkte": 17,
+   "text": "Der Euro notiert nahe seinem tiefsten Kurs seit anderthalb Jahren, obwohl EZB-Präsidentin Lagarde ihre Inflationsbekämpfung bekräftigt hat. Der Markt rechnet weiterhin fest mit einer weiteren Leitzinserhöhung im Dezember.",
+   "positiv": [
+    "Kurzfristige Euro‑Kurzpositionen (Gewinnpotenzial)"
+   ],
+   "negativ": [
+    "Euro (Wertverlust)",
+    "Euro‑Staatsanleihen (steigende Renditen)",
+    "Zinsabhängige Aktien (Druck)"
+   ]
+  },
+  {
+   "id": "b2d9d8bd",
+   "titel": "Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung",
+   "anriss": "Mehrfach hatten Flugbegleiter gestreikt - nun konnten sie sich mit der Lufthansa einigen: Die Gewerkschaft UFO verkündete ein Ende des Tarifkonflikts. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 4,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/lufthansa-und-ufo-einigen-sich-warum-geraet-vereinigung-cockpit-in-erklaerungsnot-201734575.html",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/lufthansa-einigt-sich-mit-ufo-tarifvertrag-fuer-20-000-flugbegleiter-201733506.html",
+    "https://www.manager-magazin.de/unternehmen/mobilitaet/lufthansa-airline-und-kabinengewerkschaft-einigen-sich-auf-langfrist-tarif-a-e1c43e10-37d4-434a-bacb-b5a3f741ff03#ref=rss"
+   ],
+   "punkte": 14,
+   "text": "Mehrfach hatten Flugbegleiter gestreikt - nun konnten sie sich mit der Lufthansa einigen: Die Gewerkschaft UFO verkündete ein Ende des Tarifkonflikts. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "cf6a95c5",
-   "titel": "Beschwerden auf Instagram und Facebook sollen einfacher werden",
-   "anriss": "Auf Instagram und Facebook soll es künftig leichter werden, Beiträge wie Morddrohungen oder Fälschungen zu melden. Statt 20 Klicks sollen bald nur noch zwei nötig sein, wie Meta ankündigte.",
+   "id": "f1a54fce",
+   "titel": "Geldanlage: Auf welche Strategie setzt Blackrock 2027, Frau Petersen?",
+   "anriss": "Investmentstrategin Ann-Katrin Petersen erklärt, wo sie und ihre Kollegen zuletzt aufgestockt haben, welche Anleihen sich nun lohnen und warum es an den Märkten Themen neben der KI gibt.",
    "region": "dach",
    "quellen": [
-    "Tagesschau Wirtschaft",
-    "heise"
+    "Handelsblatt Finanzen"
    ],
-   "anzahl": 2,
+   "anzahl": 4,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/digitales/instagram-facebook-aenderungen-strafe-eu-100.html",
-    "https://www.heise.de/news/Aenderungen-bei-Instagram-und-Facebook-EU-Strafe-drohte-11542719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-auf-welche-strategie-setzt-blackrock-2027-frau-petersen/100272525.html",
+    "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-so-koennen-sie-100.000-euro-auf-fuenf-jahre-anlegen/100261817.html",
+    "https://www.handelsblatt.com/finanzen/anlagestrategie/fonds-etf/geldanlage-diese-fehler-koennen-etf-sparern-viel-geld-kosten/100154021.html",
+    "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-wie-sie-schritt-fuer-schritt-ihr-passives-einkommen-aufbauen-koennen/100188789.html"
    ],
-   "punkte": 8,
-   "text": "Auf Instagram und Facebook soll es künftig leichter werden, Beiträge wie Morddrohungen oder Fälschungen zu melden. Statt 20 Klicks sollen bald nur noch zwei nötig sein, wie Meta ankündigte.",
+   "punkte": 14,
+   "text": "Investmentstrategin Ann-Katrin Petersen erklärt, wo sie und ihre Kollegen zuletzt aufgestockt haben, welche Anleihen sich nun lohnen und warum es an den Märkten Themen neben der KI gibt.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "f1d8f219",
+   "titel": "Schokolade, Kekse und Nüsse vor Nikolaustag günstiger",
+   "anriss": "Schokolade, Obst, Nüsse: Pünktlich zu Beginn der Weihnachtszeit sind die Preise für Süßwaren gesunken. Käufer müssen allerdings genau hinschauen, denn es gibt deutliche Unterschiede.",
+   "region": "dach",
+   "quellen": [
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-suessigkeiten-preise-schokolade-kekse-100.html",
+    "https://www.spiegel.de/wirtschaft/service/weihnachten-suessigkeiten-fuer-den-nikolausstiefel-teils-wieder-guenstiger-a-484307cb-7d2d-4027-a141-1d223b42aaee#ref=rss",
+    "https://www.manager-magazin.de/unternehmen/handel/weihnachten-suessigkeiten-fuer-den-nikolausstiefel-teils-wieder-guenstiger-a-16542299-76bd-4c5b-a16a-d4f1303a2cf6#ref=rss"
+   ],
+   "punkte": 12,
+   "text": "Schokolade, Obst, Nüsse: Pünktlich zu Beginn der Weihnachtszeit sind die Preise für Süßwaren gesunken. Käufer müssen allerdings genau hinschauen, denn es gibt deutliche Unterschiede.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "f2603142",
+   "titel": "Dax aktuell: Dax schließt im Plus – MDax-Aktie steigt um fast zwölf Prozent",
+   "anriss": "Anlegerinnen und Anleger hoffen auf eine Jahresendrally. Doch dafür fehlen bislang die Impulse. Hoffnung bringen erfreuliche Inflationsdaten – Experten bleiben trotzdem skeptisch.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "manager magazin"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-beendet-den-handel-leicht-im-minus/100273645.html",
+    "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-folgt-tech-erholungsrallye-in-den-usa-gerresheimer-nvidia-und-anthropic-im-fokus-a-bdedbf50-f84c-40af-bd6b-2c4eaaf930f4#ref=rss"
+   ],
+   "punkte": 12,
+   "text": "Anlegerinnen und Anleger hoffen auf eine Jahresendrally. Doch dafür fehlen bislang die Impulse. Hoffnung bringen erfreuliche Inflationsdaten – Experten bleiben trotzdem skeptisch.",
    "positiv": [],
    "negativ": []
   }
  ],
  "ketten": [
   {
-   "ausloeser": "EZB erhöht Leitzins im nächsten geldpolitischen Beschluss um 50 Basispunkte",
-   "direkt": "Kurzfristiger Anstieg der EUR‑Zinssätze; Euro‑Staatsanleihenrenditen steigen um ca. 10‑15 bp",
-   "zweite": "Kosten für Fremdfinanzierung von Unternehmen steigen; besonders kapitalintensive Branchen (Industrie, Immobilien) sehen sinkende Gewinnmargen",
-   "dritte": "Investoren rotieren von renditearmen europäischen Aktien in Euro‑Anleihen und inflationsgeschützte Produkte; Kapitalabfluss aus europäischen Aktien‑ETFs, Zufluss in Euro‑Bond‑ETFs und inflationsindexierte Anleihen",
+   "ausloeser": "US-Notenbank (Fed) erhöht im Frühjahr 2025 die Leitzinsen um 25 Basispunkte, obwohl die US‑Inflation bereits unter 2 % liegt",
+   "direkt": "Der Euro verliert gegenüber dem US‑Dollar weiter an Boden und fällt unter die 1,05‑Marke",
+   "zweite": "Exportorientierte europäische Unternehmen (z. B. Siemens, SAP, Airbus) sehen ihre Umsätze in den USA wegen des stärkeren Dollars sinken, was zu einem Rückgang der DAX‑ und MDAX‑Kurse führt",
+   "dritte": "Schwächere Unternehmensgewinne drücken die erwarteten Dividenden, wodurch renditeorientierte Anleger vermehrt in defensive Sektoren (Versorger, Telekom) und in Gold umschichten",
    "positiv": [
-    "Euro‑Bond‑ETFs (z. B. iShares Core € Govt Bond UCITS ETF)",
-    "Inflationsgeschützte Anleihen (z. B. deutsche Bund‑Inflationslinker)",
-    "Banken mit starkem Zins‑Netto‑Interest‑Margin (z. B. BNP Paribas, Deutsche Bank)",
-    "Versicherer, die von höheren Zins‑Einnahmen profitieren (z. B. Allianz, AXA)"
+    "Euro‑Staatsanleihen (DE10Y, FR10Y) – Flucht in sichere Anlagen",
+    "Versorgungs‑ und Telekom‑ETFs (z. B. iShares Eurozone Utilities, iShares Euro Telecom)",
+    "Gold‑ETFs (z. B. Xetra‑Gold) und Rohstoff‑Futures"
    ],
    "negativ": [
-    "Europäische Industrie‑ und Automobilaktien (z. B. Volkswagen, Siemens)",
-    "Immobilien‑REITs (z. B. Vonovia, Unibail‑Rodamco)",
-    "Breit diversifizierte europäische Aktien‑ETFs (z. B. MSCI Europe)",
-    "Unternehmen mit hohem Fremdkapitalanteil (z. B. Lufthansa, Thyssenkrupp)"
+    "DAX‑ und MDAX‑Index",
+    "Einzelaktien von Exporteuren: Siemens AG, SAP SE, Airbus SE",
+    "Euro‑basierten Unternehmensanleihen mit hoher Duration"
    ],
    "konfidenz": "hoch"
   },
   {
-   "ausloeser": "Isar Aerospace unterzeichnet ersten kommerziellen Vertrag für den Start einer 100‑m‑Rakete mit der ESA zur Beförderung von 10 t Satelliten in eine geostationäre Transferbahn",
-   "direkt": "Erhöhte Nachfrage nach hochpräzisen Fertigungskomponenten (Titan, Composite‑Materialien) und Avionik‑Systemen in Deutschland und Österreich",
-   "zweite": "Auftragseingänge bei Zulieferern steigen; Unternehmen wie OHB System, Airbus Defence & Space und die deutsche Metallverarbeitung (z. B. Thyssenkrupp Materials) verzeichnen höhere Auftragsbücher",
-   "dritte": "Steigende Aktienkurse in der europäischen Luft‑ und Raumfahrt‑ und Metallbranche; breitere Marktstimmung verbessert sich für Technologie‑ und Infrastruktur‑ETFs, die diese Sektoren abbilden",
+   "ausloeser": "Ford kündigt im Sommer 2025 an, die geplante Schließung des Werks Köln bereits 2026 statt 2028 vorzuziehen",
+   "direkt": "Aktien von deutschen Automobilherstellern (Volkswagen, BMW, Daimler) und von Zulieferern (Continental, ZF Friedrichshafen) fallen, weil das Werk als wichtiger Produktionsstandort für europäische Lieferketten galt",
+   "zweite": "Die deutschen Industrie‑ETFs (z. B. iShares Euro Stoxx 50 Industrial) und der MDAX‑Automobilsektor verlieren an Attraktivität, was zu einem Rückgang der breiteren Industrie‑ und Mittelstandsindizes führt",
+   "dritte": "Kapital wird von den betroffenen Unternehmen in alternative Wachstumsbereiche umgeschichtet; insbesondere erneuerbare‑Energie‑ und Wasserstoff‑Unternehmen (z. B. Ørsted A, Siemens Energy) profitieren von erhöhten Investitionsbudgets und von einer positiven Wahrnehmung nachhaltiger Strategien",
    "positiv": [
-    "Airbus SE",
-    "OHB System AG",
-    "Thyssenkrupp AG (Materials Division)",
-    "iShares MSCI Europe Aerospace & Defense UCITS ETF"
+    "Erneuerbare‑Energie‑Aktien und -ETFs (z. B. iShares Global Clean Energy, Siemens Energy)",
+    "Wasserstoff‑ und Batterietechnologie‑Unternehmen (z. B. Nel ASA, Northvolt‑Bonds)",
+    "Deutsche Staatsanleihen (sichere Flucht) bei Risikoaversion"
    ],
    "negativ": [
-    "Konkurrenten ohne eigene Schwerlastraketen (z. B. Rocket Lab Europe, wenn existent)",
-    "Unternehmen im traditionellen Energie‑Sektor, die von einer möglichen Verlagerung von Satelliten‑Kommunikation zu kleineren, erdgebundenen Lösungen profitieren könnten (z. B. E.ON, RWE) – hier eher neutrale bis leicht negative Wirkung",
-    "Kurzfristig steigende Rohstoffpreise können Margen von Nicht‑Raketenzulieferern belasten (z. B. Basismetalle‑Produzenten ohne direkte Raketenzulieferer)"
+    "Aktien von Volkswagen AG, BMW AG, Daimler AG",
+    "Zulieferer: Continental AG, ZF Friedrichshafen AG, Bosch (Privat, aber relevante Lieferkette)",
+    "Industrie‑ETFs: iShares Euro Stoxx 50 Industrial, MDAX‑Automobilsektor"
    ],
    "konfidenz": "mittel"
   }
  ],
  "gegenthese": {
-  "konsens": "Die Märkte erwarten, dass die EZB die Leitzinsen weiter anhebt, weil die Inflation trotz Rückgangs noch über dem Ziel von 2 % liegt.",
-  "gegen": "Gegenargument: Der aktuelle Inflationsrückgang und die schwächere Konjunktur könnten durch weitere Zinserhöhungen das Wirtschaftswachstum gefährden."
+  "konsens": "Der Markt geht von einer moderaten Inflation in Europa, stabilen Euro nahe 1‑Jahres‑Tief und einer positiven Stimmung in deutschen Aktien aus, unterstützt durch die Lufthansa‑Tarifeinigung und robuste MDAX‑Performance.",
+  "gegen": "Gegenargument: Die anhaltende Inflation in einzelnen Mitgliedsstaaten, Ford‑Ausstieg aus Köln und mögliche regulatorische Risiken für Nvidia könnten die positive Einschätzung schnell untergraben."
  },
  "matrix": [
   {
@@ -418,11 +435,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "103.3 Mrd"
+     "107.3 Mrd"
     ],
     [
      "KGV (erw.)",
-     "13,7"
+     "14,2"
     ],
     [
      "Umsatzwachstum",
@@ -430,7 +447,7 @@
     ],
     [
      "Kursziel",
-     "192 EUR"
+     "193 EUR"
     ]
    ],
    "quellen": [
@@ -440,7 +457,7 @@
     ],
     [
      "Newsletter",
-     "nicht erwaehnt"
+     "in 2 Clustern"
     ],
     [
      "Reddit",
@@ -455,12 +472,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmeinung ist überwiegend positiv (22 Kauf, 4 Halten, 2 Verkauf). Das erwartete KGV von 13,7 liegt unter dem Branchendurchschnitt, das Umsatzwachstum von +23 % signalisiert starke Nachfrage. Das Kursziel von 192 € impliziert weiteres Aufwärtspotenzial.",
-   "dagegen": "Trotz Wachstum birgt das Segment Windenergie weiterhin Lieferverzögerungen und Qualitätsprobleme, die das Vertrauen in Siemens Gamesa schwächen. Hohe Investitionskosten und mögliche Zinssteigerungen können die Finanzierung belasten. Die Marktkapitalisierung von 103,3 Mrd € lässt wenig Spielraum für Fehlentwicklungen.",
+   "dafuer": "Analysten‑Stimmungsbild ist stark positiv (22 Buy, 4 Hold, 2 Sell). Umsatzwachstum von +23 % und ein erwartetes KGV von 14,2 deuten auf solide Bewertung hin. Das Kursziel von 193 EUR liegt über dem aktuellen Kurs, was Aufwärtspotenzial suggeriert.",
+   "dagegen": "Reddit‑Erwähnungen sind kaum vorhanden, was auf geringe Markt‑Aufmerksamkeit schließen lässt. Es gibt Verkaufs‑Empfehlungen und keine Insider‑Transaktionen, was Zweifel an zukünftiger Performance wecken kann. Risiken bestehen in der Umsetzung von Siemens Gamesa‑Projekten und möglichen Margendruck durch steigende Rohstoff‑Kosten.",
    "katalysatoren": [
-    "Q3‑2024 Ergebnisbericht",
-    "Auftrag für neue Gasturbinen in Asien",
-    "Ausbau des Grid‑Technologies‑Portfolios in Europa"
+    "Auslieferung und Inbetriebnahme der nächsten Generation von Gasturbinen (z. B. SG 8.0) mit langfristigen Serviceverträgen",
+    "Erweiterung des Auftragsbestands im Grid‑Technologies‑Segment, insbesondere für erneuerbare‑Netzintegration in Europa und den USA",
+    "Strategische Maßnahmen zur Restrukturierung oder Veräußerung von underperformenden Siemens Gamesa‑Aktivitäten"
    ]
   },
   "RHM.DE": {
@@ -471,11 +488,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "36.1 Mrd"
+     "35.8 Mrd"
     ],
     [
      "KGV (erw.)",
-     "16,5"
+     "16,4"
     ],
     [
      "Umsatzwachstum",
@@ -483,7 +500,7 @@
     ],
     [
      "Kursziel",
-     "1196 EUR"
+     "1181 EUR"
     ]
    ],
    "quellen": [
@@ -508,13 +525,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Rheinmetall verzeichnet ein starkes Umsatzwachstum von 36 % und profitiert von steigenden Verteidigungsausgaben in Europa und den USA. Das Kurs‑Gewinn‑Verhältnis von 16,5 liegt im Branchenvergleich moderat. Analysten‑Consensus von 17 Buy‑Ratings und ein Kursziel von 1.196 € unterstützen die Aufwärtsperspektive.",
-   "dagegen": "Das Unternehmen ist stark von staatlichen Aufträgen abhängig, was zu Auftragsverzögerungen oder politischen Kürzungen führen kann. Die Konzentration auf Rüstungsgüter erhöht das regulatorische und ethische Risiko. Zudem fehlt eine Gegenstimme von Verkäufern, sodass mögliche Schwächen nicht ausreichend beleuchtet werden.",
-   "katalysatoren": [
-    "Erhöhung des deutschen Verteidigungsbudgets 2025 – potenzielle Auftragszuwächse für Fahrzeugsysteme",
-    "Lieferung neuer Schützenpanzer an NATO‑Partner – Umsatz- und Margensteigerung",
-    "Abschluss einer strategischen Partnerschaft im Bereich Elektronische Lösungen – Erweiterung des Produktportfolios"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "ASML.AS": {
    "ticker": "ASML.AS",
@@ -524,11 +537,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "471.0 Mrd"
+     "468.7 Mrd"
     ],
     [
      "KGV (erw.)",
-     "21,5"
+     "21,6"
     ],
     [
      "Umsatzwachstum",
@@ -536,7 +549,7 @@
     ],
     [
      "Kursziel",
-     "2096 EUR"
+     "2076 EUR"
     ]
    ],
    "quellen": [
@@ -561,13 +574,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die überwältigende Analystenmeinung (38 Kauf‑Empfehlungen) spiegelt ASMLs Marktführerschaft im EUV‑Lithografie‑Segment wider. Das Unternehmen verzeichnet ein starkes Umsatzwachstum von +55 % und profitiert von steigender Nachfrage nach fortschrittlichen Halbleitern für KI‑ und Cloud‑Anwendungen. Hohe Eintrittsbarrieren sichern langfristige Preis‑ und Margenstabilität.",
-   "dagegen": "Ein KGV von 21,5 liegt über dem Branchendurchschnitt und lässt wenig Spielraum für weitere Kursgewinne. Die Abhängigkeit von wenigen Großkunden erhöht das Risiko bei Nachfragerückgängen. Zudem fehlt eine breit gefächerte Informationsbasis: Neben Analysten gibt es kaum unabhängige Quellen, Reddit‑ und Insider‑Signals sind praktisch nicht vorhanden.",
-   "katalysatoren": [
-    "Markteinführung der High‑NA EUV‑Lithografie (geplant für 2025) erhöht technologische Führungsposition.",
-    "Großaufträge von führenden Foundries (z. B. TSMC, Samsung) für neue EUV‑Werkzeuge.",
-    "Ausbau der Produktionskapazitäten bei ASML, um Lieferengpässe zu reduzieren."
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "SU.PA": {
    "ticker": "SU.PA",
@@ -577,11 +586,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "132.4 Mrd"
+     "135.3 Mrd"
     ],
     [
      "KGV (erw.)",
-     "17,9"
+     "18,3"
     ],
     [
      "Umsatzwachstum",
@@ -599,7 +608,7 @@
     ],
     [
      "Newsletter",
-     "in 11 Clustern"
+     "in 18 Clustern"
     ],
     [
      "Reddit",
@@ -614,12 +623,12 @@
      "1648,06 % ueber 1700 Halter"
     ]
    ],
-   "dafuer": "Schneider Electric profitiert von starkem Umsatzwachstum (+10 %), einem moderaten KGV von 17,9 und einer breiten Produktpalette in Energie‑Management und Industrieautomation. Analysten bewerten die Aktie überwiegend positiv (19 Kauf, 4 Halten) und das Kursziel von 323 € liegt über dem aktuellen Kurs.",
-   "dagegen": "Gegen die positive Bewertung spricht ein extrem hoher Short‑Interest von über 1.600 % (1700 Halter) und kaum Diskussionen auf Reddit, was auf Skepsis der Marktteilnehmer hindeutet. Die fehlenden Insider‑Meldungen und mögliche Bewertungsüberhitzung stehen im Widerspruch zum Analysten‑Consensus.",
+   "dafuer": "Die Mehrheit der Analysten (19 Kauf‑Empfehlungen) bewertet Schneider Electric positiv. Das Unternehmen verzeichnet ein Umsatzwachstum von 10 % und ein moderates KGV von 18,3, was im Vergleich zur Branche attraktiv erscheint. Das Kursziel von 323 € liegt über dem aktuellen Kurs, was Aufwärtspotenzial signalisiert.",
+   "dagegen": "Demgegenüber steht ein extrem hohes Short‑Interest von 1.648 % bei über 1.700 Haltern, was auf stark negative Erwartungen hindeutet. Insider‑Meldungen fehlen, und in Reddit wird das Unternehmen kaum diskutiert, was auf ein geringes Retail‑Interesse schließen lässt. Die Diskrepanz zwischen Analysten‑Bullishness und Short‑Pressure birgt Risiko.",
    "katalysatoren": [
-    "Veröffentlichung der Quartalszahlen (voraussichtlich Q3 2024)",
-    "Markteinführung einer neuen Microgrid‑Lösung für erneuerbare Energien",
-    "Ankündigung von EU‑Förderprogrammen für Energie‑Management‑Systeme"
+    "Q3‑Ergebnisbericht (voraussichtlich Ende November)",
+    "Markteinführung der neuen Micro‑Grid‑Plattform für Industrie",
+    "EU‑Verordnung zur Energieeffizienz, die Investitionen in Gebäudemanagementsysteme ankurbelt"
    ]
   },
   "GEV": {
@@ -630,11 +639,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "203.6 Mrd"
+     "212.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "29,3"
+     "31,0"
     ],
     [
      "Umsatzwachstum",
@@ -679,11 +688,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "28.6 Mrd"
+     "29.0 Mrd"
     ],
     [
      "KGV (erw.)",
-     "39,3"
+     "39,8"
     ],
     [
      "Umsatzwachstum",
@@ -728,11 +737,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "73.1 Mrd"
+     "75.2 Mrd"
     ],
     [
      "KGV (erw.)",
-     "12,2"
+     "12,5"
     ],
     [
      "Umsatzwachstum",
@@ -777,11 +786,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.646.0 Mrd"
+     "3.783.1 Mrd"
     ],
     [
      "KGV (erw.)",
-     "9,1"
+     "9,4"
     ],
     [
      "Umsatzwachstum",
@@ -789,7 +798,7 @@
     ],
     [
      "Kursziel",
-     "242 USD"
+     "239 USD"
     ]
    ],
    "quellen": [
@@ -820,6 +829,33 @@
   }
  },
  "shorts": [
+  {
+   "land": "NL",
+   "halter": "Qube Research & Technologies Ltd.",
+   "emittent": "Akzo Nobel N.V.",
+   "prozent": 0.88,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "Acadian Asset Management LLC.",
+   "emittent": "AMG Critical Materials N.V.",
+   "prozent": 0.5,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "WorldQuant, LLC",
+   "emittent": "Fugro N.V.",
+   "prozent": 0.5,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
   {
    "land": "UK",
    "halter": "Anavio Capital Partners LLP",
@@ -1062,65 +1098,22 @@
    "datum": "2019-06-10",
    "status": "aufgestockt",
    "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "GUEVOURA FUND LTD",
-   "emittent": "HAMMERSON PLC",
-   "prozent": 13.78,
-   "datum": "2020-09-24",
-   "status": "aufgestockt",
-   "zuvor": 0.57
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.68,
-   "datum": "2019-06-07",
-   "status": "aufgestockt",
-   "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.5,
-   "datum": "2019-06-06",
-   "status": "aufgestockt",
-   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 0,
+  "neu_diese_woche": 3,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
   },
   "aktivster_halter": {
    "name": "Marshall Wace LLP",
-   "anzahl": 14033
+   "anzahl": 14034
   },
   "gesamt": 107395
  },
  "gespraech": [],
  "termine": [
-  {
-   "datum": "2026-12-01",
-   "zeit": "",
-   "region": "us",
-   "was": "FOMC Press Release",
-   "konsens": "",
-   "wucht": "hoch"
-  },
-  {
-   "datum": "2026-12-01",
-   "zeit": "",
-   "region": "us",
-   "was": "Job Openings and Labor Turnover Survey",
-   "konsens": "",
-   "wucht": "hoch"
-  },
   {
    "datum": "2026-12-02",
    "zeit": "",
@@ -1200,8 +1193,24 @@
    "was": "FOMC Press Release",
    "konsens": "",
    "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-09",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-10",
+   "zeit": "",
+   "region": "us",
+   "was": "Consumer Price Index",
+   "konsens": "",
+   "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 123,
+ "meldungen_gesamt": 159,
  "llm_aktiv": true
 }
