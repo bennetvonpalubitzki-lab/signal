@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-02T03:44",
- "lauf": "2026120203",
+ "stand": "2026-12-03T04:06",
+ "lauf": "2026120304",
  "synthese": {
-  "kern": "Markt fokussiert Einzelnews, übersieht sinkende Liquidität und schwachen Risikoappetit.",
-  "erlaeuterung": "Trotz positiver Signale aus Technologie‑ und Unternehmensberichten bleibt die globale Risikoaversion im 22. Perzentil, während US‑Liquidität kaum bewegt. Diese strukturellen Schwächen könnten die Marktstimmung stärker dämpfen als die aktuellen Schlagzeilen vermuten."
+  "kern": "Trotz lauter Einzelstories über Tech, Politik und Immobilien übersehen die Märkte die anhaltend niedrige Risikoappetit‑ und Liquiditätslage.",
+  "erlaeuterung": "Die Regimewerte zeigen einen Risikoappetit von 27 und eine EU‑Liquidität von nur 4, beides historisch schwach. Während Anleger auf einzelne Ereignisse reagieren, bleibt das übergeordnete Bild von steigenden Zinsdruck und eingeschränkter Geldversorgung weitgehend unbeachtet."
  },
  "regime": [
   {
@@ -12,7 +12,7 @@
    "spuren": {
     "us": {
      "wert": 81,
-     "delta": 3
+     "delta": 1
     },
     "eur": {
      "wert": 89,
@@ -37,22 +37,22 @@
    "spuren": {
     "us": {
      "wert": 70,
-     "delta": 8
+     "delta": 6
     },
     "eur": {
-     "wert": 77,
-     "delta": -1
+     "wert": 78,
+     "delta": -2
     }
    },
-   "differenz": 7
+   "differenz": 8
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 22,
-     "delta": 14
+     "wert": 27,
+     "delta": 21
     }
    }
   },
@@ -61,56 +61,57 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 44,
-     "delta": -1
+     "wert": 43,
+     "delta": -2
     },
     "eur": {
-     "wert": 3,
-     "delta": -1
+     "wert": 4,
+     "delta": 0
     }
    },
-   "differenz": 41
+   "differenz": 39
   },
   {
    "name": "geopolitik",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 75,
-     "delta": 0
+     "wert": 76,
+     "delta": 1
     }
    }
   }
  ],
  "cluster": [
   {
-   "id": "b965ca50",
-   "titel": "Warren Buffett: Von Silicon Valley bis Omaha: Wie Wirtschaft und Politik um Star-Investor Buffett trauern",
-   "anriss": "Erst mied er Tech-Aktien, dann verdiente er Milliarden mit Apple. Nun würdigen Tim Cook und Bill Gates sowie Politiker aus den USA die verstorbene Investorenlegende Warren Buffett.",
+   "id": "aaa9d0ed",
+   "titel": "Nachruf: Wie Warren Buffett Generationen von Anlegern geprägt hat",
+   "anriss": "Mit Berkshire Hathaway stieg Warren Buffett zu einem der reichsten Männer der Welt auf. Zugleich machte er viele Aktionäre wohlhabend. Nun ist der beispiellose Unternehmer gestorben.",
    "region": "dach",
    "quellen": [
+    "FAZ Wirtschaft",
     "Handelsblatt Finanzen",
     "SPIEGEL Wirtschaft",
-    "heise",
+    "Tagesschau Wirtschaft",
     "manager magazin"
    ],
-   "anzahl": 10,
+   "anzahl": 15,
    "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/warren-buffett-wie-wirtschaft-und-politik-um-den-star-investor-trauern/100274282.html",
-    "https://www.handelsblatt.com/finanzen/buffett-risiko-entsteht-wenn-man-nicht-weiss-was-man-tut-was-die-welt-von-buffett-lernen-kann/100047312.html",
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/warren-buffett-wie-warren-buffett-generationen-von-anlegern-praegte/100037165.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/investorenlegende-warren-buffett-stirbt-im-alter-von-96-jahren/100274269.html",
-    "https://www.spiegel.de/wirtschaft/warren-buffett-vier-dinge-die-sie-von-der-investorenlegende-lernen-koennen-a-1a3e2229-14e4-4199-9a09-dabadc4b868a#ref=rss"
+    "https://www.handelsblatt.com/finanzen/maerkte/aktien/warren-buffett-wie-der-starinvestor-generationen-von-anlegern-praegte/100037165.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/aktien/warren-buffett-was-die-welt-vom-starinvestor-lernen-kann/100047312.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/aktien/warren-buffett-investorenlegende-stirbt-im-alter-von-96-jahren/100274269.html",
+    "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html"
    ],
-   "punkte": 32,
-   "text": "Warren Buffett ist verstorben; Politiker und Wirtschaftsvertreter würdigen sein Lebenswerk, insbesondere seine späte Wende zu Technologie‑Aktien wie Apple. Die Meldung enthält keine eindeutigen Hinweise auf unmittelbare Kursbewegungen von Berkshire Hathaway oder Apple.",
+   "punkte": 43,
+   "text": "Mit Berkshire Hathaway stieg Warren Buffett zu einem der reichsten Männer der Welt auf. Zugleich machte er viele Aktionäre wohlhabend. Nun ist der beispiellose Unternehmer gestorben.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "fd61fdd5",
-   "titel": "Vor Befragung im Kongress: Nvidia-Chef Huang weist Vorwürfe zurück",
-   "anriss": "Vor seiner Befragung im US-Kongress hat der Nvidia-Chef erklärt, er glaube nicht, seiner Geliebten vertrauliche Informationen verraten zu haben. Sein Unternehmen befolge alle Regeln, seine Affären hätten jedoch Unruhe in den Konzern gebracht.",
+   "id": "3839ec6b",
+   "titel": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
+   "anriss": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt. Mit ernüchterndem Ergebnis: Bei entscheidenden Punkten habe Huang oft darauf verwiesen, sich nicht erinnern zu können.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
@@ -121,202 +122,191 @@
    ],
    "anzahl": 7,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html",
-    "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-100.html",
-    "https://www.spiegel.de/wirtschaft/unternehmen/wie-jensen-huang-die-nvidia-aktie-immer-weiter-nach-oben-getrieben-hat-a-714f9089-fee9-4366-8977-c2f77516bbb3#ref=rss",
-    "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-bestreitet-weitergabe-von-vertraulichen-informationen-a-fdcbaa18-f055-41c6-866e-eccbcb96fea5#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-sagt-vor-dem-kongress-aus-keine-spionage-keine-gesetzesverstoesse-201734475.html"
+    "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-ueberrascht-mit-auftritt-auf-gtc-messe-a-97a38903-bf7b-484d-98b0-fc01fb654de6#ref=rss",
+    "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-affaere-jensen-huang-ist-wieder-da-und-kaempft-mit-den-folgen-seiner-affaeren-a-08e560f9-58a2-48fb-b8d9-41d7461b7ce0#ref=rss",
+    "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-chef-jensen-huang-us-kongressabgeordnete-werfen-ihm-naivitaet-vor-a-989bb692-5b6f-47d3-b2eb-aa35dcf47d5b#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-dem-us-kongress-chipschmuggel-und-spionageaffaere-belasten-nvidia-chef-201737445.html"
    ],
    "punkte": 24,
-   "text": "Nvidia‑CEO Jensen Huang weist Vorwürfe zurück, vertrauliche Informationen an seine Partnerin weitergegeben zu haben, und betont die Einhaltung aller regulatorischen Vorgaben. Die Aussage liefert derzeit keine klaren Signale für die Nvidia‑Aktie oder den Halbleiter‑Sektor.",
+   "text": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt. Mit ernüchterndem Ergebnis: Bei entscheidenden Punkten habe Huang oft darauf verwiesen, sich nicht erinnern zu können.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "0f707ba9",
-   "titel": "US-Autohersteller Ford beendet 2028 Autoproduktion in Köln",
-   "anriss": "Der US-Autobauer Ford stellt seine Fahrzeugproduktion 2028 in Köln ein. Etwa 2.300 Jobs sind betroffen. Ford begründet den Schritt mit anhaltenden Verlusten. Damit endet die rund 100-jährige Produktion von Ford-Fahrzeugen in Deutschland.",
+   "id": "48522377",
+   "titel": "Dax aktuell: Dax schließt im Plus – Luftfahrt-Aktie steigt mehr als sechs Prozent",
+   "anriss": "Der deutsche Leitindex kann zur Wochenmitte seine Gewinne verteidigen und weiter ausbauen. Ob noch eine Jahresendrally folgt, lässt sich nur schwer prognostizieren.",
    "region": "dach",
    "quellen": [
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "heise",
-    "manager magazin"
+    "Handelsblatt Finanzen",
+    "Tagesschau Wirtschaft"
    ],
-   "anzahl": 6,
+   "anzahl": 4,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html",
-    "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
-    "https://www.spiegel.de/wirtschaft/unternehmen/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-3dd217ae-ae2b-435b-93ee-6f34b7457570#ref=rss",
-    "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-rund-2300-arbeitsplaetze-betroffen-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/mobilitaet/ford-autobauer-beendet-autoproduktion-in-koeln-2300-jobs-betroffen-a-b1b64220-a573-434f-9536-65eb0f9ffceb#ref=rss"
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-luftfahrt-aktie-fuehrt-leitindex-an/100274343.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sieben-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-gerresheimer-legt-stark-zu/100273989.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"
    ],
-   "punkte": 20,
-   "text": "Ford kündigt an, die Fahrzeugproduktion in Köln bis 2028 einzustellen, wodurch rund 2.300 Arbeitsplätze verloren gehen; das Unternehmen begründet den Schritt mit anhaltenden Verlusten am Standort. Die Entscheidung belastet die Ford‑Aktie und die lokalen Zulieferer, während konkurrierende Automobilhersteller potenziell profitieren könnten.",
-   "positiv": [
-    "Volkswagen (Aktie) – positiv",
-    "Andere europäische Automobilhersteller (Branche) – positiv"
-   ],
-   "negativ": [
-    "Ford (Aktie) – negativ",
-    "Kölner Automobilzulieferer (Branche) – negativ"
-   ]
+   "punkte": 15,
+   "text": "Der deutsche Leitindex kann zur Wochenmitte seine Gewinne verteidigen und weiter ausbauen. Ob noch eine Jahresendrally folgt, lässt sich nur schwer prognostizieren.",
+   "positiv": [],
+   "negativ": []
   },
   {
-   "id": "b2371de2",
-   "titel": "Devisen: Eurokurs verharrt nahe dem Tiefstand seit anderthalb Jahren",
-   "anriss": "EZB-Präsidentin Lagarde bekräftigt ihren Kurs gegen die Inflation. Dem Euro hilft das nicht. Warum der Markt trotzdem fest mit einer Zinserhöhung im Dezember rechnet.",
+   "id": "d895c7f8",
+   "titel": "Spritpreisdeckel: Nachschärfung bringt Autofahrern 10 bis 15 Euro im Jahr",
+   "anriss": "Die Bundesregierung hat ihre Pläne für eine Obergrenze beim Kraftstoff nachgeschärft. Die rechnerische Entlastung fällt für Autofahrer laut Ökonomen rund dreimal so hoch aus wie nach dem ursprünglichen Entwurf.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 4,
+   "links": [
+    "https://www.spiegel.de/wirtschaft/spritpreisdeckel-nachschaerfung-bringt-autofahrern-laut-modellrechnung-10-bis-15-euro-im-jahr-a-9dff5dd6-e1be-4c86-a767-d011d13f035d#ref=rss",
+    "https://www.spiegel.de/wirtschaft/service/spritpreisdeckel-neue-regelung-der-koalition-umfasst-nun-doch-autobahntankstellen-a-14b7509d-9a59-4b0c-8767-d68245330c82#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/spritpreisdeckel-ab-januar-so-funktioniert-das-neue-kraftstoffhoechstpreisgesetz-201737844.html",
+    "https://www.manager-magazin.de/politik/deutschland/spritpreise-spritpreisdeckel-soll-umstrittenen-tankrabatt-zum-jahreswechsel-abloesen-a-64be5694-be2c-4c08-9ee3-363799c92d99#ref=rss"
+   ],
+   "punkte": 14,
+   "text": "Die Bundesregierung hat ihre Pläne für eine Obergrenze beim Kraftstoff nachgeschärft. Die rechnerische Entlastung fällt für Autofahrer laut Ökonomen rund dreimal so hoch aus wie nach dem ursprünglichen Entwurf.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "64756c4e",
+   "titel": "Vermögen: Statt Schenkung: Warum Sie Ihren Kindern die Immobilien verkaufen sollten",
+   "anriss": "Aus dem Handelsblatt-Archiv: Um Erbschaftsteuer zu sparen, übertragen viele Eltern schon zu Lebzeiten Vermögen auf ihre Kinder. Bei vermieteten Immobilien kann Verkaufen statt Schenken die bessere Lösung sein.",
+   "region": "dach",
+   "quellen": [
     "Handelsblatt Finanzen",
     "SPIEGEL Wirtschaft",
     "manager magazin"
    ],
-   "anzahl": 4,
+   "anzahl": 3,
    "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/devisen-eurokurs-verharrt-nahe-dem-tiefstand-seit-anderthalb-jahren/100273999.html",
-    "https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden-a-a730a82f-3603-48ad-b14c-6249108eb38d#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ezb-chefin-lagarde-soll-vorsitzende-des-wef-werden-201734229.html",
-    "https://www.manager-magazin.de/politik/weltwirtschaft/christine-lagarde-ezb-praesidentin-soll-vorsitzende-des-weltwirtschaftsforums-werden-a-75989d90-ae66-433e-a3fa-89e77ed77176#ref=rss"
+    "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-so-koennen-sie-ihre-vermietete-immobilie-mit-steuervorteil-uebertragen/100171196.html",
+    "https://www.spiegel.de/wirtschaft/immobilien-krise-wie-din-regeln-bauprojekte-verteuern-und-verzoegern-a-bc6d23a8-d1a5-41e8-a52b-f8afd3a82bd4#ref=rss",
+    "https://www.manager-magazin.de/finanzen/geldanlage/quadoro-sustainable-europe-der-naechste-immobilienfonds-macht-dicht-a-a0ed5c12-b26d-4569-9ea2-e8baef201812#ref=rss"
    ],
-   "punkte": 17,
-   "text": "Der Euro bleibt nahe seinem Tiefstand seit anderthalb Jahren, während EZB‑Präsidentin Lagarde ihre Inflationsbekämpfung bekräftigt; der Markt rechnet fest mit einer weiteren Zinserhöhung im Dezember. Die Entwicklung drückt den Euro und europäische Anleihen, während der US‑Dollar und zinssensible US‑Aktien profitieren.",
-   "positiv": [
-    "US‑Dollar (Währung) – positiv",
-    "US‑Zinssensitive Aktien (Branche) – positiv"
-   ],
-   "negativ": [
-    "Euro (Währung) – negativ",
-    "Europäische Staatsanleihen (Branche) – negativ",
-    "Europäische Aktien (Branche) – negativ"
-   ]
-  },
-  {
-   "id": "47ebde33",
-   "titel": "Teuerung schwankt in Mitgliedsstaaten",
-   "anriss": "Die Inflationsrate in der Eurozone ist auf 3,7 Prozent gesunken. Grund ist Entspannung an den Energiemärkten. Doch die sehr unterschiedliche Entwicklung in den Mitgliedsstaaten wird zunehmend zur Belastung für die EZB. Von K.-R. Jackisch.",
-   "region": "dach",
-   "quellen": [
-    "Tagesschau Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 4,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html",
-    "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
-    "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-folgt-tech-erholungsrallye-in-den-usa-gerresheimer-nvidia-und-anthropic-im-fokus-a-bdedbf50-f84c-40af-bd6b-2c4eaaf930f4#ref=rss",
-    "https://www.manager-magazin.de/politik/europa/konjunktur-inflationsrate-in-der-eurozone-sinkt-im-november-auf-3-7-prozent-a-5096b88e-ed63-4b71-8ae4-8e02f94cab51#ref=rss"
-   ],
-   "punkte": 16,
-   "text": "Die Inflationsrate in der Eurozone ist auf 3,7 Prozent gesunken. Grund ist Entspannung an den Energiemärkten. Doch die sehr unterschiedliche Entwicklung in den Mitgliedsstaaten wird zunehmend zur Belastung für die EZB. V",
+   "punkte": 13,
+   "text": "Aus dem Handelsblatt-Archiv: Um Erbschaftsteuer zu sparen, übertragen viele Eltern schon zu Lebzeiten Vermögen auf ihre Kinder. Bei vermieteten Immobilien kann Verkaufen statt Schenken die bessere Lösung sein.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "b2d9d8bd",
-   "titel": "Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung",
-   "anriss": "Mehrfach hatten Flugbegleiter gestreikt - nun konnten sie sich mit der Lufthansa einigen: Die Gewerkschaft UFO verkündete ein Ende des Tarifkonflikts. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen.",
+   "id": "41a8c23a",
+   "titel": "Wall Street: US-Börsen schließen uneinheitlich – Tech-Aktien verlieren",
+   "anriss": "Die Erholung bei Papieren aus dem KI-Sektor verliert an der Wall Street an Schwung. Nach der Anhörung von Nvidia-Chef Jensen Huang gibt nicht nur die Nvidia-Aktie nach.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 4,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/lufthansa-und-ufo-einigen-sich-warum-geraet-vereinigung-cockpit-in-erklaerungsnot-201734575.html",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/lufthansa-einigt-sich-mit-ufo-tarifvertrag-fuer-20-000-flugbegleiter-201733506.html",
-    "https://www.manager-magazin.de/unternehmen/mobilitaet/lufthansa-airline-und-kabinengewerkschaft-einigen-sich-auf-langfrist-tarif-a-e1c43e10-37d4-434a-bacb-b5a3f741ff03#ref=rss"
-   ],
-   "punkte": 14,
-   "text": "Mehrfach hatten Flugbegleiter gestreikt - nun konnten sie sich mit der Lufthansa einigen: Die Gewerkschaft UFO verkündete ein Ende des Tarifkonflikts. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "f1d8f219",
-   "titel": "Schokolade, Kekse und Nüsse vor Nikolaustag günstiger",
-   "anriss": "Schokolade, Obst, Nüsse: Pünktlich zu Beginn der Weihnachtszeit sind die Preise für Süßwaren gesunken. Käufer müssen allerdings genau hinschauen, denn es gibt deutliche Unterschiede.",
-   "region": "dach",
-   "quellen": [
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
+    "Handelsblatt Finanzen"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-suessigkeiten-preise-schokolade-kekse-100.html",
-    "https://www.spiegel.de/wirtschaft/service/weihnachten-suessigkeiten-fuer-den-nikolausstiefel-teils-wieder-guenstiger-a-484307cb-7d2d-4027-a141-1d223b42aaee#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/handel/weihnachten-suessigkeiten-fuer-den-nikolausstiefel-teils-wieder-guenstiger-a-16542299-76bd-4c5b-a16a-d4f1303a2cf6#ref=rss"
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-uneinheitlich-tech-aktien-verlieren/100274452.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-schliessen-uneinheitlich-ki-werte-erholen-sich/100274318.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-nvidia-aktie-im-fokus/100274166.html"
    ],
-   "punkte": 12,
-   "text": "Schokolade, Obst, Nüsse: Pünktlich zu Beginn der Weihnachtszeit sind die Preise für Süßwaren gesunken. Käufer müssen allerdings genau hinschauen, denn es gibt deutliche Unterschiede.",
+   "punkte": 11,
+   "text": "Die Erholung bei Papieren aus dem KI-Sektor verliert an der Wall Street an Schwung. Nach der Anhörung von Nvidia-Chef Jensen Huang gibt nicht nur die Nvidia-Aktie nach.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "d92f1ca5",
-   "titel": "Samsung Heavy Industries: Schiffbauer plant erstes schwimmendes Rechenzentrum weltweit",
-   "anriss": "Neue Pläne für Rechenzentren treffen vor allem in den USA häufig auf Widerstand. Schwimmende Anlagen, die auf Flüssen, Seen oder im Meer vor Anker liegen, könnten die Lösung sein. Samsung Heavy Industries steht kurz vor einem Durchbruch.",
+   "id": "f5eb5fe3",
+   "titel": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "anriss": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 539 # Comments: 134",
+   "region": "global",
+   "quellen": [
+    "Hacker News Top"
+   ],
+   "anzahl": 9,
+   "links": [
+    "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "https://www.openssh.org/pq.html",
+    "https://words.filippo.io/nsa-advisory/",
+    "https://8e9f.github.io/amber_eye/"
+   ],
+   "punkte": 11,
+   "text": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 539 # Comments: 134",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "02c2b7b2",
+   "titel": "Was der Produktionsstopp bei Ford für Köln und die Region bedeutet",
+   "anriss": "In Köln endet ein Stück Industriegeschichte: Ab 2028 will Ford dort keine Autos mehr produzieren. Etwa 2.300 Stellen fallen weg. Ein Schlag für die Belegschaft - und ein Problem für die ganze Stadt. Von Katharina Spreier und Jens Gleisberg.",
    "region": "dach",
    "quellen": [
-    "heise",
-    "manager magazin"
+    "FAZ Wirtschaft",
+    "Tagesschau Wirtschaft"
    ],
-   "anzahl": 2,
+   "anzahl": 3,
    "links": [
-    "https://www.manager-magazin.de/unternehmen/tech/samsung-heavy-industries-schiffbauer-plant-erstes-schwimmendes-rechenzentrum-weltweit-a-adae9484-e6fa-4748-b61f-526a7a9847d2#ref=rss",
-    "https://www.heise.de/news/Belgien-Baustopp-fuer-neues-Google-Rechenzentrum-verhaengt-11544755.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
+    "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/ford-in-koeln-schliesst-warum-grossbritannien-jetzt-zittert-201737326.html"
    ],
-   "punkte": 12,
-   "text": "Neue Pläne für Rechenzentren treffen vor allem in den USA häufig auf Widerstand. Schwimmende Anlagen, die auf Flüssen, Seen oder im Meer vor Anker liegen, könnten die Lösung sein. Samsung Heavy Industries steht kurz vor ",
+   "punkte": 10,
+   "text": "In Köln endet ein Stück Industriegeschichte: Ab 2028 will Ford dort keine Autos mehr produzieren. Etwa 2.300 Stellen fallen weg. Ein Schlag für die Belegschaft - und ein Problem für die ganze Stadt. Von Katharina Spreier",
    "positiv": [],
    "negativ": []
   }
  ],
  "ketten": [
   {
-   "ausloeser": "US‑Kongress verabschiedet im nächsten Quartal ein 30 Mrd. $‑Programm für heimische KI‑Hardware‑Subventionen, das die Beschaffung von US‑Chips für Rechenzentren stark erhöht.",
-   "direkt": "Aktien von Nvidia und anderen US‑Chip‑Herstellern steigen, während europäische Halbleiterausrüster wie ASML von einer höheren Nachfrage nach Lithografie‑Equipment profitieren.",
-   "zweite": "Die gesteigerte Nachfrage nach fortschrittlichen Wafern führt zu höheren Auftragsvolumina für europäische Foundries und Chip‑Designer, insbesondere Infineon und STMicroelectronics, die ihre Produktionspläne ausbauen.",
-   "dritte": "Mehr verfügbare Chips senken die Kosten für Elektronik in europäischen Automobilen, wodurch Hersteller wie Volkswagen, BMW und deren Zulieferer (z. B. Bosch) ihre Margen verbessern und Investitionen in neue Modelle beschleunigen.",
+   "ausloeser": "US-Handelsministerium kündigt im nächsten Quartal strengere Exportbeschränkungen für fortgeschrittene KI‑Chips (z. B. Nvidia H100) an",
+   "direkt": "Nvidia‑Aktie fällt um 12 % nach Ankündigung; US‑Tech‑ETFs (NASDAQ‑100, QQQ) verlieren rund 3 % an Wert",
+   "zweite": "Europäische Halbleiter‑ und Chip‑Design‑Firmen (ASML, Infineon, STMicroelectronics) erhalten vermehrt Aufträge von Kunden, die alternative Lieferketten suchen; europäische KI‑Start‑Ups erhöhen ihre Investitionsbereitschaft",
+   "dritte": "Der DAX‑Technologie‑Sektor (SAP, Siemens) profitiert von stärkerer Nachfrage nach europäischen Chips; deutsche Industrie‑Exportumsätze steigen leicht, weil Lieferengpässe bei US‑Chips reduziert werden",
    "positiv": [
     "ASML Holding NV",
     "Infineon Technologies AG",
     "STMicroelectronics NV",
-    "Volkswagen AG",
-    "BMW AG"
+    "SAP SE",
+    "Siemens AG",
+    "DAX‑Technologie‑Index"
    ],
    "negativ": [
-    "Intel Corp. (wegen stärkerer Konkurrenz aus dem US‑Subventionsprogramm)",
-    "Chinesische Halbleitermärkte (Verlust von US‑Aufträgen)"
+    "Nvidia Corp.",
+    "NASDAQ‑100 ETF (QQQ)",
+    "US‑Growth‑Fonds mit Schwerpunkt auf KI‑ und Halbleiteraktien",
+    "US‑Tech‑ETFs (z. B. XLK)"
    ],
-   "konfidenz": "mittel"
+   "konfidenz": "hoch"
   },
   {
-   "ausloeser": "Ford bestätigt, dass das Werk Köln 2028 stillgelegt wird und gleichzeitig ein neues Joint‑Venture mit einem europäischen Batteriezulieferer zur Produktion von EV‑Batteriezellen in Deutschland startet.",
-   "direkt": "Investitionen in die Batteriezellfertigung in Deutschland steigen, wodurch europäische Batteriezellhersteller (z. B. Northvolt, ACC) Aufträge erhalten.",
-   "zweite": "Die erhöhte Batteriezellproduktion erhöht den Bedarf an Rohstoffen wie Lithium, Nickel und Kobalt, was europäische Rohstoffunternehmen (z. B. European Battery Materials, Umicore) begünstigt.",
-   "dritte": "Mehr Batteriezellen führen zu einem höheren Stromverbrauch in der Region, was die Erträge von europäischen Versorgungsunternehmen (z. B. Enel, EDF, Uniper) steigert und gleichzeitig die Nachfrage nach erneuerbarer Energieausbau beschleunigt.",
+   "ausloeser": "Bundesregierung beschließt im Herbst, den aktuellen Spritpreisdeckel zu erhöhen, sodass der durchschnittliche Preis pro Liter um 0,15 € steigt",
+   "direkt": "Kraftstoffkosten für Unternehmen und Verbraucher steigen um ca. 5 %; Automobilhersteller mit hohem Diesel‑Anteil (Volkswagen, Mercedes‑Benz) sehen Margenpressung und geben Gewinnwarnungen ab",
+   "zweite": "Kunden reduzieren nicht‑notwendige Reisen; Fluggesellschaften (Lufthansa, Eurowings) verzeichnen geringere Buchungszahlen, Logistik‑ und Transportunternehmen (Deutsche Post DHL, DB Schenker) erleben rückläufige Frachtvolumina",
+   "dritte": "Nachfrage nach Elektrofahrzeugen beschleunigt sich, wodurch Batteriezell‑Hersteller und europäische Renewable‑Energy‑Unternehmen (E.ON, RWE, Northvolt) von höheren Investitionen profitieren; staatliche Förderprogramme für E‑Mobility werden ausgeweitet",
    "positiv": [
     "Northvolt AB",
-    "European Battery Materials AG",
-    "Umicore SA",
-    "Enel SpA",
-    "EDF SA"
+    "E.ON SE",
+    "RWE AG",
+    "Volkswagen AG (Elektro‑Division)",
+    "Mercedes‑Benz Group AG (EQ‑Marke)",
+    "European Battery ETF (e.g. QBAT)"
    ],
    "negativ": [
-    "Traditionelle Verbrennungsmotor‑Zulieferer (z. B. Continental AG im ICE‑Segment)",
-    "Kleinere deutsche Automobilzulieferer, die stark auf Diesel‑Technologie setzen"
+    "Volkswagen AG (Kern‑Automobilgeschäft)",
+    "Mercedes‑Benz Group AG (Kern‑Automobilgeschäft)",
+    "Deutsche Lufthansa AG",
+    "Deutsche Post AG",
+    "DB Schenker (Teil der DB Gruppe)",
+    "Kraftstoff‑abhängige Logistik‑Fonds"
    ],
-   "konfidenz": "niedrig"
+   "konfidenz": "mittel"
   }
  ],
  "gegenthese": {
-  "konsens": "Die Märkte bewerten die Ereignisse insgesamt neutral‑bis‑leicht positiv; Buffets Tod hat begrenzte Wirkung, Nvidia‑Klarstellung beruhigt, Ford‑Schließung als Kostenmaßnahme, Euro‑Schwäche bleibt, Lufthansa‑Tarif stärkt.",
-  "gegen": "Die positiven Einschätzungen unterschätzen strukturelle Risiken – insbesondere die anhaltende Euro‑Schwäche, mögliche Lieferkettenprobleme bei Ford und die Unsicherheit um Nvidia‑Regulierungsdruck, die zu stärkerer Volatilität führen könnten."
+  "konsens": "Die Märkte sehen kurzfristig stabile US‑Aktien, leichte DAX‑Zuwächse, aber erhöhte Volatilität bei Tech‑ und Energiesektoren; Inflationsdruck bleibt moderat.",
+  "gegen": "Gegenargument: Anhaltende geopolitische Spannungen, steigende Zinsen und mögliche Rezession könnten die Erholung schnell abbrechen."
  },
  "matrix": [
   {
@@ -433,11 +423,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "107.3 Mrd"
+     "109.4 Mrd"
     ],
     [
      "KGV (erw.)",
-     "14,2"
+     "14,5"
     ],
     [
      "Umsatzwachstum",
@@ -445,7 +435,7 @@
     ],
     [
      "Kursziel",
-     "193 EUR"
+     "192 EUR"
     ]
    ],
    "quellen": [
@@ -455,7 +445,7 @@
     ],
     [
      "Newsletter",
-     "in 1 Clustern"
+     "in 3 Clustern"
     ],
     [
      "Reddit",
@@ -470,12 +460,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmehrheit (22 Kauf, 4 Halten, 2 Verkauf) spricht für Siemens Energy. Ein erwartetes KGV von 14,2 deutet auf relative Unterbewertung hin. Das Umsatzwachstum von +23 % zeigt starke Nachfrage in Gas‑ und Grid‑Segmenten. Das Kursziel von 193 € liegt deutlich über dem aktuellen Kurs.",
-   "dagegen": "Gegen Siemens Energy spricht das anhaltende Risiko im Wind‑Turbinen‑Geschäft, das durch Qualitätsprobleme und Lieferverzögerungen belastet wird. Hohe Investitionsausgaben erhöhen die Verschuldung. Die Abhängigkeit von fossilen Gas‑Turbinen macht das Unternehmen anfällig für regulatorische CO₂‑Preise und konjunkturelle Schwankungen.",
+   "dafuer": "Die Analysten‑Mehrheit (22 Kauf‑Empfehlungen) sieht ein starkes Umsatzwachstum von 23 % und ein moderates erwartetes KGV von 14,5 als Hinweis auf Unterbewertung. Das Kursziel von 192 € impliziert weiteres Aufwärtspotenzial gegenüber dem aktuellen Kurs.",
+   "dagegen": "Gegen das Bild spricht die geringe Aufmerksamkeit auf Reddit, das Fehlen von Insider‑Informationen und Shorts. Zudem birgt die Siemens‑Gamesa‑Sparte strukturelle Risiken nach früheren Qualitätsproblemen, und die Analysten‑Stichprobe ist relativ klein, was Unsicherheit über die Nachhaltigkeit des Wachstums erzeugt. Hier widerspricht die positive Analysten‑Stimmung der kaum vorhandenen Diskussion in Reddit und News.",
    "katalysatoren": [
-    "Q3‑2025 Ergebnisbericht mit erwarteter Margenverbesserung",
-    "Inbetriebnahme neuer Gas‑Turbinen‑Anlagen in Asien",
-    "Auftragseingang bei Siemens Gamesa nach Verbesserungen bei Turbinenzuverlässigkeit"
+    "Auslieferung neuer SG‑8‑Gasturbinen und Serviceverträge im 2024‑Geschäftsjahr",
+    "Auftragseingänge im Grid‑Technologies‑Segment, insbesondere in den USA und Europa",
+    "Mögliche Restrukturierung oder Spin‑off der Siemens‑Gamesa‑Sparte zur Margenverbesserung"
    ]
   },
   "RHM.DE": {
@@ -486,11 +476,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "35.8 Mrd"
+     "35.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "16,4"
+     "16,5"
     ],
     [
      "Umsatzwachstum",
@@ -498,13 +488,13 @@
     ],
     [
      "Kursziel",
-     "1181 EUR"
+     "1177 EUR"
     ]
    ],
    "quellen": [
     [
      "Analysten",
-     "17 Kauf / 5 Halten / 0 Verkauf"
+     "16 Kauf / 6 Halten / 0 Verkauf"
     ],
     [
      "Newsletter",
@@ -523,12 +513,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Rheinmetall profitiert von starkem Umsatzwachstum (+36 %), einem niedrigen erwarteten KGV von 16,4 und einer überwiegend positiven Analystenmeinung (17 Buy, 5 Hold). Die steigenden Verteidigungsausgaben in Deutschland und den USA sowie ein umfangreicher Auftragsbestand im Fahrzeug‑ und Rüstungsgeschäft unterstützen die Erwartung weiter steigender Erträge.",
-   "dagegen": "Das Unternehmen ist stark von staatlichen Rüstungsetats abhängig, die bei politischen Änderungen oder Haushaltskürzungen schnell zurückgehen können. Die Bewertung erscheint im Vergleich zu anderen Rüstungsherstellern relativ hoch, und das Fehlen von Insider‑ oder Short‑Positionen lässt mögliche Risiken unklar erscheinen.",
+   "dafuer": "Rheinmetall profitiert von steigenden Verteidigungsausgaben in Deutschland und Europa, was das Auftragsvolumen im Vehicle‑Systems‑ und Weapon‑Segments erhöht. Das Unternehmen weist ein robustes Umsatzwachstum von 36 % und ein moderates KGV von 16,5 auf, was im Vergleich zur Branche attraktiv erscheint.",
+   "dagegen": "Die Abhängigkeit von staatlichen Rüstungsetats macht Rheinmetall anfällig für politische Budgetkürzungen. Die Bewertung von 1177 € Kursziel impliziert ein hohes Kurs‑Gewinn‑Verhältnis, das bei schwächerer Auftragslage Druck erzeugen kann. Zudem birgt die Konzentration auf Rüstung ein Reputations‑ und ESG‑Risiko.",
    "katalysatoren": [
-    "Veröffentlichung des deutschen Verteidigungsbudgets 2025",
-    "Ergebnisbericht Q3 2024",
-    "Zuteilung neuer US‑Verteidigungsaufträge für Fahrzeug‑ und Elektroniksysteme"
+    "Erhöhung des deutschen Bundesverteidigungsbudgets 2025",
+    "Auslieferung neuer Leopard‑2‑ und Boxer‑Fahrzeuge an NATO‑Partner",
+    "Markteintritt der Electronic‑Solutions‑Division in den US‑Verteidigungsmarkt"
    ]
   },
   "ASML.AS": {
@@ -539,11 +529,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "468.7 Mrd"
+     "465.4 Mrd"
     ],
     [
      "KGV (erw.)",
-     "21,4"
+     "21,2"
     ],
     [
      "Umsatzwachstum",
@@ -576,12 +566,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Starkes Umsatzwachstum von +55 % und führende Stellung im EUV‑Lithografie‑Markt sichern ASML robuste Preis‑ und Margenentwicklung. Die Analysten‑Stimmung ist überwiegend positiv (38 Buy, 2 Hold, 1 Sell), das Kursziel von 2 076 € reflektiert erwartete Gewinnsteigerungen.",
-   "dagegen": "Das aktuelle KGV von 21,4 gilt im Vergleich zu historischen Werten als hoch, was bei einer Abschwächung der Chip‑Nachfrage die Bewertung stark belasten könnte. ASML ist zudem stark von wenigen Großkunden abhängig, was das Risiko bei Auftragsrückgängen erhöht.",
+   "dafuer": "ASML dominiert den EUV-Markt, was ihm langfristige Preisgestaltungsmacht verleiht. Das Unternehmen verzeichnet ein starkes Umsatzwachstum von 55 % und ein moderates KGV von 21,2, was im Vergleich zu Peer‑Group‑Durchschnitt attraktiv erscheint. Analysten‑Consensus ist mit 38 Buy‑Ratings überwältigend positiv.",
+   "dagegen": "Das KGV von 21,2 könnte im Kontext der hohen Marktkapitalisierung von 465 Mrd. € überbewertet sein, wenn das Wachstum nicht nachhaltig bleibt. Fehlende Insider‑Meldungen und kaum Diskussionen in Reddit oder Newslettern deuten auf Informationslücken hin. Ein einzelner Verkauf‑Rating signalisiert mögliche Risiken.",
    "katalysatoren": [
-    "Q4‑2026 Ergebnisveröffentlichung mit Fokus auf Umsatz‑ und Margenentwicklung",
-    "Markteinführung des nächsten High‑NA‑EUV‑Systems",
-    "Großaufträge von Schlüssel‑Kunden (z. B. TSMC, Samsung) oder EU‑Subventionsprogramme für Halbleiter"
+    "Start der High‑NA EUV‑Produktionslinie voraussichtlich 2025, erweitert Technologie‑Vorsprung.",
+    "Quartalsbericht Q4 2024: Auftragsbestand, Margenentwicklung und Cash‑Flow‑Analyse.",
+    "Große Investitionsankündigungen von TSMC, Samsung oder Intel für neue Fertigungsstätten."
    ]
   },
   "SU.PA": {
@@ -592,11 +582,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "135.3 Mrd"
+     "136.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "18,3"
+     "18,5"
     ],
     [
      "Umsatzwachstum",
@@ -629,13 +619,9 @@
      "1648,06 % ueber 1700 Halter"
     ]
    ],
-   "dafuer": "Die Analystenmeinung ist überwiegend positiv (19 Kauf, 4 Halten). Das Unternehmen verzeichnet ein Umsatzwachstum von 10 % und ein moderates KGV von 18,3, was im Branchenvergleich attraktiv erscheint. Das breit gefächerte Portfolio in Energie‑Management, Industrie‑Automation und erneuerbaren Lösungen stärkt das langfristige Wachstumspotenzial.",
-   "dagegen": "Ein extrem hoher Short‑Interest von 1648 % (über 1.700 Haltern) signalisiert Skepsis und mögliche Kursvolatilität. Es gibt keine Insider‑Transaktionen, was auf fehlende positive Signale hindeuten könnte. Die geringe Reddit‑Präsenz und das Fehlen von Nachrichten deuten auf ein geringes Marktinteresse hin.",
-   "katalysatoren": [
-    "Q3‑2024 Ergebnisveröffentlichung mit Fokus auf Umsatz‑ und Margenentwicklung",
-    "Markteinführung einer neuen Micro‑Grid‑Lösung für industrielle Kunden",
-    "Ankündigung einer strategischen Partnerschaft oder Akquisition im Solar‑/Wind‑Sektor"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "GEV": {
    "ticker": "GEV",
@@ -645,11 +631,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "212.5 Mrd"
+     "216.8 Mrd"
     ],
     [
      "KGV (erw.)",
-     "30,6"
+     "31,2"
     ],
     [
      "Umsatzwachstum",
@@ -694,11 +680,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "29.0 Mrd"
+     "29.3 Mrd"
     ],
     [
      "KGV (erw.)",
-     "39,8"
+     "40,2"
     ],
     [
      "Umsatzwachstum",
@@ -731,9 +717,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Die Analystenmeinung ist überwiegend positiv (19 Buy, 2 Hold). Das Unternehmen profitiert von langfristiger Nachfrage nach Kernenergie und verfügt über integrierte Wertschöpfungsketten in Uran, Fuel Services und Westinghouse. Das Kursziel von 114 USD liegt über dem aktuellen Kurs, was Aufwärtspotenzial suggeriert.",
+   "dagegen": "Das KGV von 40,2 ist hoch, das Umsatzwachstum liegt mit +1 % kaum über der Inflationsrate. Es gibt kaum Insider‑Aktivität und keine bekannten Short‑Positionen, was auf ein geringes Interesse seitseitiger Marktteilnehmer hindeuten kann. Regulatorische Risiken im Nuklearbereich bleiben bestehen.",
+   "katalysatoren": [
+    "Ankündigungen neuer Lieferverträge für Uran oder Kernbrennstoff durch große Versorgungsunternehmen",
+    "Ergebnisse aus Explorationen neuer Minenprojekte, die die Reserven erweitern könnten",
+    "Politische Entscheidungen zur Wiederaufnahme oder zum Ausbau von Kernkraftwerken in den USA, Europa oder Asien"
+   ]
   },
   "FCX": {
    "ticker": "FCX",
@@ -743,11 +733,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "75.2 Mrd"
+     "76.2 Mrd"
     ],
     [
      "KGV (erw.)",
-     "12,5"
+     "12,7"
     ],
     [
      "Umsatzwachstum",
@@ -773,7 +763,7 @@
     ],
     [
      "Insider",
-     "0 Kaeufe / 8 Verkaeufe"
+     "0 Kaeufe / 7 Verkaeufe"
     ],
     [
      "Shorts",
@@ -792,11 +782,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.783.1 Mrd"
+     "3.663.6 Mrd"
     ],
     [
      "KGV (erw.)",
-     "9,4"
+     "9,1"
     ],
     [
      "Umsatzwachstum",
@@ -822,7 +812,7 @@
     ],
     [
      "Insider",
-     "0 Kaeufe / 7 Verkaeufe"
+     "0 Kaeufe / 8 Verkaeufe"
     ],
     [
      "Shorts",
@@ -835,6 +825,51 @@
   }
  },
  "shorts": [
+  {
+   "land": "NL",
+   "halter": "Citadel Advisors LLC",
+   "emittent": "Fugro N.V.",
+   "prozent": 1.3,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "Arrowstreet Capital, Limited Partnership",
+   "emittent": "IMCD N.V.",
+   "prozent": 0.79,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "Two Sigma Investments, LP",
+   "emittent": "Alfen N.V.",
+   "prozent": 0.67,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "Actus Ray Partners Limited",
+   "emittent": "Fugro N.V.",
+   "prozent": 0.58,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "Numeric Investors LLC",
+   "emittent": "TomTom N.V.",
+   "prozent": 0.56,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
   {
    "land": "UK",
    "halter": "Anavio Capital Partners LLP",
@@ -1059,75 +1094,22 @@
    "datum": "2019-06-12",
    "status": "aufgestockt",
    "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 14.08,
-   "datum": "2019-06-11",
-   "status": "aufgestockt",
-   "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.82,
-   "datum": "2019-06-10",
-   "status": "aufgestockt",
-   "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "GUEVOURA FUND LTD",
-   "emittent": "HAMMERSON PLC",
-   "prozent": 13.78,
-   "datum": "2020-09-24",
-   "status": "aufgestockt",
-   "zuvor": 0.57
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.68,
-   "datum": "2019-06-07",
-   "status": "aufgestockt",
-   "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.5,
-   "datum": "2019-06-06",
-   "status": "aufgestockt",
-   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 0,
+  "neu_diese_woche": 5,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
   },
   "aktivster_halter": {
    "name": "Marshall Wace LLP",
-   "anzahl": 14034
+   "anzahl": 14033
   },
   "gesamt": 107395
  },
  "gespraech": [],
  "termine": [
-  {
-   "datum": "2026-12-03",
-   "zeit": "",
-   "region": "us",
-   "was": "FOMC Press Release",
-   "konsens": "",
-   "wucht": "hoch"
-  },
   {
    "datum": "2026-12-04",
    "zeit": "",
@@ -1215,8 +1197,16 @@
    "was": "Real Personal Income for States",
    "konsens": "",
    "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-10",
+   "zeit": "",
+   "region": "us",
+   "was": "Research Consumer Price Index",
+   "konsens": "",
+   "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 152,
+ "meldungen_gesamt": 148,
  "llm_aktiv": true
 }
