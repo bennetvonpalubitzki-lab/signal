@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-04T07:02",
- "lauf": "2026120407",
+ "stand": "2026-12-04T18:31",
+ "lauf": "2026120418",
  "synthese": {
-  "kern": "Geopolitische und regulatorische Spannungen um KI und Kapitalflüsse überschattet Marktoptimismus.",
-  "erlaeuterung": "Die Meldungen verbinden technologische Transferrisiken, regulatorische Eingriffe und steigende Vermögenskonzentration, was auf wachsende Unsicherheit hinweist. Der Markt fokussiert weiterhin auf kurzfristige Liquidität und Risikoappetit, vernachlässigt jedoch die langfristigen geopolitischen und regulatorischen Belastungen."
+  "kern": "Der Markt fokussiert Nvidia‑Skandal, übersieht jedoch wachsende KI‑Sicherheitsrisiken und die beschleunigte Energiewende.",
+  "erlaeuterung": "Während die Nvidia‑Aktie stark fällt, treiben neue KI‑Bedrohungen und regulatorische Unsicherheiten das Risiko‑Appetit‑Perzeptum nach unten. Gleichzeitig erhöhen Investitionen in erneuerbare Netze und steigende E‑Auto‑Absätze strukturelle Chancen, die vom Markt kaum beachtet werden."
  },
  "regime": [
   {
@@ -26,8 +26,8 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 85,
-     "delta": 0
+     "wert": 90,
+     "delta": 6
     }
    }
   },
@@ -36,15 +36,15 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 69,
-     "delta": 3
+     "wert": 67,
+     "delta": 1
     },
     "eur": {
-     "wert": 74,
-     "delta": -7
+     "wert": 75,
+     "delta": -5
     }
    },
-   "differenz": 5
+   "differenz": 8
   },
   {
    "name": "risikoappetit",
@@ -52,7 +52,7 @@
    "spuren": {
     "glob": {
      "wert": 27,
-     "delta": 20
+     "delta": 9
     }
    }
   },
@@ -76,47 +76,99 @@
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 76,
-     "delta": 0
+     "wert": 77,
+     "delta": 1
     }
    }
   }
  ],
  "cluster": [
   {
-   "id": "1b56de52",
-   "titel": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
-   "anriss": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr?",
+   "id": "3cbfdfce",
+   "titel": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+   "anriss": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
     "SPIEGEL Wirtschaft",
     "Tagesschau Wirtschaft",
-    "heise",
     "manager magazin"
    ],
    "anzahl": 9,
    "links": [
+    "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
     "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
     "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html",
     "https://www.spiegel.de/wirtschaft/jensen-huang-der-ich-weiss-es-nicht-mehr-so-genau-ceo-von-nvidia-in-der-senatsanhoerung-a-d990a694-fa70-4a57-a44e-8cefab48a228#ref=rss",
-    "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html"
+    "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-chef-wehrt-sich-im-us-senat-gegen-vorwuerfe-a-72b10886-c387-4244-9362-237123861e48#ref=rss"
    ],
-   "punkte": 28,
-   "text": "Nvidia‑CEO Jensen Huang bestätigte vor dem US‑Senat, dass Nvidia‑Chips illegal nach China weitergeleitet wurden. Der Vorfall erhöht das regulatorische Risiko für Nvidia und verdeutlicht die Durchsetzung von US‑Exportkontrollen gegenüber chinesischen Chip‑Herstellern.",
-   "positiv": [
-    "Chinesische Halbleidhersteller (potenziell)"
-   ],
+   "punkte": 26,
+   "text": "Nvidia‑CEO Jensen Huang gab in einer mehrstündigen US‑Senatsanhörung zugegeben, dass Nvidia‑Chips nach China gelangt sind. Die Affäre löst bei Investoren Bedenken hinsichtlich US‑China‑Technologieexporten aus.",
+   "positiv": [],
    "negativ": [
-    "Nvidia",
-    "US‑Technologie‑Exportsektor"
+    "Nvidia-Aktie",
+    "Halbleiter‑Branche",
+    "US‑China‑Technologie‑Export"
    ]
   },
   {
-   "id": "0a4ac4b3",
-   "titel": "Börse am 4. Dezember: Sechs Punkte, die für Anleger heute wichtig sind",
-   "anriss": "Vor der Fed-Sitzung in der kommenden Woche halten sich Anlegerinnen und Anleger zurück. Neue Impulse könnte heute der US-Arbeitsmarktbericht liefern.",
+   "id": "30a46c51",
+   "titel": "Kryptowährung: Bitcoin verliert weiter – und rutscht unter 50.000 Dollar",
+   "anriss": "Auf Wochensicht verliert die digitale Währung mehr als 18 Prozent. Grund für die Verunsicherung war eine gemeinsame Warnung von US-Techkonzernen vor Risiken bei der Datenverschlüsselung.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 5,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-rutscht-unter-50.000-dollar/100275002.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
+    "https://www.spiegel.de/wirtschaft/bitcoin-kurs-bricht-ein-weil-ki-die-verschluesselung-knacken-koennte-a-1eefff8c-17b2-47b7-95ba-a3720c149033#ref=rss",
+    "https://www.manager-magazin.de/finanzen/boerse/bitcoin-droht-sturz-unter-50-000-dollar-kryptowaehrung-laut-experten-durch-ki-existenziell-bedroht-a-8a6f8bd5-2ef8-4c15-9038-5b8e1c7c7f33#ref=rss"
+   ],
+   "punkte": 20,
+   "text": "Der Bitcoin‑Preis fiel in der letzten Woche um mehr als 18 % und durchbrach die 50.000‑Dollar‑Marke nach einer gemeinsamen Warnung großer US‑Tech‑Unternehmen zu Verschlüsselungsrisiken. Die Kursentwicklung belastet das gesamte Krypto‑Segment.",
+   "positiv": [],
+   "negativ": [
+    "Bitcoin",
+    "Kryptowährungen",
+    "Krypto‑Markt"
+   ]
+  },
+  {
+   "id": "32aeb430",
+   "titel": "Börse: KI-Firma Anthropic rückt in Nasdaq 100 auf",
+   "anriss": "Erst im November ist das Unternehmen an die Börse gegangen. Mit dem Aufstieg an die Technologiebörse folgt es anderen großen Tech-Firmen wie SpaceX. Ein Kursanstieg ist aber nicht garantiert.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 4,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/maerkte/boerse-ki-firma-anthropic-rueckt-in-nasdaq-100-auf/100274952.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html",
+    "https://www.manager-magazin.de/unternehmen/tech/tech-update-news-zu-openai-anthropic-langdock-nvidia-sap-spotify-tesla-a-c482a8fb-3fdf-4646-9df0-c0bf17880079#ref=rss",
+    "https://www.manager-magazin.de/unternehmen/tech/openai-ki-pionier-verfehlt-interne-umsatzziele-ki-aktien-unter-druck-a-88c8fe9c-8ec5-4a5b-bdaa-215fc164a1b9#ref=rss"
+   ],
+   "punkte": 15,
+   "text": "Anthropic, ein KI‑Start‑up, wurde im November an die Börse gebracht und rückt nun in den Nasdaq‑100 auf. Der Indexaufstieg stärkt das Profil von KI‑Unternehmen, ohne dass ein Kursanstieg garantiert ist.",
+   "positiv": [
+    "Anthropic-Aktie",
+    "KI‑Branche",
+    "Nasdaq‑100"
+   ],
+   "negativ": []
+  },
+  {
+   "id": "88af9d55",
+   "titel": "Dow, S&P 500, Nasdaq: Wall Street notiert im Minus – Nvidia-Aktie fällt mehr als acht Prozent",
+   "anriss": "An den US-Börsen trübt sich die Stimmung zum Wochenschluss ein. Besonders belasten Anlegerinnen und Anleger Sorgen rund um Künstliche Intelligenz.",
    "region": "dach",
    "quellen": [
     "Handelsblatt Finanzen",
@@ -124,156 +176,109 @@
    ],
    "anzahl": 4,
    "links": [
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-notiert-im-minus-nvidia-aktie-faellt/100275073.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-japanischer-leitindex-rutscht-ab-ki-sorgen-belasten/100274981.html",
     "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-im-minus-ki-sorgen-und-warten-auf-us-jobdaten-belasten/100274981.html",
-    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html"
+    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html"
    ],
-   "punkte": 14,
-   "text": "Am 4. Dezember zeigen sich Anleger zurückhaltend vor der anstehenden Fed‑Sitzung, während der US‑Arbeitsmarktbericht als möglicher Impuls gilt. Die Unsicherheit drückt kurzfristig auf US‑Aktien, während sichere Staatsanleihen bei schwächeren Beschäftigungszahlen profitieren könnten.",
-   "positiv": [
-    "US‑Staatsanleihen (bei schwachem Arbeitsmarkt)"
-   ],
+   "punkte": 15,
+   "text": "Zum Wochenschluss notierten Dow, S&P 500 und Nasdaq im Minus, wobei die Nvidia‑Aktie um mehr als acht Prozent fiel. Die allgemeine Marktstimmung wird durch Sorgen um die Nachhaltigkeit von KI‑Investitionen getrübt.",
+   "positiv": [],
    "negativ": [
-    "US‑Aktien (Kurzfrist‑Abwärtsdruck)"
+    "Nvidia-Aktie",
+    "US‑Aktienmarkt",
+    "KI‑Branche"
    ]
   },
   {
-   "id": "aa52f76b",
-   "titel": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
-   "anriss": "Die Superreichen werden immer reicher - und es gibt immer mehr von ihnen. Das hat die Schweizer Großbank UBS in einer Studie errechnet. Demnach leben weltweit mehr als 3.000 Milliardäre, knapp 200 von ihnen in Deutschland.",
-   "region": "dach",
-   "quellen": [
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 4,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html",
-    "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html",
-    "https://www.spiegel.de/wirtschaft/milliardaere-zahl-steigt-auf-rekordhoch-deutschland-ist-spitzenreiter-in-europa-a-ed0970ff-3fea-4406-b93b-fab2041bce5a#ref=rss",
-    "https://www.manager-magazin.de/finanzen/geldanlage/milliardaere-zahl-steigt-weltweit-auf-rekordhoch-deutschland-legt-staerker-zu-a-acdd90b0-27b0-44d5-8c8d-9a12713fc449#ref=rss"
-   ],
-   "punkte": 14,
-   "text": "Die UBS‑Studie verzeichnet weltweit über 3 000 Milliardäre, ein Rekordhoch, wobei fast 200 in den USA leben. Das wachsende Vermögen der Superreichen stärkt die Nachfrage nach Luxusgütern und Wealth‑Management‑Dienstleistungen.",
-   "positiv": [
-    "Luxusgüterbranche",
-    "Vermögensverwaltung/Wealth‑Management"
-   ],
-   "negativ": []
-  },
-  {
-   "id": "2829bae0",
-   "titel": "Qwen4-35B-A3B",
-   "anriss": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 501 # Comments: 99",
+   "id": "069c8daa",
+   "titel": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "anriss": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 324 # Comments: 209",
    "region": "global",
    "quellen": [
     "Hacker News Top"
    ],
-   "anzahl": 12,
+   "anzahl": 13,
    "links": [
-    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-    "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-    "https://nixos.org/blog/announcements/2026/nixos-2611/",
-    "https://tailscale.com/blog/pqc-key-exchange"
+    "https://an.dywa.ng/ecc.html",
+    "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+    "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+    "https://www.gotpqc.com"
    ],
-   "punkte": 14,
-   "text": "Qwen4‑35B‑A3B, ein neues 35‑Billion‑Parameter‑KI‑Modell, wird auf Hacker‑News diskutiert und erhält breite Aufmerksamkeit. Die Veröffentlichung stärkt das Interesse an fortgeschrittener generativer KI und kann die Nachfrage nach KI‑Hardware und Cloud‑Rechenleistung ankurbeln.",
-   "positiv": [
-    "KI‑Hardware‑ und Cloud‑Anbieter",
-    "KI‑Software‑Entwickler"
-   ],
-   "negativ": [
-    "Ältere KI‑Modelle ohne Weiterentwicklung"
-   ]
+   "punkte": 15,
+   "text": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 324 # Comments: 209",
+   "positiv": [],
+   "negativ": []
   },
   {
-   "id": "ceda951a",
-   "titel": "Finanzaufsicht: Bafin billigt Prospekt für israelische Staatsanleihen",
-   "anriss": "Israel hat in Deutschland einen Antrag gestellt, nachdem Genehmigungen für die Ausgabe von Bonds in Luxemburg und Irland nach öffentlichen Protesten ausgelaufen waren.",
+   "id": "bde70f2c",
+   "titel": "Unicredit: Commerzbank-Chefaufseher Weidmann lehnt vorzeitigen Rückzug des Aufsichtsrats ab",
+   "anriss": "Der Aufsichtsratschef der Commerzbank weist die Forderung von Unicredit nach einer Amtsniederlegung des Kontrollgremiums zurück. Der Aktienkurs des Instituts gerät immer stärker unter Druck.",
    "region": "dach",
    "quellen": [
     "Handelsblatt Finanzen",
-    "SPIEGEL Wirtschaft"
-   ],
-   "anzahl": 2,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/finanzaufsicht-bafin-billigt-prospekt-fuer-israelische-staatsanleihen/100274705.html",
-    "https://www.spiegel.de/wirtschaft/bafin-genehmigt-vertrieb-israelischer-staatsanleihen-a-aeb26f39-4741-4a8d-a535-754616768832#ref=rss"
-   ],
-   "punkte": 13,
-   "text": "Israel hat in Deutschland einen Antrag gestellt, nachdem Genehmigungen für die Ausgabe von Bonds in Luxemburg und Irland nach öffentlichen Protesten ausgelaufen waren.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "a23629c0",
-   "titel": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen",
-   "anriss": "Falsche Shops auf Facebook, Fake-Profile von Promis auf Instagram: Häufig fallen Nutzer auf solche Werbeanzeigen rein. Die EU wirft dem Mutterkonzern Meta vor, zu wenig dagegen zu unternehmen - und droht mit einer Milliardenstrafe.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
     "Tagesschau Wirtschaft",
-    "heise"
+    "manager magazin"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/eu-kommission-prangert-milliardenfachen-betrug-auf-instagram-und-facebook-an-accg-201740969.html",
-    "https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-chefaufseher-weidmann-lehnt-rueckzug-des-aufsichtsrats-ab/100275027.html",
+    "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
+    "https://www.manager-magazin.de/unternehmen/banken/commerzbank-chefin-bettina-orlopp-an-belegschaft-lasst-euch-nicht-entmutigen-a-69a70b78-a147-497f-994f-f4c8b40625e7#ref=rss"
    ],
-   "punkte": 12,
-   "text": "Falsche Shops auf Facebook, Fake-Profile von Promis auf Instagram: Häufig fallen Nutzer auf solche Werbeanzeigen rein. Die EU wirft dem Mutterkonzern Meta vor, zu wenig dagegen zu unternehmen - und droht mit einer Millia",
+   "punkte": 13,
+   "text": "Der Aufsichtsratschef der Commerzbank weist die Forderung von Unicredit nach einer Amtsniederlegung des Kontrollgremiums zurück. Der Aktienkurs des Instituts gerät immer stärker unter Druck.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "2f390a02",
-   "titel": "Wirtschaft vor acht vom 03.12.2026",
-   "anriss": "Wirtschaft vor acht vom 03.12.2026",
+   "id": "39043f98",
+   "titel": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
+   "anriss": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden. Sie soll Strom von NRW nach Baden-Württemberg transportieren - und später Windenergie von der Küste.",
    "region": "dach",
    "quellen": [
+    "FAZ Wirtschaft",
     "SPIEGEL Wirtschaft",
     "Tagesschau Wirtschaft"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.tagesschau.de/video/video-1694764.html",
-    "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1694340.html",
-    "https://www.spiegel.de/wirtschaft/soziales/wirtschaftsweise-veroeffentlichen-von-gericht-gekippten-verhaltenskodex-a-526850f3-4b8b-4958-890d-4786b611d69c#ref=rss"
+    "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
+    "https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb-a-cbc8ed7a-3224-4444-9856-19b99ac23da1#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ultranet-in-betrieb-erste-stromautobahn-transportiert-windstrom-in-den-suedwesten-accg-201743615.html"
    ],
-   "punkte": 10,
-   "text": "Wirtschaft vor acht vom 03.12.2026",
+   "punkte": 12,
+   "text": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden. Sie soll Strom von NRW nach Baden-Württemberg transportieren - und später Windenergie von der Küs",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "610c40f6",
-   "titel": "Anthropic und OpenAI: Cybersicherheit als neues Geschäftsmodell",
-   "anriss": "Die großen KI-Labore haben einen höchst lukrativen Markt für sich entdeckt, den sie sich selbst geschaffen haben: das Aufspüren von Sicherheitslücken im KI-Zeitalter. Nicht nur OpenAI-Mitgründer Greg Brockman hofft auf Milliarden. Der ehemalige Nischensektor läuft heiß.",
+   "id": "7b61c5a3",
+   "titel": "Im November mehr reine E-Autos als Hybride verkauft",
+   "anriss": "Deutschlands Autofahrer steigen zunehmend auf Elektro um: Im November wurden mehr Autos ausschließlich mit E-Antrieb als Hybridfahrzeuge neu zugelassen. Benziner und Diesel verlieren weiter an Bedeutung.",
    "region": "dach",
    "quellen": [
-    "heise",
-    "manager magazin"
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.manager-magazin.de/unternehmen/tech/anthropic-und-openai-cybersicherheit-als-neues-geschaeftsmodell-a-10803416-9a5e-4e42-9f67-d684485f5145#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/tech/tech-update-news-zu-openai-anthropic-langdock-nvidia-sap-spotify-tesla-a-c482a8fb-3fdf-4646-9df0-c0bf17880079#ref=rss",
-    "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
+    "https://www.spiegel.de/wirtschaft/kfz-steuer-finanzministerium-denkt-ueber-abschaffung-des-steuerprivilegs-fuer-e-autos-nach-a-6459a820-63f6-42e4-99b5-ff118170cf60#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/finanzministerium-plant-offenbar-kfz-steuer-fuer-e-autos-ab-2031-accg-201743620.html"
    ],
-   "punkte": 10,
-   "text": "Die großen KI-Labore haben einen höchst lukrativen Markt für sich entdeckt, den sie sich selbst geschaffen haben: das Aufspüren von Sicherheitslücken im KI-Zeitalter. Nicht nur OpenAI-Mitgründer Greg Brockman hofft auf M",
+   "punkte": 12,
+   "text": "Deutschlands Autofahrer steigen zunehmend auf Elektro um: Im November wurden mehr Autos ausschließlich mit E-Antrieb als Hybridfahrzeuge neu zugelassen. Benziner und Diesel verlieren weiter an Bedeutung.",
    "positiv": [],
    "negativ": []
   }
  ],
  "ketten": [],
  "gegenthese": {
-  "konsens": "Markt sieht Nvidias China‑Umleitung als Hinweis auf steigende regulatorische Risiken, während die UBS‑Milliardärrekordzahl und die Bafin‑Zulassung israelischer Anleihen das Vertrauen in globale Kapitalflüsse stärken; KI‑Sicherheit wird als Wachstumsfeld bewertet.",
-  "gegen": "Stärkstes Gegenargument: zunehmende geopolitische Spannungen und mögliche Strafzahlungen (z. B. Meta) könnten das Vertrauen dämpfen und die positiven Effekte von Anleihen‑Zulassung und Milliardär‑Zuwachs überlagern."
+  "konsens": "Derzeit herrscht ein kurzfristiger Risikoaversion‑Trend: Nvidias Kursrückgang, Bitcoin unter 50 000 $, schwache US‑Indizes; Anleger erwarten Korrektur nach starkem AI‑Rally.",
+  "gegen": "Gegenargument: Fundamentale AI‑Nachfrage, steigende EV‑Absätze und langfristige Wachstumsperspektiven von Nvidia und Anthropic unterstützen ein übergeordnetes Aufwärtspotenzial."
  },
  "matrix": [
   {
@@ -390,11 +395,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "113.5 Mrd"
+     "110.6 Mrd"
     ],
     [
      "KGV (erw.)",
-     "15,0"
+     "14,7"
     ],
     [
      "Umsatzwachstum",
@@ -412,7 +417,7 @@
     ],
     [
      "Newsletter",
-     "in 2 Clustern"
+     "nicht erwaehnt"
     ],
     [
      "Reddit",
@@ -427,9 +432,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Die Analystenmeinung ist stark positiv (22 Kauf‑Empfehlungen). Das Kurs‑Gewinn‑Verhältnis von 14,7 liegt im historischen Mittelfeld, das Umsatzwachstum von +23 % signalisiert robuste Nachfrage. Das Kursziel von 192 € impliziert ein erhebliches Aufwärtspotenzial gegenüber dem aktuellen Kurs.",
+   "dagegen": "Das Unternehmen ist stark von Gas‑ und Dampfturbinen abhängig, was in einer Dekarbonisierungsphase Risiken birgt. Das KGV mag moderat erscheinen, doch die Bewertung von 110,6 Mrd. € könnte überhöht sein, wenn die erwarteten Wachstumsraten nicht realisiert werden. Quellenlage ist einseitig, keine Gegenstimmen aus anderen Medien.",
+   "katalysatoren": [
+    "Veröffentlichung des nächsten Quartals‑ bzw. Halbjahres‑Ergebnisses",
+    "Fortschritt und Auftragszuwachs bei Siemens Gamesa‑Windturbinen",
+    "Abschluss großer Service‑ und Digitalisierungsverträge im Gas‑Services‑Segment"
+   ]
   },
   "RHM.DE": {
    "ticker": "RHM.DE",
@@ -439,11 +448,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "35.7 Mrd"
+     "37.3 Mrd"
     ],
     [
      "KGV (erw.)",
-     "16,5"
+     "17,2"
     ],
     [
      "Umsatzwachstum",
@@ -451,7 +460,7 @@
     ],
     [
      "Kursziel",
-     "1159 EUR"
+     "1151 EUR"
     ]
    ],
    "quellen": [
@@ -476,12 +485,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmehrheit (16 Kauf‑Empfehlungen) spricht für Rheinmetall, unterstützt durch ein starkes Umsatzwachstum von +36 % und ein moderates KGV von 16,5, was im Vergleich zur Branche attraktiv erscheint. Das breit diversifizierte Portfolio in Fahrzeug‑, Waffen‑ und Elektronik‑Sektoren profitiert von steigenden Verteidigungsausgaben weltweit.",
-   "dagegen": "Gegen Rheinmetall spricht die dünne Informationslage: keine Newsletter‑Analysen, kaum Reddit‑Diskussion und keine Insider‑Meldungen, was die Transparenz einschränkt. Das Unternehmen bleibt stark von staatlichen Beschaffungsentscheidungen abhängig, und das Kursziel von 1159 € impliziert eine hohe Bewertung, die bei Budgetkürzungen schnell korrigiert werden könnte.",
+   "dafuer": "Analysten bewerten Rheinmetall stark (16 Buy, 6 Hold, kein Sell). Das Unternehmen verzeichnet ein starkes Umsatzwachstum von +36 % und ein moderates forward KGV von 17,2, was auf solide Ertragskraft hinweist. Das Kursziel von 1151 EUR impliziert weiteres Aufwärtspotenzial.",
+   "dagegen": "Die Quellenlage ist einseitig: Neben Analysten kaum Erwähnung in Reddit, Newslettern oder Insider‑Reports, keine Short‑Positionen. Das Fehlen unabhängiger Meinungen und die Konzentration auf Analystenmeinungen erhöhen das Risiko von Bewertungsbias. Zudem kann das hohe Wachstum nicht garantiert werden.",
    "katalysatoren": [
-    "Ankündigung des deutschen Rüstungsbudgets 2027, das zusätzliche Aufträge für gepanzerte Fahrzeuge sichern könnte.",
-    "Abschluss eines Großauftrags mit der NATO für elektronische Verteidigungssysteme.",
-    "Beginn der Serienproduktion des neuen Kampfpanzer‑Prototyps, für den bereits Vorlaufaufträge vorliegen."
+    "Vertragszusage für neue Panzerplattformen bei der Bundeswehr (2027‑Fertigstellung)",
+    "Ausbau des Elektronik‑Solutions‑Segments durch Aufträge aus dem NATO‑Programm",
+    "Erhöhte Verteidigungsausgaben in Europa infolge geopolitischer Spannungen"
    ]
   },
   "ASML.AS": {
@@ -492,11 +501,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "487.1 Mrd"
+     "476.0 Mrd"
     ],
     [
      "KGV (erw.)",
-     "22,4"
+     "21,7"
     ],
     [
      "Umsatzwachstum",
@@ -504,7 +513,7 @@
     ],
     [
      "Kursziel",
-     "2076 EUR"
+     "2064 EUR"
     ]
    ],
    "quellen": [
@@ -529,13 +538,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "ASML dominiert den EUV‑Lithografie‑Markt, profitiert von starkem Umsatzwachstum (+55 %) und hohen Eintrittsbarrieren. Die Mehrheit der Analysten (38 Buy) signalisiert Vertrauen. Das Kursziel von 2 076 € impliziert weiteres Aufwärtspotenzial, während das KGV von 22,4 noch moderat erscheint.",
-   "dagegen": "Das KGV von 22,4 ist im Vergleich zu historischen Werten hoch, was die Bewertung belastet. Ein einziger Analyst empfiehlt Verkauf, was auf mögliche Risiken hinweist. Die Abhängigkeit von der Halbleiternachfrage und geopolitischen Exportbeschränkungen, insbesondere gegenüber China, könnte das Wachstum bremsen.",
-   "katalysatoren": [
-    "Q4 2024: Auslieferung neuer High‑NA‑EUV‑Systeme",
-    "2025: Serienstart der High‑NA‑EUV‑Werkzeuge",
-    "TSMC‑ und Samsung‑Investitionen in EUV‑fähige Fertigungslinien"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "SU.PA": {
    "ticker": "SU.PA",
@@ -545,11 +550,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "139.8 Mrd"
+     "135.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "18,9"
+     "18,4"
     ],
     [
      "Umsatzwachstum",
@@ -567,7 +572,7 @@
     ],
     [
      "Newsletter",
-     "in 13 Clustern"
+     "in 10 Clustern"
     ],
     [
      "Reddit",
@@ -582,9 +587,13 @@
      "1648,06 % ueber 1700 Halter"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Marktkapitalisierung von 135,9 Mrd. €, erwartetes Umsatzwachstum von 10 % und ein erweitertes Portfolio (E‑Management, Industrie‑Automation, erneuerbare Energien) unterstützen das langfristige Wachstum. Das erweiterte Kurs‑Gewinn‑Verhältnis von 18,4 liegt im Branchen‑Durchschnitt, Analysten bewerten die Aktie mit 19 Buy‑Empfehlungen.",
+   "dagegen": "Short‑Interest von über 1.600 % (1700 Halter) widerspricht der Analysten‑Stimmung und signalisiert Skepsis. Reddit‑Erwähnungen sind kaum vorhanden, was auf geringe Retail‑Aufmerksamkeit hindeutet. Das Kursziel von 320 € impliziert eine erhebliche Aufwärtsbewegung, die bei makroökonomischer Unsicherheit und möglichen Margendruck Risiken birgt.",
+   "katalysatoren": [
+    "Q3‑2024 Ergebnisveröffentlichung mit Fokus auf erneuerbare‑Energie‑Umsätze",
+    "Markteinführung der neuen EcoStruxure‑IoT‑Plattform für Gebäudeautomation",
+    "Abschluss der geplanten Akquisition eines europäischen Mikrogrid‑Anbieters"
+   ]
   },
   "GEV": {
    "ticker": "GEV",
@@ -594,11 +603,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "222.7 Mrd"
+     "210.0 Mrd"
     ],
     [
      "KGV (erw.)",
-     "32,5"
+     "30,2"
     ],
     [
      "Umsatzwachstum",
@@ -616,7 +625,7 @@
     ],
     [
      "Newsletter",
-     "nicht erwaehnt"
+     "in 1 Clustern"
     ],
     [
      "Reddit",
@@ -631,9 +640,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Starkes Umsatzwachstum von +27 % zeigt steigende Nachfrage nach Energie‑Lösungen. Das Unternehmen ist in vier Kerntechnologien aktiv und profitiert von globalen Dekarbonisationszielen. Analysten bewerten die Aktie mit 32 Käufen gegenüber 5 Haltern, was das Vertrauen in das Geschäftsmodell widerspiegelt.",
+   "dagegen": "Das Kurs‑Gewinn‑Verhältnis von 30,2 gilt als hoch und lässt wenig Spielraum für Fehlentwicklungen. Insider verkauften viermal, während keine Käufe verzeichnet wurden, was auf mögliche Bedenken hindeutet. Die geringe Reddit‑Präsenz und das Fehlen von Short‑Positionen deuten auf begrenztes Interesse der Retail‑Investoren hin.",
+   "katalysatoren": [
+    "Veröffentlichung der Q3‑2024‑Ergebnisse",
+    "Fortschritt bei Offshore‑Windprojekten in Europa und Asien",
+    "Genehmigungen für neue Gas‑ und Kernkraftanlagen in den USA und der EU"
+   ]
   },
   "CCJ": {
    "ticker": "CCJ",
@@ -643,11 +656,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "29.6 Mrd"
+     "29.1 Mrd"
     ],
     [
      "KGV (erw.)",
-     "40,7"
+     "39,9"
     ],
     [
      "Umsatzwachstum",
@@ -692,11 +705,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "77.2 Mrd"
+     "78.1 Mrd"
     ],
     [
      "KGV (erw.)",
-     "12,8"
+     "13,0"
     ],
     [
      "Umsatzwachstum",
@@ -741,11 +754,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.635.8 Mrd"
+     "3.361.7 Mrd"
     ],
     [
      "KGV (erw.)",
-     "9,1"
+     "8,4"
     ],
     [
      "Umsatzwachstum",
@@ -778,13 +791,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmehrheit (49 Kauf, 12 Halten, 2 Verkauf) sieht in NVIDIAs über 100 % Umsatzwachstum, einem KGV von 9,1 und einer starken Position im KI‑Datencenter‑Markt klare Aufwärtspotenziale. Das Kursziel von 239 USD spiegelt das erwartete Wachstum der Compute‑&‑Networking‑Segmente wider.",
-   "dagegen": "Gegenargumente: Insiderverkäufe (7) ohne begleitende Käufe, wenige Verkaufsempfehlungen und das Risiko einer Überbewertung bei einem KGV, das trotz historisch niedrigem Niveau durch die hohe Erwartungshaltung getrieben sein könnte. Zudem besteht Abhängigkeit von KI‑Zyklen und regulatorischen Unsicherheiten.",
-   "katalysatoren": [
-    "Q3‑2024 Quartalsbericht mit erwarteten Umsatz‑ und Gewinnzahlen",
-    "Einführung der nächsten GPU‑Generation (z. B. Hopper‑Nachfolger) und damit verbundene Datencenter‑Aufträge",
-    "Großkunden‑Verträge im KI‑Bereich, z. B. mit Cloud‑Anbietern"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   }
  },
  "shorts": [
@@ -1170,6 +1179,6 @@
    "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 146,
+ "meldungen_gesamt": 162,
  "llm_aktiv": false
 }
