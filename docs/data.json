@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-08T15:47",
- "lauf": "2026120815",
+ "stand": "2026-12-08T19:11",
+ "lauf": "2026120819",
  "synthese": {
-  "kern": "Tagesspannung: Unternehmenskrisen, politische Unsicherheit und regulatorische Eingriffe bündeln sich, während der Markt die sinkende Risikoappetit‑Kluft verkennt.",
-  "erlaeuterung": "Mehrere Unternehmen wie Audi, Nvidia und Thyssenkrupp stehen vor erheblichen Problemen, parallel zu politischen und steuerlichen Entscheidungen in Deutschland. Trotz dieser Belastungen fokussieren Investoren weiterhin auf US‑Marktindikatoren, übersehen jedoch die stark negative globale Risikoappetit‑Stimmung."
+  "kern": "Alltägliche Unternehmenskrisen und regulatorische Eingriffe treiben Unsicherheit, während der Markt das steigende Insolvenzrisiko verkennt.",
+  "erlaeuterung": "Mehrere Unternehmen wie Audi, Thyssenkrupp und Nvidia stehen vor erheblichen operativen und finanziellen Herausforderungen. Gleichzeitig erhöhen steigende Insolvenzen und regulatorische Unsicherheiten das systemische Risiko, das von den Märkten kaum beachtet wird."
  },
  "regime": [
   {
@@ -51,7 +51,7 @@
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 14,
+     "wert": 15,
      "delta": -7
     }
    }
@@ -61,15 +61,15 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 40,
-     "delta": -5
+     "wert": 41,
+     "delta": -3
     },
     "eur": {
-     "wert": 4,
-     "delta": 0
+     "wert": 0,
+     "delta": -4
     }
    },
-   "differenz": 36
+   "differenz": 41
   },
   {
    "name": "geopolitik",
@@ -103,107 +103,68 @@
     "https://www.heise.de/news/Audi-Q4-e-tron-Betriebsrat-wirft-VW-Doppelzusage-fuer-Nachfolger-vor-11553457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
    "punkte": 18,
-   "text": "Der Aufsichtsrat hat beschlossen, das Audi‑Werk in Neckarsulm zu erhalten, vorausgesetzt, die Produktionskosten dort sinken. Der Betriebsrat warnt jedoch, dass bei fehlender Kostensenkung zahlreiche Arbeitsplätze in Deutschland gefährdet sein könnten.",
-   "positiv": [],
+   "text": "Der Aufsichtsrat hat den Bau eines neuen Audi‑Werks in den USA genehmigt, während das Werk in Neckarsulm erhalten bleiben soll, sofern die dortigen Kosten gesenkt werden. Der Betriebsrat warnt jedoch, dass trotz des Standorterhalts in Deutschland zahlreiche Arbeitsplätze wegfallen könnten.",
+   "positiv": [
+    "Audi‑Aktie (↑)",
+    "US‑Automobilproduktion (↑)"
+   ],
    "negativ": [
-    "Audi",
-    "Automobilindustrie"
+    "Automobilbeschäftigung in Deutschland (↓)",
+    "Deutsche Automobilbranche (↓)"
    ]
   },
   {
-   "id": "44c854a3",
-   "titel": "Nvidia-Chef Jensen Huang gerät weiter unter Druck",
-   "anriss": "Nvidia-Chef Huang gerät weiter unter Druck. Dabei geht es um Spenden für den von US-Präsident Trump geplanten Ballsaal am Weißen Haus. Außerdem widersprach der Nvidia-Chefjurist Huang in wesentlichen Punkten.",
+   "id": "0932ebab",
+   "titel": "Cyberangriffe: Finanzbranche unter Druck: Hacker greifen deutsche Fintechs und Konzerne an",
+   "anriss": "KI erhöht die Gefahren für die Finanzbranche: Hacker attackieren zwei deutsche Start-ups. Auch Munich Re registriert einen Angriff – und reagiert drastisch.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
-    "SPIEGEL Wirtschaft",
+    "Handelsblatt Finanzen",
     "Tagesschau Wirtschaft",
+    "heise",
     "manager magazin"
    ],
    "anzahl": 4,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
-    "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-justiziar-widerspricht-konzernchef-vor-us-kongress-a-1100c256-90ee-4bab-85e7-476a1981487a#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-chefjurist-tim-teter-widerspricht-jensen-huang-in-wichtigen-punkten-accg-201754276.html",
-    "https://www.manager-magazin.de/unternehmen/tech/nvidia-affaere-chefjurist-stellt-zentrale-aussagen-von-jensen-huang-infrage-a-b10f2b75-994a-4e4d-843f-ea76de762965#ref=rss"
+    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
+    "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+    "https://www.manager-magazin.de/unternehmen/dienstleister/munich-re-hackerangriff-zwingt-rueckversicherer-zur-abschaltung-von-online-diensten-a-fd93ad02-37ee-4c09-b66b-baef9364cb47#ref=rss",
+    "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
-   "punkte": 16,
-   "text": "Nvidia‑CEO Jensen Huang steht wegen einer Spendenfrage für den geplanten Ballsaal im Weißen Haus und widersprüchlichen Aussagen seines Chefjuristen unter wachsendem politischem Druck. Die Kontroverse belastet das öffentliche Bild des Unternehmens und könnte das Vertrauen von Investoren beeinträchtigen.",
-   "positiv": [],
+   "punkte": 17,
+   "text": "Mehrere deutsche Fintech‑Start‑ups wurden Ziel von Hackerangriffen, wobei auch die Munich Re von einem Cyberangriff betroffen war und drastische Gegenmaßnahmen ergriff. Die Vorfälle erhöhen das Risiko für die Finanz‑ und Versicherungsbranche und könnten die Nachfrage nach Cyber‑Versicherungen steigern.",
+   "positiv": [
+    "Cyber‑Versicherungsmarkt (↑)"
+   ],
    "negativ": [
-    "Nvidia",
-    "Halbleiter‑/KI‑Branche"
+    "Fintech‑Sektor (↓)",
+    "Versicherungsunternehmen (↓)"
    ]
   },
   {
-   "id": "bdf64402",
-   "titel": "Wall Street: US-Börsen finden neuen Halt – Tesla-Aktie aber verliert weiter an Wert",
-   "anriss": "Bei Tech-Werten zeigt sich im frühen Handel am Dienstag eine leichte Gegenbewegung. Die Magnificent Seven liegen mehrheitlich im Plus – mit einer großen Ausnahme.",
+   "id": "48dba125",
+   "titel": "Wall Street: Wall Street schließt im Minus – Nvidia-Aktie bricht erneut ein",
+   "anriss": "Die Aktien des Chipherstellers rutschen erneut ab und ziehen die US-Börsen zusammen mit Tesla ins Minus. Mit dem Fed-Zinsentscheid am Mittwoch steht der nächste Belastungstest an.",
    "region": "dach",
    "quellen": [
     "Handelsblatt Finanzen",
+    "Tagesschau Wirtschaft",
     "manager magazin"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-finden-neuen-halt-tesla-aktie-aber-verliert-weiter/100276054.html",
     "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-nvidia-aktie-bricht-erneut-ein/100275666.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
     "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-startet-mit-gewinnen-anleger-vor-fed-zinsentscheid-vorsichtig-a-7aa1be97-8ad9-49f7-b005-3a6c33af3b2b#ref=rss"
    ],
-   "punkte": 16,
-   "text": "Die US‑Börsen finden im frühen Handel wieder Halt, wobei die meisten der „Magnificent Seven“ Tech‑Aktien im Plus liegen. Die Tesla‑Aktie hingegen verliert weiter an Wert und bildet die Ausnahme im positiven Trend.",
-   "positiv": [
-    "US‑Aktienmarkt",
-    "Tech‑Aktien (außer Tesla)"
-   ],
-   "negativ": [
-    "Tesla"
-   ]
-  },
-  {
-   "id": "206bfa43",
-   "titel": "Dax aktuell: Dax legt leicht zu – aber erneut geben die USA den Takt vor",
-   "anriss": "Die 26.000er-Marke ist für den deutschen Leitindex ein entscheidender Widerstand geworden. Vor den wichtigen Ereignissen dieser Börsenwoche agieren Investoren hierzulande eher zurückhaltend.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen"
-   ],
-   "anzahl": 4,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-legt-leicht-zu-aber-erneut-geben-die-usa-den-takt-vor/100275896.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sieben-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-minus-unterhalb-der-26.000-punkte-marke/100275554.html",
-    "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-das-sicherheitsnetz-am-deutschen-aktienmarkt-wird-duenner/100275466.html"
-   ],
-   "punkte": 14,
-   "text": "Der DAX legt leicht zu und testet die wichtige 26.000‑Punkte‑Marke, wobei die Kursentwicklung weiterhin stark von den US‑Märkten beeinflusst wird. Deutsche Investoren zeigen angesichts der bevorstehenden Ereignisse der Woche eher zurückhaltende Stimmung.",
-   "positiv": [
-    "DAX"
-   ],
-   "negativ": []
-  },
-  {
-   "id": "e4bf764a",
-   "titel": "Regierung in Sachsen-Anhalt: Nach der Wahl ist vor dem Haushalt",
-   "anriss": "Ulrich Siegmund wird erster Ministerpräsident der AfD. Die Wirtschaft in Sachsen-Anhalt hofft auf Handlungsfähigkeit. Und ein ehemaliger CDU-Mann wird Siegmunds „Superminister“.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 5,
-   "links": [
-    "https://www.faz.net/aktuell/wirtschaft/ulrich-siegmund-ist-afd-ministerpraesident-in-sachsen-anhalt-nach-der-wahl-ist-vor-dem-haushalt-201755783.html",
-    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/wahl-in-sachsen-anhalt-kein-dax-konzern-chef-trifft-sich-mit-chrupalla-201734683.html",
-    "https://www.manager-magazin.de/politik/deutschland/afd-sieg-in-sachsen-anhalt-so-steht-es-um-die-wirtschaftliche-lage-im-bundesland-a-cff550ba-5e20-4571-92d6-d20c21410cdf#ref=rss",
-    "https://www.manager-magazin.de/politik/deutschland/sachsen-anhalt-wirtschaftsverbaende-warnen-nach-afd-wahl-vor-jobverlusten-a-ae0b9380-0eec-4e96-a425-fbdee713dcb1#ref=rss",
-    "https://www.manager-magazin.de/politik/deutschland/sachsen-anhalt-afd-politiker-ulrich-siegmund-scheitert-im-ersten-wahlgang-a-04171fcd-364c-402c-a958-d6b7696b406e#ref=rss"
-   ],
-   "punkte": 14,
-   "text": "Ulrich Siegmund wird erster Ministerpräsident der AfD. Die Wirtschaft in Sachsen-Anhalt hofft auf Handlungsfähigkeit. Und ein ehemaliger CDU-Mann wird Siegmunds „Superminister“.",
+   "punkte": 17,
+   "text": "Die US‑Börsen schlossen im Minus, getrieben von einem erneuten Kursrückgang der Nvidia‑Aktie, die zusammen mit Tesla die Gesamtentwicklung belastete. Der bevorstehende Fed‑Zinsentscheid am Mittwoch stellt einen zusätzlichen Unsicherheitsfaktor für die Märkte dar.",
    "positiv": [],
-   "negativ": []
+   "negativ": [
+    "US‑Aktienmarkt (↓)",
+    "Halbleiter‑Aktien (Nvidia) (↓)",
+    "Elektro‑Auto‑Aktien (Tesla) (↓)"
+   ]
   },
   {
    "id": "d16c5c16",
@@ -222,7 +183,33 @@
     "https://www.manager-magazin.de/politik/deutschland/kapitalertragsteuer-bund-muss-verrechnung-von-aktienverlusten-neu-ordnen-a-887f8dee-ddbc-4606-97b6-eba20c12a72b#ref=rss"
    ],
    "punkte": 13,
-   "text": "Gute Nachricht für Anleger: Haben sie mit Aktien Verluste erzielt, können sie diese künftig einfacher in einen Steuervorteil verwandeln. Doch sie brauchen noch etwas Geduld.",
+   "text": "Das Bundesverfassungsgericht hat die Beschränkung bei der Verrechnung von Aktienverlusten aufgehoben, wodurch Anleger künftig Verluste leichter in steuerliche Vorteile umwandeln können. Die Maßnahme dürfte die Attraktivität von Aktienanlagen erhöhen, könnte aber die Steuereinnahmen des Staates mindern.",
+   "positiv": [
+    "Aktienanlagen (↑)",
+    "Steuerliche Verlustverrechnung (↑)"
+   ],
+   "negativ": [
+    "Staatliche Steuereinnahmen (↓)"
+   ]
+  },
+  {
+   "id": "940bfd57",
+   "titel": "Deutlicher Anstieg bei Insolvenzen in Deutschland",
+   "anriss": "Die Zahl der Insolvenzen in Deutschland steigt rapide - es trifft fast alle Branchen gleich hart. Wo liegen die Gründe? Und wie können sich Firmen in der Wirtschaftskrise gegen eine finanzielle Schieflagen wappnen? Von F. Siegel.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html",
+    "https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/firmeninsolvenzen-auf-hoechststand-seit-2012-305-000-beschaeftigte-betroffen-201754850.html"
+   ],
+   "punkte": 12,
+   "text": "Die Zahl der Insolvenzen in Deutschland steigt rapide - es trifft fast alle Branchen gleich hart. Wo liegen die Gründe? Und wie können sich Firmen in der Wirtschaftskrise gegen eine finanzielle Schieflagen wappnen? Von F",
    "positiv": [],
    "negativ": []
   },
@@ -248,29 +235,90 @@
    "negativ": []
   },
   {
-   "id": "1eb766ae",
-   "titel": "Maschinenbau-Bilanz 2026: Wo \"Made in Germany\" noch spitze ist",
-   "anriss": "Die Maschinenbaubranche schaut auf ein schlechtes Jahr und hofft auf Besserung 2027. Einige Firmen können den Krisen aber trotzen. Zu Besuch bei einem \"Hidden Champion\" in Rheinland-Pfalz. Von Axel John.",
+   "id": "44c854a3",
+   "titel": "Nvidia-Chef Jensen Huang gerät weiter unter Druck",
+   "anriss": "Nvidia-Chef Huang gerät weiter unter Druck. Dabei geht es um Spenden für den von US-Präsident Trump geplanten Ballsaal am Weißen Haus. Außerdem widersprach der Nvidia-Chefjurist Huang in wesentlichen Punkten.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
     "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft"
+    "Tagesschau Wirtschaft",
+    "manager magazin"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/konjunktur/maschinenbau-jahresbilanz-2026-100.html",
-    "https://www.spiegel.de/wirtschaft/china-deutschland-importiert-mehr-maschinen-aus-china-als-umgekehrt-a-a00a4c59-5c62-4aed-b238-af6ab4c58034#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-produktionseinbruch-in-der-autobranche-faz-200452404.html"
+    "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-justiziar-widerspricht-konzernchef-vor-us-kongress-a-1100c256-90ee-4bab-85e7-476a1981487a#ref=rss",
+    "https://www.manager-magazin.de/unternehmen/tech/nvidia-affaere-chefjurist-stellt-zentrale-aussagen-von-jensen-huang-infrage-a-b10f2b75-994a-4e4d-843f-ea76de762965#ref=rss"
    ],
    "punkte": 12,
-   "text": "Die Maschinenbaubranche schaut auf ein schlechtes Jahr und hofft auf Besserung 2027. Einige Firmen können den Krisen aber trotzen. Zu Besuch bei einem \"Hidden Champion\" in Rheinland-Pfalz. Von Axel John.",
+   "text": "Nvidia-Chef Huang gerät weiter unter Druck. Dabei geht es um Spenden für den von US-Präsident Trump geplanten Ballsaal am Weißen Haus. Außerdem widersprach der Nvidia-Chefjurist Huang in wesentlichen Punkten.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "b442a791",
+   "titel": "Banken: Größte deutsche Sparkasse besetzt den Spitzenposten neu",
+   "anriss": "Olaf Oesterhelweg wird zum 1. Januar 2027 neuer Vorstandssprecher der Hamburger Sparkasse. Sie ist mit einer Bilanzsumme von 57 Milliarden Euro die mit Abstand größte in Deutschland.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "heise"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-groesste-deutsche-sparkasse-besetzt-den-spitzenposten-neu/100276091.html",
+    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/bankeinbruch-sparkassen-einbrecher-machten-etwa-150-millionen-euro-beute/100275786.html",
+    "https://www.heise.de/news/Girocard-der-Sparkassen-jetzt-im-Google-Wallet-nutzbar-11550044.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+   ],
+   "punkte": 12,
+   "text": "Olaf Oesterhelweg wird zum 1. Januar 2027 neuer Vorstandssprecher der Hamburger Sparkasse. Sie ist mit einer Bilanzsumme von 57 Milliarden Euro die mit Abstand größte in Deutschland.",
    "positiv": [],
    "negativ": []
   }
  ],
- "ketten": [],
- "gegenthese": null,
+ "ketten": [
+  {
+   "ausloeser": "Ein koordinierter Cyberangriff auf mehrere große deutsche FinTech‑Unternehmen führt zu massiven Datenverlusten und Betriebsunterbrechungen.",
+   "direkt": "Betroffene FinTechs müssen ihre Dienste vorübergehend einstellen, regulatorische Auflagen werden verschärft, und das Vertrauen von Kunden und Investoren sinkt.",
+   "zweite": "Kreditvergabe an FinTech‑Start‑ups wird restriktiver, die Aktienkurse der betroffenen Unternehmen fallen, und Versicherer erhöhen Prämien für Cyber‑Risiken.",
+   "dritte": "Europäische Technologie‑ETFs (z. B. iShares MSCI Europe Technology UCITS ETF – EXXT) verlieren an Wert, während traditionelle Banken mit größerer Cyber‑Versicherungsexposition (z. B. Deutsche Bank AG, Commerzbank AG) Kursdruck erfahren. Gleichzeitig profitieren Anbieter von Cyber‑Security‑Lösungen (z. B. SAP SE, Check Point Software Technologies Ltd.) von steigender Nachfrage.",
+   "positiv": [
+    "SAP SE",
+    "Check Point Software Technologies Ltd.",
+    "Xtrackers MSCI Europe Financials UCITS ETF (XEFN) – wegen relativ geringerer Cyber‑Exposition"
+   ],
+   "negativ": [
+    "Deutsche Bank AG",
+    "Commerzbank AG",
+    "iShares MSCI Europe Technology UCITS ETF (EXXT)",
+    "FinTech‑Aktien wie N26 (privat), Solarisbank (privat) – hier exemplarisch genannt"
+   ],
+   "konfidenz": "mittel"
+  },
+  {
+   "ausloeser": "Audi bestätigt einen Stellenabbau von bis zu 5 % am Standort Neckarsulm, nachdem die Produktion dort langfristig erhalten bleibt.",
+   "direkt": "Arbeitslosigkeit in der Region steigt, Konsumausgaben der betroffenen Haushalte sinken, lokale Zulieferer verlieren Aufträge.",
+   "zweite": "Immobilienpreise für Gewerbe‑ und Wohnimmobilien in Neckarsulm und Umgebung fallen, Einzelhandelsumsätze in der Region gehen zurück, und die Lieferkette von Automobil‑Zulieferern (z. B. Bosch, ZF Friedrichshafen) wird belastet.",
+   "dritte": "Deutsche Konsumgüter‑ und Einzelhandelsaktien (z. B. Adidas AG, Zalando SE) erfahren Kursdruck, während europäische Immobilien‑REITs mit Fokus auf deutsche Gewerbeimmobilien (z. B. Deutsche Wohnen SE, LEG Immobilien AG) ebenfalls fallen. Gleichzeitig profitieren Unternehmen aus dem Sektor „Automobil‑Nachhaltigkeit“ (z. B. Varta AG – Batterien) durch mögliche Neuverteilung von Investitionsbudgets.",
+   "positiv": [
+    "Varta AG",
+    "LEG Immobilien AG (teilweise, weil Wohnimmobilien‑Nachfrage stabil bleibt)",
+    "Deutsche Wohnen SE (falls Fokus auf Wohnimmobilien)"
+   ],
+   "negativ": [
+    "Adidas AG",
+    "Zalando SE",
+    "Bosch (Robert Bosch GmbH – privat, exemplarisch)",
+    "ZF Friedrichshafen AG",
+    "iShares MSCI Europe Real Estate UCITS ETF (IWDP)"
+   ],
+   "konfidenz": "hoch"
+  }
+ ],
+ "gegenthese": {
+  "konsens": "Die Märkte bewerten die aktuelle Lage als zunehmend riskant: mögliche Stellenabbau bei Audi, steigende Insolvenzen, Druck auf Finanz‑ und Technologiesektor, Nvidia‑Einbruch, regulatorische Änderungen; Risikoaversion steigt.",
+  "gegen": "Trotz kurzfristiger Belastungen bleiben die langfristigen Wachstumsaussichten der deutschen Industrie und der Tech‑Branche robust, unterstützt durch solide Bilanzen, Innovationspotenzial und staatliche Förderungen."
+ },
  "matrix": [
   {
    "ticker": "SU.PA",
@@ -386,11 +434,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "107.1 Mrd"
+     "107.6 Mrd"
     ],
     [
      "KGV (erw.)",
-     "14,2"
+     "14,3"
     ],
     [
      "Umsatzwachstum",
@@ -423,12 +471,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmehrheit (22 Kauf) betont das robuste Umsatzwachstum von +23 % und ein attraktives KGV von 14,2, was im Vergleich zur Branche günstig erscheint. Die breite Segmentaufstellung – Gas Services, Grid, Industrie‑Transformation und Siemens Gamesa – bietet Diversifikation und langfristige Marktchancen.",
-   "dagegen": "Kritiker (2 Verkauf) warnen vor hohen Investitionskosten, Margendruck und einer schwankenden Wind‑Marktnachfrage, die Siemens Gamesa belasten könnte. Die Verschuldung bleibt hoch, und die Integration neuer Turbinenmodelle birgt technische Risiken. Fehlende Insider‑Transaktionen und das Fehlen von Short‑Positionen mindern das Vertrauen nicht.",
+   "dafuer": "Dafür spricht ein starkes Umsatzwachstum von 23 % und ein attraktives erwartetes KGV von 14,3, was auf Unterbewertung hindeuten könnte. Das Kursziel von 191 € impliziert über 30 % Aufwärtspotenzial. Analysten‑Mehrheit (22 Kauf) unterstützt die positive Sicht.",
+   "dagegen": "Dagegen stehen hohe Verschuldung und ein Marktwert von 107,6 Mrd. €, was die Bilanz belastet. Die Segment‑Diversität birgt Integrationsrisiken, insbesondere bei Siemens Gamesa. Zwei Analysten empfehlen Verkauf, und die geringe Reddit‑Präsenz deutet auf mangelndes Interesse hin.",
    "katalysatoren": [
-    "Auslieferung neuer SG‑8‑Gasturbinen und Serviceverträge",
-    "Auftragszuwachs im Grid‑Technologies‑Segment und digitale Plattform‑Rollouts",
-    "Zulassung und Auftragsgewinn für Siemens Gamesa‑Offshore‑Turbinen"
+    "Abschluss neuer Service‑ und Wartungsverträge für Gasturbinen",
+    "Einführung und Skalierung der Digital‑Plattform für Grid‑Technologien",
+    "Lieferung und Inbetriebnahme neuer Siemens Gamesa‑Windturbinen nach Genehmigungen"
    ]
   },
   "RHM.DE": {
@@ -439,11 +487,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "35.8 Mrd"
+     "36.0 Mrd"
     ],
     [
      "KGV (erw.)",
-     "16,4"
+     "16,6"
     ],
     [
      "Umsatzwachstum",
@@ -476,13 +524,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Starkes Umsatzwachstum von +36 % und ein moderates KGV von 16,4 deuten auf solide Ertragskraft hin. Die Analysten‑Meinung ist überwiegend positiv (16 Buy, 6 Hold). Das Kursziel von 1.151 EUR liegt über dem aktuellen Kurs und signalisiert Aufwärtspotenzial.",
-   "dagegen": "Der Aktienkurs ist bereits hoch bewertet, und das Unternehmen ist stark von staatlichen Rüstungsaufträgen abhängig, was zu konjunktureller und politischer Unsicherheit führen kann. Fehlende Insider‑Transaktionen und kaum Reddit‑Diskussionen deuten auf geringes Marktinteresse hin.",
-   "katalysatoren": [
-    "Veröffentlichung des deutschen Rüstungsbeschaffungsplans 2025/26",
-    "Einführung einer neuen gepanzerten Fahrzeugplattform",
-    "Quartals‑Ergebnis‑ und Auftragsbuch‑Update im nächsten Geschäftsjahr"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "ASML.AS": {
    "ticker": "ASML.AS",
@@ -492,11 +536,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "475.5 Mrd"
+     "471.4 Mrd"
     ],
     [
      "KGV (erw.)",
-     "21,9"
+     "21,7"
     ],
     [
      "Umsatzwachstum",
@@ -529,12 +573,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Dafür spricht die dominierende Marktstellung von ASML im EUV‑Lithografie‑Segment, das 55 % Umsatzwachstum, ein starkes Analysten‑Buy‑Signal (38 Buy vs. 1 Sell) und ein Kursziel von 2 064 €, das aktuelle Kurs übertrifft. Keine bekannten Short‑Positionen und geringe Insider‑Aktivität deuten auf Vertrauen.",
-   "dagegen": "Dagegen spricht das relativ hohe KGV von 21,9 trotz bereits starkem Umsatzwachstum, das makroökonomische Risiko einer Abschwächung der Chipnachfrage und die geringe Diskussion auf Reddit, was auf begrenztes Retail‑Interesse hindeutet. Der einzelne Analysten‑Verkauf widerspricht dem überwiegenden Buy‑Stimmungs‑Bild.",
+   "dafuer": "Die Analystenmeinung ist stark positiv (38 Kauf‑Empfehlungen, nur 1 Verkauf). Das Unternehmen verzeichnet ein Umsatzwachstum von 55 % und ein erwartetes KGV von 21,7, was auf überdurchschnittliche Ertragskraft hindeutet. Das Kursziel von 2.064 € spiegelt langfristiges Wachstumspotenzial wider.",
+   "dagegen": "Gegen die positive Stimmung spricht das Fehlen von Insider‑Meldungen und die kaum vorhandene Diskussion auf Reddit, was auf eine geringe Retail‑Aufmerksamkeit hindeuten kann. Hohe Investitionskosten für neue EUV‑Anlagen erhöhen das finanzielle Risiko, und ein Abschwung im Halbleitermarkt könnte das Umsatzwachstum stark dämpfen.",
    "katalysatoren": [
-    "Einführung des High‑NA‑EUV‑Systems (NXE:3400B) im 2025‑FQ2",
-    "Großauftrag von TSMC oder Samsung im nächsten Quartal",
-    "Quartalsbericht Q4 2025 mit erwarteter Umsatzsteigerung"
+    "Auslieferung der nächsten Generation High‑NA EUV‑Systeme (voraussichtlich 2025‑Q2)",
+    "Großaufträge von TSMC, Samsung oder Intel für neue Fertigungsanlagen",
+    "Steigende Chipnachfrage durch KI‑ und Automotive‑Anwendungen bei konjunktureller Erholung"
    ]
   },
   "SU.PA": {
@@ -545,11 +589,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "134.1 Mrd"
+     "133.3 Mrd"
     ],
     [
      "KGV (erw.)",
-     "18,1"
+     "18,0"
     ],
     [
      "Umsatzwachstum",
@@ -567,7 +611,7 @@
     ],
     [
      "Newsletter",
-     "in 14 Clustern"
+     "in 17 Clustern"
     ],
     [
      "Reddit",
@@ -594,11 +638,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "190.2 Mrd"
+     "193.4 Mrd"
     ],
     [
      "KGV (erw.)",
-     "27,3"
+     "27,7"
     ],
     [
      "Umsatzwachstum",
@@ -643,11 +687,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "27.9 Mrd"
+     "28.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "38,3"
+     "39,2"
     ],
     [
      "Umsatzwachstum",
@@ -692,11 +736,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "74.6 Mrd"
+     "75.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "12,4"
+     "12,6"
     ],
     [
      "Umsatzwachstum",
@@ -741,7 +785,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.154.3 Mrd"
+     "3.172.4 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -778,13 +822,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Mehrheit der Analysten (50 Kauf‑Empfehlungen) bewertet NVIDIA stark, unterstützt durch ein erwartetes Umsatzwachstum von über 100 % und ein niedriges erwartetes KGV von 7,9. Das Unternehmen profitiert von der steigenden Nachfrage nach KI‑Beschleunigern und hält führende Marktanteile im Data‑Center‑Segment.",
-   "dagegen": "Im Gegensatz dazu zeigen Insider‑Transaktionen sieben Verkäufe und keine Käufe, was auf mögliche Bedenken hinsichtlich Bewertung oder kurzfristiger Risiken hindeuten kann. Reddit‑Diskussionen sind kaum vorhanden, und das Unternehmen ist stark von der KI‑Nachfrage abhängig, was bei einer Abschwächung das Ergebnis belasten könnte.",
-   "katalysatoren": [
-    "Quartalsbericht Q4 2024 mit erwarteten Rekordgewinnen",
-    "Markteinführung der nächsten GPU‑Generation (z. B. Hopper/Blackwell)",
-    "Großaufträge von Cloud‑Anbietern für KI‑Beschleuniger"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   }
  },
  "shorts": [
@@ -1170,6 +1210,6 @@
    "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 154,
- "llm_aktiv": false
+ "meldungen_gesamt": 156,
+ "llm_aktiv": true
 }
