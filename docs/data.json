@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-08T19:11",
- "lauf": "2026120819",
+ "stand": "2026-12-09T18:13",
+ "lauf": "2026120918",
  "synthese": {
-  "kern": "Alltägliche Unternehmenskrisen und regulatorische Eingriffe treiben Unsicherheit, während der Markt das steigende Insolvenzrisiko verkennt.",
-  "erlaeuterung": "Mehrere Unternehmen wie Audi, Thyssenkrupp und Nvidia stehen vor erheblichen operativen und finanziellen Herausforderungen. Gleichzeitig erhöhen steigende Insolvenzen und regulatorische Unsicherheiten das systemische Risiko, das von den Märkten kaum beachtet wird."
+  "kern": "Markt vernachlässigt drohende Konjunkturabschwächung: sinkende Exporte, niedriger Risikoappetit und politische Unsicherheit.",
+  "erlaeuterung": "Die jüngsten Daten zeigen einen Rückgang der deutschen Exporte und ein historisch niedriges globales Risikoappetit‑Perzentil, während die US‑Markt‑Stabilität und AI‑Hype die Aufmerksamkeit dominieren. Diese Diskrepanz lässt die Marktteilnehmer die strukturellen Schwächen und geopolitischen Risiken unterschätzen, was das Risiko für eine breitere Abschwächung erhöht."
  },
  "regime": [
   {
@@ -11,15 +11,15 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 81,
-     "delta": 0
+     "wert": 82,
+     "delta": 2
     },
     "eur": {
      "wert": 89,
      "delta": -5
     }
    },
-   "differenz": 8
+   "differenz": 7
   },
   {
    "name": "wachstum",
@@ -36,23 +36,23 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 66,
-     "delta": -3
+     "wert": 67,
+     "delta": -4
     },
     "eur": {
-     "wert": 73,
-     "delta": -7
+     "wert": 71,
+     "delta": -10
     }
    },
-   "differenz": 7
+   "differenz": 4
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 15,
-     "delta": -7
+     "wert": 16,
+     "delta": -11
     }
    }
   },
@@ -77,247 +77,229 @@
    "spuren": {
     "glob": {
      "wert": 77,
-     "delta": 2
+     "delta": 1
     }
    }
   }
  ],
  "cluster": [
   {
-   "id": "9350e215",
-   "titel": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
-   "anriss": "Das Audi-Werk in Neckarsulm soll bleiben, sofern die Kosten dort sinken. Die Pläne für ein neues Werk in den USA wurden vom Aufsichtsrat abgesegnet. Der Betriebsrat befürchtet, dass in Deutschland bis zu 12.500 weitere Jobs wegfallen.",
+   "id": "5fb929d5",
+   "titel": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
+   "anriss": "Weniger Migration, dafür mehr \"inländische Fachkräfte\": Die AfD will auch die Wirtschaft in Sachsen-Anhalt umkrempeln. Experten warnen vor schwerwiegenden Folgen für das ohnehin wirtschaftlich gebeutelte Bundesland. Von Alina Leimbach.",
    "region": "dach",
    "quellen": [
+    "FAZ Wirtschaft",
     "SPIEGEL Wirtschaft",
     "Tagesschau Wirtschaft",
-    "heise",
+    "manager magazin"
+   ],
+   "anzahl": 8,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
+    "https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will-a-53871d8f-5030-4cbf-b86e-d6fdabb8785a#ref=rss",
+    "https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung-a-45c8f753-467c-4046-8a6e-3d30358b13c9#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/fachkraeftemangel-warum-muss-ein-lkw-fahrer-deutsch-auf-b1-niveau-sprechen-accg-201733597.html",
+    "https://www.faz.net/aktuell/wirtschaft/afd-regiert-sachsen-anhalt-ulrich-siegmund-hat-wenig-finanziellen-spielraum-fuer-seine-grossen-ankuendigungen-201755621.html"
+   ],
+   "punkte": 24,
+   "text": "Weniger Migration, dafür mehr \"inländische Fachkräfte\": Die AfD will auch die Wirtschaft in Sachsen-Anhalt umkrempeln. Experten warnen vor schwerwiegenden Folgen für das ohnehin wirtschaftlich gebeutelte Bundesland. Von ",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "05697f40",
+   "titel": "Wall Street: US-Börsen sind kaum bewegt – Für Nvidia endet später eine wichtige Frist",
+   "anriss": "Vor dem Fed-Entscheid am Abend notieren die wichtigsten Indizes ohne große Veränderung. Im Laufe des Handels rückt einmal mehr die Nvidia-Aktie in den Fokus der Anleger.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
     "manager magazin"
    ],
    "anzahl": 5,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
-    "https://www.spiegel.de/wirtschaft/unternehmen/audi-in-den-usa-vw-betriebsratschefin-signalisiert-zustimmung-zu-werk-in-georgia-a-f927fa3b-c916-42da-a145-00414d3dabc9#ref=rss",
-    "https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-kuhhandel-fuer-us-werk-wie-vw-und-audi-werker-gegeneinander-ausspielt-werden-a-0204ed47-b577-4552-b99c-cfb90133dc39#ref=rss",
-    "https://www.heise.de/news/Audi-Q4-e-tron-Betriebsrat-wirft-VW-Doppelzusage-fuer-Nachfolger-vor-11553457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-kaum-bewegt-fuer-nvidia-endet-eine-wichtige-frist/100276328.html",
+    "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-chef-jensen-huang-megaspeed-ermoeglichte-laut-us-ermittlern-chip-schmuggel-nach-china-a-2329b1a4-10c8-4cde-a996-ba75c6d5f3d9#ref=rss",
+    "https://www.manager-magazin.de/finanzen/boerse/jensen-huang-frist-fuer-nvidia-quartalsbericht-endet-heute-anleger-warten-ab-a-99dc9ec5-fe44-4d16-9815-13413f9236c9#ref=rss",
+    "https://www.manager-magazin.de/unternehmen/tech/nvidia-affaere-chefjurist-stellt-zentrale-aussagen-von-jensen-huang-infrage-a-b10f2b75-994a-4e4d-843f-ea76de762965#ref=rss"
    ],
-   "punkte": 18,
-   "text": "Der Aufsichtsrat hat den Bau eines neuen Audi‑Werks in den USA genehmigt, während das Werk in Neckarsulm erhalten bleiben soll, sofern die dortigen Kosten gesenkt werden. Der Betriebsrat warnt jedoch, dass trotz des Standorterhalts in Deutschland zahlreiche Arbeitsplätze wegfallen könnten.",
-   "positiv": [
-    "Audi‑Aktie (↑)",
-    "US‑Automobilproduktion (↑)"
-   ],
-   "negativ": [
-    "Automobilbeschäftigung in Deutschland (↓)",
-    "Deutsche Automobilbranche (↓)"
-   ]
+   "punkte": 19,
+   "text": "Vor dem Fed-Entscheid am Abend notieren die wichtigsten Indizes ohne große Veränderung. Im Laufe des Handels rückt einmal mehr die Nvidia-Aktie in den Fokus der Anleger.",
+   "positiv": [],
+   "negativ": []
   },
   {
-   "id": "0932ebab",
-   "titel": "Cyberangriffe: Finanzbranche unter Druck: Hacker greifen deutsche Fintechs und Konzerne an",
-   "anriss": "KI erhöht die Gefahren für die Finanzbranche: Hacker attackieren zwei deutsche Start-ups. Auch Munich Re registriert einen Angriff – und reagiert drastisch.",
+   "id": "03c8ac8c",
+   "titel": "Gericht erlaubt Versandapotheke von dm",
+   "anriss": "Die Drogeriemarktkette dm darf die Online-Apotheke dm-med weiter betreiben. Das hat das Landgericht Karlsruhe entschieden und damit eine Klage der Wettbewerbszentrale in erster Instanz abgewiesen.",
    "region": "dach",
    "quellen": [
-    "Handelsblatt Finanzen",
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
     "Tagesschau Wirtschaft",
-    "heise",
+    "heise"
+   ],
+   "anzahl": 5,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/dm-med-landgericht-erlaubt-versandapotheke-der-drogeriemarktkette-a-08a0e111-b7e5-40de-ab37-93e4db83933d#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/gericht-erlaubt-versandapotheke-von-dm-201760245.html",
+    "https://www.heise.de/news/Gericht-erlaubt-dm-Versandapotheke-11554963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "https://www.heise.de/hintergrund/Worum-es-beim-Rechtsstreit-um-die-dm-Onlineapotheke-geht-11554385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+   ],
+   "punkte": 18,
+   "text": "Die Drogeriemarktkette dm darf die Online-Apotheke dm-med weiter betreiben. Das hat das Landgericht Karlsruhe entschieden und damit eine Klage der Wettbewerbszentrale in erster Instanz abgewiesen.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "142130a3",
+   "titel": "Patriarch des Motorsägenherstellers: Unternehmer Hans Peter Stihl ist tot",
+   "anriss": "Mit Motorsägen wurde sein Name weltweit bekannt: Jetzt ist der Unternehmer Hans Peter Stihl im Alter von 94 Jahren gestorben. Er machte aus dem Familienunternehmen Stihl einen Weltmarktführer - und konnte nie ganz loslassen.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
     "manager magazin"
    ],
    "anzahl": 4,
    "links": [
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
-    "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
-    "https://www.manager-magazin.de/unternehmen/dienstleister/munich-re-hackerangriff-zwingt-rueckversicherer-zur-abschaltung-von-online-diensten-a-fd93ad02-37ee-4c09-b66b-baef9364cb47#ref=rss",
-    "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.tagesschau.de/wirtschaft/unternehmen/unternehmer-hans-peter-stihl-tot-100.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/hans-peter-stihl-motorsaegen-patriarch-aus-waiblingen-ist-tot-a-b4f37b6c-4c75-48de-87e9-26c3d93717c3#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/hans-peter-stihl-gestorben-der-patriarch-hinter-der-motorsaegenmarke-stihl-201760213.html",
+    "https://www.manager-magazin.de/unternehmen/industrie/hans-peter-stihl-motorsaegen-unternehmer-im-alter-von-94-jahren-gestorben-a-df2ce71b-f88a-4b42-b4a3-b27ed4baa990#ref=rss"
    ],
-   "punkte": 17,
-   "text": "Mehrere deutsche Fintech‑Start‑ups wurden Ziel von Hackerangriffen, wobei auch die Munich Re von einem Cyberangriff betroffen war und drastische Gegenmaßnahmen ergriff. Die Vorfälle erhöhen das Risiko für die Finanz‑ und Versicherungsbranche und könnten die Nachfrage nach Cyber‑Versicherungen steigern.",
-   "positiv": [
-    "Cyber‑Versicherungsmarkt (↑)"
-   ],
-   "negativ": [
-    "Fintech‑Sektor (↓)",
-    "Versicherungsunternehmen (↓)"
-   ]
-  },
-  {
-   "id": "48dba125",
-   "titel": "Wall Street: Wall Street schließt im Minus – Nvidia-Aktie bricht erneut ein",
-   "anriss": "Die Aktien des Chipherstellers rutschen erneut ab und ziehen die US-Börsen zusammen mit Tesla ins Minus. Mit dem Fed-Zinsentscheid am Mittwoch steht der nächste Belastungstest an.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-nvidia-aktie-bricht-erneut-ein/100275666.html",
-    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-    "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-startet-mit-gewinnen-anleger-vor-fed-zinsentscheid-vorsichtig-a-7aa1be97-8ad9-49f7-b005-3a6c33af3b2b#ref=rss"
-   ],
-   "punkte": 17,
-   "text": "Die US‑Börsen schlossen im Minus, getrieben von einem erneuten Kursrückgang der Nvidia‑Aktie, die zusammen mit Tesla die Gesamtentwicklung belastete. Der bevorstehende Fed‑Zinsentscheid am Mittwoch stellt einen zusätzlichen Unsicherheitsfaktor für die Märkte dar.",
+   "punkte": 16,
+   "text": "Mit Motorsägen wurde sein Name weltweit bekannt: Jetzt ist der Unternehmer Hans Peter Stihl im Alter von 94 Jahren gestorben. Er machte aus dem Familienunternehmen Stihl einen Weltmarktführer - und konnte nie ganz loslas",
    "positiv": [],
-   "negativ": [
-    "US‑Aktienmarkt (↓)",
-    "Halbleiter‑Aktien (Nvidia) (↓)",
-    "Elektro‑Auto‑Aktien (Tesla) (↓)"
-   ]
+   "negativ": []
   },
   {
-   "id": "d16c5c16",
-   "titel": "Steuern: Verfassungsgericht kippt beschränkte Verrechnung von Aktienverlusten",
-   "anriss": "Gute Nachricht für Anleger: Haben sie mit Aktien Verluste erzielt, können sie diese künftig einfacher in einen Steuervorteil verwandeln. Doch sie brauchen noch etwas Geduld.",
+   "id": "77929c84",
+   "titel": "Geldanlage: Dieser Fehler kann bei Kapitalverlusten teuer werden",
+   "anriss": "Wer mit seinen Verlusten an den Märkten Steuern sparen will, sollte in bestimmten Fällen rasch handeln. Dabei ist mehr nötig als ein Antrag bei der Bank.",
    "region": "dach",
    "quellen": [
     "Handelsblatt Finanzen",
     "Tagesschau Wirtschaft",
     "manager magazin"
    ],
-   "anzahl": 3,
+   "anzahl": 4,
    "links": [
+    "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/geldanlage-dieser-fehler-kann-bei-kapitalverlusten-teuer-werden/100273836.html",
     "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-verfassungsgericht-kippt-beschraenkte-verrechnung-von-aktienverlusten/100275574.html",
     "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html",
     "https://www.manager-magazin.de/politik/deutschland/kapitalertragsteuer-bund-muss-verrechnung-von-aktienverlusten-neu-ordnen-a-887f8dee-ddbc-4606-97b6-eba20c12a72b#ref=rss"
    ],
-   "punkte": 13,
-   "text": "Das Bundesverfassungsgericht hat die Beschränkung bei der Verrechnung von Aktienverlusten aufgehoben, wodurch Anleger künftig Verluste leichter in steuerliche Vorteile umwandeln können. Die Maßnahme dürfte die Attraktivität von Aktienanlagen erhöhen, könnte aber die Steuereinnahmen des Staates mindern.",
-   "positiv": [
-    "Aktienanlagen (↑)",
-    "Steuerliche Verlustverrechnung (↑)"
-   ],
-   "negativ": [
-    "Staatliche Steuereinnahmen (↓)"
-   ]
-  },
-  {
-   "id": "940bfd57",
-   "titel": "Deutlicher Anstieg bei Insolvenzen in Deutschland",
-   "anriss": "Die Zahl der Insolvenzen in Deutschland steigt rapide - es trifft fast alle Branchen gleich hart. Wo liegen die Gründe? Und wie können sich Firmen in der Wirtschaftskrise gegen eine finanzielle Schieflagen wappnen? Von F. Siegel.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html",
-    "https://www.spiegel.de/wirtschaft/insolvenzen-zahl-steigt-2026-auf-hoechsten-stand-seit-2012-a-39d2e8e3-a5ba-4794-95cb-e031659b7f3e#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/firmeninsolvenzen-auf-hoechststand-seit-2012-305-000-beschaeftigte-betroffen-201754850.html"
-   ],
-   "punkte": 12,
-   "text": "Die Zahl der Insolvenzen in Deutschland steigt rapide - es trifft fast alle Branchen gleich hart. Wo liegen die Gründe? Und wie können sich Firmen in der Wirtschaftskrise gegen eine finanzielle Schieflagen wappnen? Von F",
+   "punkte": 16,
+   "text": "Wer mit seinen Verlusten an den Märkten Steuern sparen will, sollte in bestimmten Fällen rasch handeln. Dabei ist mehr nötig als ein Antrag bei der Bank.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "ef28134a",
-   "titel": "Thyssenkrupp erwartet weiter schwierige Bedingungen",
-   "anriss": "Der Industriekonzern Thyssenkrupp rechnet auch im neuen Geschäftsjahr mit schwierigen Marktbedingungen. Das laufende Restrukturierungs-Programm und damit verbundene Einsparungen sollen das Ergebnis stützen.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/unternehmen/thyssenkrupp-jahreszahlen-ausblick-100.html",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/thyssenkrupp-plant-spin-off-der-stahlsparte-aktie-bricht-ein-201755508.html",
-    "https://www.manager-magazin.de/unternehmen/industrie/thyssenkrupp-aktie-faellt-vorsichtiger-ausblick-verunsichert-anleger-a-eab02c96-f475-4d5b-a29e-747fec02238b#ref=rss"
-   ],
-   "punkte": 12,
-   "text": "Der Industriekonzern Thyssenkrupp rechnet auch im neuen Geschäftsjahr mit schwierigen Marktbedingungen. Das laufende Restrukturierungs-Programm und damit verbundene Einsparungen sollen das Ergebnis stützen.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "44c854a3",
-   "titel": "Nvidia-Chef Jensen Huang gerät weiter unter Druck",
-   "anriss": "Nvidia-Chef Huang gerät weiter unter Druck. Dabei geht es um Spenden für den von US-Präsident Trump geplanten Ballsaal am Weißen Haus. Außerdem widersprach der Nvidia-Chefjurist Huang in wesentlichen Punkten.",
-   "region": "dach",
-   "quellen": [
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
-    "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-nvidia-justiziar-widerspricht-konzernchef-vor-us-kongress-a-1100c256-90ee-4bab-85e7-476a1981487a#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/tech/nvidia-affaere-chefjurist-stellt-zentrale-aussagen-von-jensen-huang-infrage-a-b10f2b75-994a-4e4d-843f-ea76de762965#ref=rss"
-   ],
-   "punkte": 12,
-   "text": "Nvidia-Chef Huang gerät weiter unter Druck. Dabei geht es um Spenden für den von US-Präsident Trump geplanten Ballsaal am Weißen Haus. Außerdem widersprach der Nvidia-Chefjurist Huang in wesentlichen Punkten.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "b442a791",
-   "titel": "Banken: Größte deutsche Sparkasse besetzt den Spitzenposten neu",
-   "anriss": "Olaf Oesterhelweg wird zum 1. Januar 2027 neuer Vorstandssprecher der Hamburger Sparkasse. Sie ist mit einer Bilanzsumme von 57 Milliarden Euro die mit Abstand größte in Deutschland.",
+   "id": "295474c3",
+   "titel": "US-Notenbank: „Schrecklicher Fehler“ oder Befreiungsschlag? Die heikle Mission der Fed in ihrer Dezember-Sitzung",
+   "anriss": "Die Inflation bleibt hartnäckig, gleichzeitig erschüttern Sorgen um das KI-Geschäft die Börsen. Vor dem letzten Zinsentscheid des Jahres gehen selbst unter Experten die Meinungen auseinander.",
    "region": "dach",
    "quellen": [
     "Handelsblatt Finanzen",
+    "manager magazin"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/maerkte/federal-reserve-droht-ein-schrecklicher-fehler-bei-der-zinspolitik/100274502.html",
+    "https://www.manager-magazin.de/politik/fed-zinsentscheid-us-praesident-donald-trump-setzt-schon-wieder-die-notenbank-unter-druck-a-c176bec7-32bb-43ed-b2d1-c752949877c8#ref=rss",
+    "https://www.manager-magazin.de/unternehmen/banken/kevin-warsh-us-notenbank-fed-duerfte-leitzins-anheben-a-0d4dbbba-9c67-434d-91d4-490a23a01872#ref=rss"
+   ],
+   "punkte": 15,
+   "text": "Die Inflation bleibt hartnäckig, gleichzeitig erschüttern Sorgen um das KI-Geschäft die Börsen. Vor dem letzten Zinsentscheid des Jahres gehen selbst unter Experten die Meinungen auseinander.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "aa69e1ac",
+   "titel": "Theta. The first foundation model of neural networks",
+   "anriss": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 258 # Comments: 104",
+   "region": "global",
+   "quellen": [
+    "Hacker News Top"
+   ],
+   "anzahl": 11,
+   "links": [
+    "https://weightspacelabs.ai/theta/",
+    "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+    "https://github.com/google/anneal",
+    "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "https://web.eecs.umich.edu/~paulgrub/essay.html"
+   ],
+   "punkte": 13,
+   "text": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 258 # Comments: 104",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "805d4988",
+   "titel": "12-Uhr-Regel an Tankstellen wird abgeschafft",
+   "anriss": "Vom neuen Jahr an dürfen Tankstellen die Preise wieder den ganzen Tag über anheben - die 12-Uhr-Regel wird abgeschafft. Das freut vor allem Verbraucherschützer, und auch die Politik sieht die Abschaffung überwiegend positiv. Von J. Pentz.",
+   "region": "dach",
+   "quellen": [
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
     "heise"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-groesste-deutsche-sparkasse-besetzt-den-spitzenposten-neu/100276091.html",
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/bankeinbruch-sparkassen-einbrecher-machten-etwa-150-millionen-euro-beute/100275786.html",
-    "https://www.heise.de/news/Girocard-der-Sparkassen-jetzt-im-Google-Wallet-nutzbar-11550044.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+    "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/benzinpreis-an-tankstellen-regierung-will-12-uhr-regel-kippen-a-78d57c41-2579-4b90-be11-fc706524863d#ref=rss",
+    "https://www.heise.de/news/Spritpreise-Koalition-will-12-Uhr-Regel-an-Tankstellen-wieder-abschaffen-11554557.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
    "punkte": 12,
-   "text": "Olaf Oesterhelweg wird zum 1. Januar 2027 neuer Vorstandssprecher der Hamburger Sparkasse. Sie ist mit einer Bilanzsumme von 57 Milliarden Euro die mit Abstand größte in Deutschland.",
+   "text": "Vom neuen Jahr an dürfen Tankstellen die Preise wieder den ganzen Tag über anheben - die 12-Uhr-Regel wird abgeschafft. Das freut vor allem Verbraucherschützer, und auch die Politik sieht die Abschaffung überwiegend posi",
    "positiv": [],
    "negativ": []
   }
  ],
  "ketten": [
   {
-   "ausloeser": "Ein koordinierter Cyberangriff auf mehrere große deutsche FinTech‑Unternehmen führt zu massiven Datenverlusten und Betriebsunterbrechungen.",
-   "direkt": "Betroffene FinTechs müssen ihre Dienste vorübergehend einstellen, regulatorische Auflagen werden verschärft, und das Vertrauen von Kunden und Investoren sinkt.",
-   "zweite": "Kreditvergabe an FinTech‑Start‑ups wird restriktiver, die Aktienkurse der betroffenen Unternehmen fallen, und Versicherer erhöhen Prämien für Cyber‑Risiken.",
-   "dritte": "Europäische Technologie‑ETFs (z. B. iShares MSCI Europe Technology UCITS ETF – EXXT) verlieren an Wert, während traditionelle Banken mit größerer Cyber‑Versicherungsexposition (z. B. Deutsche Bank AG, Commerzbank AG) Kursdruck erfahren. Gleichzeitig profitieren Anbieter von Cyber‑Security‑Lösungen (z. B. SAP SE, Check Point Software Technologies Ltd.) von steigender Nachfrage.",
+   "ausloeser": "Sachsen‑Anhalt beschließt im nächsten Landtag eine Erhöhung des Mindestlohns für die Metall- und Elektroindustrie von 12,00 € auf 14,00 € brutto pro Stunde",
+   "direkt": "Produktionskosten der in Sachsen‑Anhalt ansässigen mittelständischen Unternehmen steigen um ca. 5‑7 % bei gleichbleibenden Absatzpreisen",
+   "zweite": "Gewinnmargen der betroffenen Unternehmen sinken, was zu einer Abschwächung der Quartalsberichte von DAX‑ und MDAX‑Komponenten wie der Schaeffler AG, der K+S AG und der Wacker Chemie AG führt",
+   "dritte": "Investoren reduzieren ihre Gewichtung von deutschen Industrie‑ und Rohstoffaktien in europäischen Aktienfonds, wodurch der iShares MSCI Germany UCITS ETF (EUNL) und der Xtrackers DAX UCITS ETF (DAXEX) Kursverluste erleiden; gleichzeitig steigt die Nachfrage nach sicheren Staatsanleihen, was die Rendite der deutschen Bundesanleihen (10 J) leicht nach unten treibt",
    "positiv": [
-    "SAP SE",
-    "Check Point Software Technologies Ltd.",
-    "Xtrackers MSCI Europe Financials UCITS ETF (XEFN) – wegen relativ geringerer Cyber‑Exposition"
+    "Deutsche Bundesanleihen (10 J)",
+    "Defensiv ausgerichtete europäische Geldmarkt‑Fonds"
    ],
    "negativ": [
-    "Deutsche Bank AG",
-    "Commerzbank AG",
-    "iShares MSCI Europe Technology UCITS ETF (EXXT)",
-    "FinTech‑Aktien wie N26 (privat), Solarisbank (privat) – hier exemplarisch genannt"
+    "iShares MSCI Germany UCITS ETF (EUNL)",
+    "Xtrackers DAX UCITS ETF (DAXEX)",
+    "Einzelne Industrie‑ und Rohstoffwerte (z. B. Schaeffler, K+S, Wacker Chemie)"
    ],
    "konfidenz": "mittel"
   },
   {
-   "ausloeser": "Audi bestätigt einen Stellenabbau von bis zu 5 % am Standort Neckarsulm, nachdem die Produktion dort langfristig erhalten bleibt.",
-   "direkt": "Arbeitslosigkeit in der Region steigt, Konsumausgaben der betroffenen Haushalte sinken, lokale Zulieferer verlieren Aufträge.",
-   "zweite": "Immobilienpreise für Gewerbe‑ und Wohnimmobilien in Neckarsulm und Umgebung fallen, Einzelhandelsumsätze in der Region gehen zurück, und die Lieferkette von Automobil‑Zulieferern (z. B. Bosch, ZF Friedrichshafen) wird belastet.",
-   "dritte": "Deutsche Konsumgüter‑ und Einzelhandelsaktien (z. B. Adidas AG, Zalando SE) erfahren Kursdruck, während europäische Immobilien‑REITs mit Fokus auf deutsche Gewerbeimmobilien (z. B. Deutsche Wohnen SE, LEG Immobilien AG) ebenfalls fallen. Gleichzeitig profitieren Unternehmen aus dem Sektor „Automobil‑Nachhaltigkeit“ (z. B. Varta AG – Batterien) durch mögliche Neuverteilung von Investitionsbudgets.",
+   "ausloeser": "Die US-Notenbank Fed senkt im Dezember‑Meeting den Leitzins um 25 Basispunkte auf 4,75 % und signalisiert weitere moderate Senkungen im kommenden Jahr",
+   "direkt": "US‑Aktienkurse, insbesondere im Technologiesektor, reagieren positiv; Nvidia Corp. (NVDA) verzeichnet einen Kursanstieg von ca. 3 % nach der Ankündigung",
+   "zweite": "Technologie‑ETFs wie der Invesco QQQ Trust (QQQ) und der iShares MSCI USA Information Technology ETF (USIT) steigen, was das globale Risikokapital‑Sentiment stärkt und die Nachfrage nach europäischen Technologie‑Aktien erhöht",
+   "dritte": "Europäische Technologie‑ und Halbleiterwerte, insbesondere ASML Holding NV (ASML) und SAP SE (SAP), profitieren von höheren Kursen; gleichzeitig führt die erwartete US‑Dollar‑Abwertung zu einer Aufwertung des Euro, wodurch europäische Export‑Aktien (z. B. Siemens, Airbus) ebenfalls Kursgewinne verzeichnen. Die Rendite der Euro‑Stoxx‑50‑Staatsanleihen (10 J) steigt leicht, da Investoren vermehrt in risikoreichere Anlagen umschichten",
    "positiv": [
-    "Varta AG",
-    "LEG Immobilien AG (teilweise, weil Wohnimmobilien‑Nachfrage stabil bleibt)",
-    "Deutsche Wohnen SE (falls Fokus auf Wohnimmobilien)"
+    "ASML Holding NV (ASML)",
+    "SAP SE (SAP)",
+    "Euro‑Stoxx‑50‑Staatsanleihen (10 J) – moderate Renditeerhöhung"
    ],
    "negativ": [
-    "Adidas AG",
-    "Zalando SE",
-    "Bosch (Robert Bosch GmbH – privat, exemplarisch)",
-    "ZF Friedrichshafen AG",
-    "iShares MSCI Europe Real Estate UCITS ETF (IWDP)"
+    "US‑Dollar (USD/EUR) – Abschwächung",
+    "Defensive europäische Sektor‑ETFs (z. B. iShares MSCI Europe Utilities UCITS ETF) – relativ schwächer"
    ],
    "konfidenz": "hoch"
   }
  ],
  "gegenthese": {
-  "konsens": "Die Märkte bewerten die aktuelle Lage als zunehmend riskant: mögliche Stellenabbau bei Audi, steigende Insolvenzen, Druck auf Finanz‑ und Technologiesektor, Nvidia‑Einbruch, regulatorische Änderungen; Risikoaversion steigt.",
-  "gegen": "Trotz kurzfristiger Belastungen bleiben die langfristigen Wachstumsaussichten der deutschen Industrie und der Tech‑Branche robust, unterstützt durch solide Bilanzen, Innovationspotenzial und staatliche Förderungen."
+  "konsens": "Markt bleibt insgesamt neutral‑bis‑leicht positiv, weil die US‑Börsen stabil, die Fed‑Entscheidung noch offen, und neue regulatorische Freiräume (Versandapotheke, Tankstellen) Wachstumspotenzial bieten.",
+  "gegen": "Politische Unsicherheit (AfD‑Regierung), mögliche Fed‑Fehlkalkulation und regulatorische Risiken könnten die aktuelle Zuversicht rasch erschüttern."
  },
  "matrix": [
   {
@@ -434,11 +416,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "107.6 Mrd"
+     "109.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "14,3"
+     "14,5"
     ],
     [
      "Umsatzwachstum",
@@ -471,13 +453,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Dafür spricht ein starkes Umsatzwachstum von 23 % und ein attraktives erwartetes KGV von 14,3, was auf Unterbewertung hindeuten könnte. Das Kursziel von 191 € impliziert über 30 % Aufwärtspotenzial. Analysten‑Mehrheit (22 Kauf) unterstützt die positive Sicht.",
-   "dagegen": "Dagegen stehen hohe Verschuldung und ein Marktwert von 107,6 Mrd. €, was die Bilanz belastet. Die Segment‑Diversität birgt Integrationsrisiken, insbesondere bei Siemens Gamesa. Zwei Analysten empfehlen Verkauf, und die geringe Reddit‑Präsenz deutet auf mangelndes Interesse hin.",
-   "katalysatoren": [
-    "Abschluss neuer Service‑ und Wartungsverträge für Gasturbinen",
-    "Einführung und Skalierung der Digital‑Plattform für Grid‑Technologien",
-    "Lieferung und Inbetriebnahme neuer Siemens Gamesa‑Windturbinen nach Genehmigungen"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "RHM.DE": {
    "ticker": "RHM.DE",
@@ -487,11 +465,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "36.0 Mrd"
+     "36.8 Mrd"
     ],
     [
      "KGV (erw.)",
-     "16,6"
+     "17,0"
     ],
     [
      "Umsatzwachstum",
@@ -499,7 +477,7 @@
     ],
     [
      "Kursziel",
-     "1151 EUR"
+     "1147 EUR"
     ]
    ],
    "quellen": [
@@ -524,9 +502,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Dafür spricht das robuste Umsatzwachstum von +36 % sowie ein moderates KGV von 17, das im Vergleich zur Branche attraktiv erscheint. Die Mehrheit der Analysten (16 Kauf‑Empfehlungen) und ein Kursziel von 1.147 € über dem aktuellen Kurs deuten auf erwartete Gewinnsteigerungen hin.",
+   "dagegen": "Dagegen könnten das relativ hohe Kursziel von 1.147 € bei aktuellem Kurs und das moderate KGV von 17 auf eine bereits eingepreiste Aufwärtsdynamik hindeuten. Starke Abhängigkeit von Rüstungsausgaben macht das Unternehmen anfällig für politische Entscheidungen, und ein plötzliches Nachlassen des Auftragsvolumens könnte das Wachstum bremsen.",
+   "katalysatoren": [
+    "Verkündung neuer Rüstungsaufträge von deutschen oder europäischen Regierungen",
+    "Abschluss von Joint‑Ventures im Segment Electronic Solutions",
+    "Erhöhung der Verteidigungsbudgets in den USA/ EU aufgrund geopolitischer Spannungen"
+   ]
   },
   "ASML.AS": {
    "ticker": "ASML.AS",
@@ -536,11 +518,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "471.4 Mrd"
+     "462.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "21,7"
+     "21,1"
     ],
     [
      "Umsatzwachstum",
@@ -573,13 +555,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmeinung ist stark positiv (38 Kauf‑Empfehlungen, nur 1 Verkauf). Das Unternehmen verzeichnet ein Umsatzwachstum von 55 % und ein erwartetes KGV von 21,7, was auf überdurchschnittliche Ertragskraft hindeutet. Das Kursziel von 2.064 € spiegelt langfristiges Wachstumspotenzial wider.",
-   "dagegen": "Gegen die positive Stimmung spricht das Fehlen von Insider‑Meldungen und die kaum vorhandene Diskussion auf Reddit, was auf eine geringe Retail‑Aufmerksamkeit hindeuten kann. Hohe Investitionskosten für neue EUV‑Anlagen erhöhen das finanzielle Risiko, und ein Abschwung im Halbleitermarkt könnte das Umsatzwachstum stark dämpfen.",
-   "katalysatoren": [
-    "Auslieferung der nächsten Generation High‑NA EUV‑Systeme (voraussichtlich 2025‑Q2)",
-    "Großaufträge von TSMC, Samsung oder Intel für neue Fertigungsanlagen",
-    "Steigende Chipnachfrage durch KI‑ und Automotive‑Anwendungen bei konjunktureller Erholung"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "SU.PA": {
    "ticker": "SU.PA",
@@ -589,11 +567,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "133.3 Mrd"
+     "135.1 Mrd"
     ],
     [
      "KGV (erw.)",
-     "18,0"
+     "18,3"
     ],
     [
      "Umsatzwachstum",
@@ -611,7 +589,7 @@
     ],
     [
      "Newsletter",
-     "in 17 Clustern"
+     "in 15 Clustern"
     ],
     [
      "Reddit",
@@ -626,9 +604,13 @@
      "1648,06 % ueber 1700 Halter"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Schneider Electric profitiert von starkem Umsatzwachstum von 10 % und einem breiten Portfolio in Energie‑Management, Industrie‑Automation sowie erneuerbaren Lösungen. Das Kurs‑Gewinn‑Verhältnis von 18,3 liegt im Branchen‑Durchschnitt. Analysten‑Consensus ist mit 19 Käufen zu 4 Haltes stark positiv.",
+   "dagegen": "Ein extrem hohes Short‑Interest von 1.648 % der Aktionäre signalisiert erhebliche Skepsis. Reddit‑Erwähnungen sind kaum vorhanden, Insider‑Transaktionen fehlen, und das Kursziel von 318 € impliziert eine mögliche Überbewertung. Zudem ist das Geschäft zyklisch abhängig von Industrie‑Investitionen.",
+   "katalysatoren": [
+    "Veröffentlichung der Q3‑Ergebnisse (voraussichtlich Ende Februar 2025)",
+    "Markteinführung neuer Micro‑Grid‑Lösungen für industrielle Kunden",
+    "EU‑Förderprogramme für Gebäude‑Energie‑Management, die Nachfrage steigern könnten"
+   ]
   },
   "GEV": {
    "ticker": "GEV",
@@ -638,11 +620,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "193.4 Mrd"
+     "197.1 Mrd"
     ],
     [
      "KGV (erw.)",
-     "27,7"
+     "28,4"
     ],
     [
      "Umsatzwachstum",
@@ -650,7 +632,7 @@
     ],
     [
      "Kursziel",
-     "1125 USD"
+     "1121 USD"
     ]
    ],
    "quellen": [
@@ -687,11 +669,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "28.5 Mrd"
+     "28.4 Mrd"
     ],
     [
      "KGV (erw.)",
-     "39,2"
+     "39,0"
     ],
     [
      "Umsatzwachstum",
@@ -736,11 +718,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "75.5 Mrd"
+     "76.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "12,6"
+     "12,7"
     ],
     [
      "Umsatzwachstum",
@@ -785,11 +767,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.172.4 Mrd"
+     "3.192.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "7,9"
+     "8,0"
     ],
     [
      "Umsatzwachstum",
@@ -828,6 +810,42 @@
   }
  },
  "shorts": [
+  {
+   "land": "NL",
+   "halter": "Citadel Advisors LLC",
+   "emittent": "PostNL N.V.",
+   "prozent": 0.6,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "Citadel Advisors LLC",
+   "emittent": "PostNL N.V.",
+   "prozent": 0.59,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "Isabella Capital Management LLP",
+   "emittent": "Pharming Group N.V.",
+   "prozent": 0.58,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "HRTC Limited",
+   "emittent": "Pharming Group N.V.",
+   "prozent": 0.53,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
   {
    "land": "UK",
    "halter": "Anavio Capital Partners LLP",
@@ -1061,66 +1079,22 @@
    "datum": "2019-06-11",
    "status": "aufgestockt",
    "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.82,
-   "datum": "2019-06-10",
-   "status": "aufgestockt",
-   "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "GUEVOURA FUND LTD",
-   "emittent": "HAMMERSON PLC",
-   "prozent": 13.78,
-   "datum": "2020-09-24",
-   "status": "aufgestockt",
-   "zuvor": 0.57
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.68,
-   "datum": "2019-06-07",
-   "status": "aufgestockt",
-   "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.5,
-   "datum": "2019-06-06",
-   "status": "aufgestockt",
-   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 0,
+  "neu_diese_woche": 4,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
   },
   "aktivster_halter": {
    "name": "Marshall Wace LLP",
-   "anzahl": 14034
+   "anzahl": 14035
   },
   "gesamt": 107395
  },
  "gespraech": [],
  "termine": [
-  {
-   "datum": "2026-12-09",
-   "zeit": "",
-   "region": "us",
-   "was": "FOMC Press Release",
-   "konsens": "",
-   "wucht": "hoch"
-  },
   {
    "datum": "2026-12-10",
    "zeit": "",
@@ -1150,14 +1124,6 @@
    "zeit": "",
    "region": "us",
    "was": "Real Personal Income for States",
-   "konsens": "",
-   "wucht": "hoch"
-  },
-  {
-   "datum": "2026-12-10",
-   "zeit": "",
-   "region": "us",
-   "was": "Research Consumer Price Index",
    "konsens": "",
    "wucht": "hoch"
   },
@@ -1208,8 +1174,24 @@
    "was": "Producer Price Index",
    "konsens": "",
    "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-16",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-16",
+   "zeit": "",
+   "region": "us",
+   "was": "G.17 Industrial Production and Capacity Utilization",
+   "konsens": "",
+   "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 156,
+ "meldungen_gesamt": 170,
  "llm_aktiv": true
 }
