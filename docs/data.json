@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-10T23:39",
- "lauf": "2026121023",
+ "stand": "2026-12-11T21:12",
+ "lauf": "2026121121",
  "synthese": {
-  "kern": "Alle Meldungen betonen wachsende regulatorische und geopolitische Risiken, die der Markt zugunsten kurzfristiger Gewinnchancen vernachlässigt.",
-  "erlaeuterung": "Der Rückgang des Dow, das Ende des Fed‑Put und die Strafandrohung bei Wirecard verdeutlichen steigende Unsicherheit. Gleichzeitig erhöhen geopolitische Entwicklungen in Israel, Lieferkettenrisiken bei Nvidia und digitale‑Euro‑Pläne das systemische Risiko, das von Anlegern kaum bepreist wird."
+  "kern": "Tech‑Hype kollidiert mit sinkender Risikobereitschaft und Liquiditätsengpässen.",
+  "erlaeuterung": "Während Anleger KI‑ und Chip‑News überbewerten, zeigen Regime‑Indizes ein historisch niedriges globales Risikoappetit‑ und Liquiditätsniveau. Damit unterschätzen sie die steigenden Zinsdruck in den USA und Europa sowie das Abschwächen des Wachstums."
  },
  "regime": [
   {
@@ -36,23 +36,23 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 69,
-     "delta": 0
+     "wert": 62,
+     "delta": -5
     },
     "eur": {
-     "wert": 73,
-     "delta": -6
+     "wert": 63,
+     "delta": -13
     }
    },
-   "differenz": 4
+   "differenz": 1
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 8,
-     "delta": -19
+     "wert": 11,
+     "delta": -6
     }
    }
   },
@@ -61,15 +61,15 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 44,
-     "delta": 4
+     "wert": 48,
+     "delta": 7
     },
     "eur": {
      "wert": 0,
      "delta": -4
     }
    },
-   "differenz": 44
+   "differenz": 48
   },
   {
    "name": "geopolitik",
@@ -84,206 +84,205 @@
  ],
  "cluster": [
   {
-   "id": "06881840",
-   "titel": "US-Aktien: Zweifel am Fed-Put – Kevin Warsh enttäuscht Anleger",
-   "anriss": "Bislang galt an der Wall Street häufig: Kollabiert der Aktienmarkt, greift die US-Notenbank Fed ein und senkt die Zinsen. Darauf sollten sich Anleger aber nicht verlassen, mahnt der Fed-Chef.",
+   "id": "bbf37dba",
+   "titel": "Wall Street: Wall Street legt nach Ausverkauf zu – Gamestop-Aktie verliert zweistellig",
+   "anriss": "Die Stimmung hellt sich zum Wochenende an den US-Börsen wieder auf. Auf Anleger könnte allerdings bereits die nächste Belastung warten. In den USA droht ein Shutdown.",
    "region": "dach",
    "quellen": [
     "Handelsblatt Finanzen",
     "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
     "manager magazin"
    ],
-   "anzahl": 8,
+   "anzahl": 6,
    "links": [
-    "https://www.handelsblatt.com/finanzen/geldpolitik/us-aktien-zweifel-am-fed-put-kevin-warsh-enttaeuscht-anleger/100276628.html",
-    "https://www.handelsblatt.com/finanzen/geldpolitik/fed-neue-inflationsdaten-staerken-aussicht-auf-hoehere-zinsen/100275730.html",
-    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
-    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html",
-    "https://www.spiegel.de/wirtschaft/fed-zinsentscheid-trump-wuetet-gegen-fed-chef-warsh-nach-zinserhoehung-a-c35bfcf2-8848-4040-af94-bdd2305407ba#ref=rss"
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-legt-nach-ausverkauf-zu-gamestop-aktie-faellt/100277033.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-minus-autowerte-legen-zu/100277000.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/maerkte-zinssorgen-und-nvidia-belasten-boersen-in-asien/100276933.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+    "https://www.spiegel.de/wirtschaft/boerse-zinsaengste-sorgen-fuer-anhaltende-dax-talfahrt-a-278523d5-b5a1-4c56-8b30-7b0d2730af28#ref=rss"
    ],
-   "punkte": 34,
-   "text": "Fed-Chef Kevin Warsh warnt, dass die Federal Reserve bei einem Kursverfall nicht automatisch die Zinsen senken wird. Anleger können daher nicht mehr von einem automatischen „Fed‑Put“ bei US‑Aktien ausgehen.",
-   "positiv": [],
+   "punkte": 22,
+   "text": "Nach einem starken Ausverkauf erholen sich die US‑Börsen zum Wochenende, während die Gamestop‑Aktie zweistellig verliert. Gleichzeitig steigt das Risiko eines US‑Regierungs‑Shutdowns, das die Stimmung erneut belasten könnte.",
+   "positiv": [
+    "US‑Aktien (breit) – Aufwärts"
+   ],
    "negativ": [
-    "US‑Aktien ↓",
-    "Zins‑sensible Sektoren ↓"
+    "Gamestop‑Aktie – Abwärts",
+    "US‑Regierungs‑Shutdown‑Risiko – Abwärts"
    ]
   },
   {
-   "id": "6ac174c6",
-   "titel": "Wirecard: Wirecard-Prozess: Staatsanwaltschaft fordert 13 Jahre Haft für Markus Braun",
-   "anriss": "Nach 300 Verhandlungstagen rechnen die Strafverfolger mit dem Ex-Vorstandschef des Zahlungsdienstleisters ab. Auch ein Mitangeklagter soll für viele Jahre ins Gefängnis.",
+   "id": "a8f0d3b4",
+   "titel": "Geldanlage: Neue Angst um den KI‑Boom – „Investoren verkaufen nahezu alles“",
+   "anriss": "Der Stopp eines Rechenzentrumsprojekts in den USA verunsichert Anleger weltweit. SpaceX-Chef Elon Musk verstärkt diesen Effekt. Die Folgen reichen weit über Chip-Aktien hinaus.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
     "Handelsblatt Finanzen",
+    "SPIEGEL Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 4,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/geldanlage-neue-angst-um-den-kiboom-finanzierungssorgen-belasten-boersen/100276990.html",
+    "https://www.spiegel.de/wirtschaft/nvidia-partner-nscale-stoppt-bau-von-rechenzentrum-fuer-anthropic-a-66efc0e6-6e53-4387-b37d-628c978484fa#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/nscale-stoppt-rechenzentrums-bau-die-werften-der-ki-welt-geraten-in-schwierigkeiten-201766731.html",
+    "https://www.manager-magazin.de/unternehmen/tech/nvidia-partner-nscale-stoppt-bau-von-rechenzentrum-fuer-anthropic-a-b12b9caa-4e1d-4e50-846c-9bdf97536b58#ref=rss"
+   ],
+   "punkte": 21,
+   "text": "Der Abbruch eines US‑Rechenzentrumprojekts löst bei Anlegern neue Angst vor dem KI‑Boom aus, was zu breiten Verkäufen in KI‑ und Chip‑Aktien führt. Aussagen von Elon Musk verstärken die Unsicherheit und wirken sich über die Halbleiterbranche hinaus aus.",
+   "positiv": [],
+   "negativ": [
+    "KI‑Chip‑Aktien – Abwärts",
+    "AI‑Software‑Aktien – Abwärts",
+    "US‑Rechenzentrum‑Projekt – Abgebrochen"
+   ]
+  },
+  {
+   "id": "c8012446",
+   "titel": "Statt Automontage: VW will Chips in Dresden entwickeln",
+   "anriss": "Die letzten Autos rollten in der Gläsernen Manufaktur in Dresden bereits 2025 vom Band. Ab den 2030er Jahren will Volkswagen dort eigene Chips entwickeln.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
     "SPIEGEL Wirtschaft",
     "Tagesschau Wirtschaft",
     "heise",
     "manager magazin"
    ],
-   "anzahl": 10,
+   "anzahl": 5,
    "links": [
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/wirecard-staatsanwaltschaft-fordert-13-jahre-haft-fuer-markus-braun/100276404.html",
+    "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
+    "https://www.spiegel.de/wirtschaft/volkswagen-will-in-dresden-kuenftig-chips-entwickeln-a-a7dd542e-3b9c-4545-8289-d3ca1f415f84#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/vw-will-in-der-glaesernen-manufaktur-in-dresden-eigene-chips-entwickeln-accg-201766780.html",
+    "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-glaeserne-manufaktur-in-dresden-wird-chip-entwicklungszentrum-a-427fc2a1-3f7c-4601-86b4-10122fc6ec91#ref=rss",
+    "https://www.heise.de/news/Volkswagen-will-eigene-Fahrzeugchips-in-Dresden-entwickeln-11557747.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+   ],
+   "punkte": 20,
+   "text": "Volkswagen plant, ab den 2030er‑Jahren eigene Chips in Dresden zu entwickeln, um die Lieferkette zu sichern und neue Technologiekompetenzen aufzubauen. Die Initiative könnte den lokalen Halbleitungsstandort stärken, ist jedoch erst langfristig wirksam.",
+   "positiv": [
+    "VW‑Chip‑Entwicklung in Dresden – Aufwärts (langfristig)",
+    "Dresdner Halbleitungsstandort – Aufwärts"
+   ],
+   "negativ": []
+  },
+  {
+   "id": "8ed28cd9",
+   "titel": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
+   "anriss": "Im Wirecard-Prozess fordert die Staatsanwaltschaft eine Haftstrafe von 13 Jahren für den früheren Vorstandschef Braun. Die beiden Mitangeklagten sollen ebenfalls für mehrere Jahre hinter Gitter.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 6,
+   "links": [
     "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
     "https://www.spiegel.de/wirtschaft/wirecard-prozess-staatsanwaeltin-beantragt-13-jahre-haft-fuer-markus-braun-a-04172490-741b-47fd-b636-18ad0c1a667b#ref=rss",
     "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-markus-braun-im-gefaengnis-interview-podcast-firewall-a-49e03ae8-f8c6-429a-9638-4773f2e806fb#ref=rss",
-    "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-markus-braun-a-b7dfcbe4-6401-4352-a13c-55a56c3d0e43#ref=rss"
+    "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-markus-braun-a-b7dfcbe4-6401-4352-a13c-55a56c3d0e43#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/andreas-scheuer-staatsanwaltschaft-fordert-54-000-euro-geldstrafe-im-maut-prozess-201763057.html"
    ],
-   "punkte": 33,
-   "text": "Die Staatsanwaltschaft fordert nach 300 Verhandlungstagen eine Haftstrafe von 13 Jahren für den ehemaligen Wirecard‑CEO Markus Braun und ebenfalls lange Haftstrafen für Mitangeklagte. Das Verfahren belastet das Vertrauen in deutsche Zahlungs‑ und FinTech‑Unternehmen nachhaltig.",
+   "punkte": 20,
+   "text": "Die Staatsanwaltschaft fordert im Wirecard‑Prozess eine Haftstrafe von 13 Jahren für ehemaligen Vorstandschef Braun, weitere Mitangeklagte sollen ebenfalls mehrere Jahre erhalten. Das Verfahren belastet das Vertrauen in deutsche Unternehmens‑Governance und wirkt sich negativ auf Restwerte von Wirecard‑bezogenen Anlagen aus.",
    "positiv": [],
    "negativ": [
-    "Wirecard‑Nachfolger/FinTech‑Branche ↓",
-    "Deutsche Unternehmens‑Reputation ↓"
+    "Wirecard‑Restwerte – Abwärts",
+    "Deutsche Unternehmens‑Governance‑Risiko – Abwärts"
    ]
   },
   {
-   "id": "db9abd21",
-   "titel": "Quartalsbericht: Nvidia befürchtet Strafen wegen Taiwan-Lieferungen",
-   "anriss": "Wenn Nvidia-Chef Huang heute vor US-Abgeordneten erscheint, dürfte es auch um einen Kunden in Taiwan gehen. Um wen es geht, ist noch unklar - doch der Chipkonzern hält hohe Strafen für möglich. Zudem streicht Nvidia seinem Chef die Vergütung.",
+   "id": "556de96a",
+   "titel": "Spritpreisdeckel kommt - was sich an der Tankstelle ändert",
+   "anriss": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen. Außerdem soll zum Jahreswechsel die 12-Uhr-Regel für Tankstellen abgeschafft werden. Was Verbraucherinnen und Verbraucher wissen müssen.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
     "SPIEGEL Wirtschaft",
     "Tagesschau Wirtschaft",
     "manager magazin"
    ],
-   "anzahl": 5,
+   "anzahl": 6,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
-    "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-erhaelt-nach-affaeren-nur-noch-ein-dollar-jahresgehalt-a-014528c0-5a42-495e-95fc-c02352acb9d5#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-legt-quartalsbericht-in-letzter-sekunde-vor-wie-das-bei-investoren-in-der-vergangenheit-ankam-201758970.html",
-    "https://www.manager-magazin.de/unternehmen/tech/nvidia-neue-sec-informationen-erhoehen-unsicherheit-fuer-pwc-a-10709ec5-ae8b-4811-b38a-a5243d2fc3e3#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/tech/nvidia-konzern-warnt-nach-verspaetetem-sec-formular-vor-erheblichen-strafen-a-e4a32ae8-aca5-4596-a09b-2ee3db8aea4b#ref=rss"
+    "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
+    "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html",
+    "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
+    "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
+    "https://www.spiegel.de/wirtschaft/bundestag-beschliesst-spritpreisdeckel-und-abschaffung-von-zwoelf-uhr-regel-a-009a1567-2899-47aa-9b38-3f2760eaf4ea#ref=rss"
    ],
    "punkte": 18,
-   "text": "Nvidia‑Chef Jensen Huang könnte vor US‑Abgeordneten erscheinen, weil das Unternehmen wegen Lieferungen an einen Kunden in Taiwan mit hohen Strafen rechnen muss. Die Unsicherheit über mögliche Sanktionen belastet die Nvidia‑Aktie und das US‑Halbleitermarkt‑Sentiment.",
+   "text": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen. Außerdem soll zum Jahreswechsel die 12-Uhr-Regel für Tankstellen abgeschafft werden. Was Verbraucherinnen und Verbraucher wissen müssen.",
    "positiv": [],
-   "negativ": [
-    "Nvidia‑Aktie ↓",
-    "US‑Halbleiter‑Branche ↓"
-   ]
+   "negativ": []
   },
   {
-   "id": "c41d0ad2",
-   "titel": "Immobilien: Immobilienbranche blickt skeptisch auf das Jahr 2027",
-   "anriss": "Immobilienfirmen erwarten in den nächsten zwölf Monaten keine deutliche Verbesserung. Das zeigt der Stimmungsindex, der dem Handelsblatt vorab vorliegt. Vor allem ein Aspekt macht ihnen Sorgen.",
+   "id": "64756c4e",
+   "titel": "Vermögen: Statt Schenkung: Warum Sie Ihren Kindern die Immobilien verkaufen sollten",
+   "anriss": "Aus dem Handelsblatt-Archiv: Um Erbschaftsteuer zu sparen, übertragen viele Eltern schon zu Lebzeiten Vermögen auf ihre Kinder. Bei vermieteten Immobilien kann Verkaufen statt Schenken die bessere Lösung sein.",
    "region": "dach",
    "quellen": [
     "Handelsblatt Finanzen",
-    "manager magazin"
-   ],
-   "anzahl": 5,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/immobilien/immobilien-immobilienbranche-blickt-skeptisch-auf-das-jahr-2027/100271737.html",
-    "https://www.handelsblatt.com/finanzen/immobilien/immobilien-neuer-vonovia-finanzchef-kommt-von-der-lufthansa/100276828.html",
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/wohnimmobilien-bafin-nimmt-100-prozent-kredite-fuer-immobilien-unter-die-lupe/100276725.html",
-    "https://www.handelsblatt.com/finanzen/immobilien/immobilien-banken-erwarten-weitere-schliessungen-offener-immobilienfonds/100275573.html",
-    "https://www.manager-magazin.de/unternehmen/dienstleister/vonovia-immobilienriese-findet-neuen-finanzvorstand-bei-der-lufthansa-a-e3260532-be56-47e8-8f6a-0362ee3fd293#ref=rss"
-   ],
-   "punkte": 18,
-   "text": "Der Stimmungsindex der Immobilienbranche zeigt, dass Unternehmen für das kommende Jahr keine deutliche Aufwärtsdynamik erwarten und vor anhaltenden Belastungen warnen. Besonders die Aussicht auf steigende Zinsen wird als Hauptgrund für die pessimistische Sichtweise genannt.",
-   "positiv": [],
-   "negativ": [
-    "Immobilien‑Aktien ↓",
-    "Immobilien‑Markt ↓"
-   ]
-  },
-  {
-   "id": "b7e6daf1",
-   "titel": "Wall Street: Dow Jones schließt 3,1 Prozent niedriger",
-   "anriss": "Anhaltende Inflationssorgen und die Nachricht über den Baustopp eines Nscale-Rechenzentrums in West Virginia haben an der Wall Street deutliche Kursverluste ausgelöst.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "Handelsblatt Finanzen",
-    "heise"
+    "Tagesschau Wirtschaft"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-dow-jones-schliesst-31-prozent-niedriger/100276733.html",
-    "https://www.faz.net/aktuell/wirtschaft/boerse-sorgen-um-ki-finanzierung-und-zinsen-druecken-wall-street-tief-ins-minus-201765356.html",
-    "https://www.heise.de/news/KI-Rechenzentrum-Nscale-stoppt-Bauarbeiten-fuer-Anthropic-11546147.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-diese-vorteile-kann-der-immobilienverkauf-an-die-kinder-bieten/100171196.html",
+    "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-ki-agent-vs.-vermoegensverwaltung-wer-macht-sie-reicher/100272647.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html"
    ],
-   "punkte": 17,
-   "text": "Anhaltende Inflationssorgen und die Nachricht über den Baustopp eines Nscale-Rechenzentrums in West Virginia haben an der Wall Street deutliche Kursverluste ausgelöst.",
+   "punkte": 12,
+   "text": "Aus dem Handelsblatt-Archiv: Um Erbschaftsteuer zu sparen, übertragen viele Eltern schon zu Lebzeiten Vermögen auf ihre Kinder. Bei vermieteten Immobilien kann Verkaufen statt Schenken die bessere Lösung sein.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "615777a8",
-   "titel": "\"Zukunftspaket\": Mercedes-Beschäftigte stimmen Lohnverzicht zu",
-   "anriss": "Die Mercedes-Beschäftigten haben dem \"Zukunftspaket\" zugestimmt. Auch der Aufsichtsrat gab sein \"Go\". Damit verabschiedet sich der Autobauer zumindest befristet von der 35-Stunden-Woche. Alle deutschen Werke sollen erhalten werden.",
-   "region": "dach",
-   "quellen": [
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 5,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html",
-    "https://www.spiegel.de/wirtschaft/mercedes-sparpaket-abgesegnet-vorstand-verzichtet-auf-teil-der-boni-a-48514610-e00d-4e2f-bc05-c338dca2ac6b#ref=rss",
-    "https://www.spiegel.de/wirtschaft/unternehmen/ig-metall-mitglieder-bei-mercedes-stimmen-fuer-laengere-arbeitszeit-a-62acecd6-fe2e-4ce0-8b94-3b351ee17ff1#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/mobilitaet/mercedes-benz-finanzchef-harald-wilhelm-geht-olaf-schick-uebernimmt-a-c420d4c5-1b12-4d9a-b02e-7ad4dc4e9042#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/mobilitaet/mercedes-benz-ig-metall-mitglieder-stimmen-fuer-laengere-arbeitszeit-a-3d7a4860-a7e3-4c8d-9879-f1a456c3e6cd#ref=rss"
-   ],
-   "punkte": 16,
-   "text": "Die Mercedes-Beschäftigten haben dem \"Zukunftspaket\" zugestimmt. Auch der Aufsichtsrat gab sein \"Go\". Damit verabschiedet sich der Autobauer zumindest befristet von der 35-Stunden-Woche. Alle deutschen Werke sollen erhal",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "5fb929d5",
-   "titel": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
-   "anriss": "Weniger Migration, dafür mehr \"inländische Fachkräfte\": Die AfD will auch die Wirtschaft in Sachsen-Anhalt umkrempeln. Experten warnen vor schwerwiegenden Folgen für das ohnehin wirtschaftlich gebeutelte Bundesland. Von Alina Leimbach.",
+   "id": "aa5d2fc5",
+   "titel": "Evonik: Chemiekonzern will Raketentreibstoff in Deutschland herstellen",
+   "anriss": "Die Luft- und Raumfahrtbranche ist ein Wachstumsmarkt: Der Chemiekonzern Evonik plant deshalb in Deutschland eine Anlage für eine Komponente von Raketentreibstoffen. Binnen drei Jahren soll der Betrieb losgehen.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
     "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.spiegel.de/wirtschaft/unternehmen/evonik-chemiekonzern-will-raketentreibstoff-in-deutschland-herstellen-a-a265596c-086b-4985-b557-c71a9745c464#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-sportartikelhersteller-puma-kappt-prognose-faz-200452404.html",
+    "https://www.manager-magazin.de/unternehmen/industrie/evonik-chemiekonzern-baut-anlage-fuer-raketen-treibstoff-in-deutschland-a-33a4f56f-60b4-4a8f-a1d3-ce0ac04457af#ref=rss"
+   ],
+   "punkte": 12,
+   "text": "Die Luft- und Raumfahrtbranche ist ein Wachstumsmarkt: Der Chemiekonzern Evonik plant deshalb in Deutschland eine Anlage für eine Komponente von Raketentreibstoffen. Binnen drei Jahren soll der Betrieb losgehen.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "030f8bf8",
+   "titel": "Jensen Huang: Nvidia will strategisch wichtige Chips nur noch vermieten",
+   "anriss": "Zum dritten Mal innerhalb weniger Tage muss sich Nvidia-Chef Jensen Huang den Fragen des US-Kongresses stellen. Mit einer Änderung des Geschäftsmodells versucht er, seine Kritiker zu beschwichtigen.",
+   "region": "dach",
+   "quellen": [
+    "SPIEGEL Wirtschaft",
     "manager magazin"
    ],
    "anzahl": 4,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
-    "https://www.spiegel.de/wirtschaft/soziales/sachsen-anhalt-die-menschen-haben-jetzt-das-zeichen-bekommen-dass-man-sie-loswerden-will-a-53871d8f-5030-4cbf-b86e-d6fdabb8785a#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/ulrich-siegmund-trifft-theo-mueller-geht-es-um-160-jobs-in-sachsen-anhalt-201761572.html",
-    "https://www.manager-magazin.de/unternehmen/handel/theo-mueller-und-die-afd-unternehmer-trifft-ministerpraesident-siegmund-a-dd22cb08-b4e1-405c-a0f4-be6f10ac50d5#ref=rss"
+    "https://www.spiegel.de/wirtschaft/nvidia-will-strategisch-wichtige-chips-nur-noch-vermieten-a-11acebd6-3bdf-402c-9bcb-d8e992237c57#ref=rss",
+    "https://www.spiegel.de/wirtschaft/nvidia-affaere-wie-die-ki-chips-trotz-sanktionen-nach-china-gelangen-a-d514615a-0414-4a66-bfe5-e259047ed670#ref=rss",
+    "https://www.manager-magazin.de/unternehmen/tech/nvidia-neue-sec-informationen-erhoehen-unsicherheit-fuer-pwc-a-10709ec5-ae8b-4811-b38a-a5243d2fc3e3#ref=rss",
+    "https://www.manager-magazin.de/unternehmen/tech/nvidia-affaere-jensen-huang-erklaert-neues-vermietmodell-fuer-ki-chips-a-f6034cac-c7f5-4492-b056-47d3c9a2b5d9#ref=rss"
    ],
-   "punkte": 16,
-   "text": "Weniger Migration, dafür mehr \"inländische Fachkräfte\": Die AfD will auch die Wirtschaft in Sachsen-Anhalt umkrempeln. Experten warnen vor schwerwiegenden Folgen für das ohnehin wirtschaftlich gebeutelte Bundesland. Von ",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "c03e3515",
-   "titel": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
-   "anriss": "https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime... Comments URL: https://news.ycombinator.com/item?id=50844068 Points: 215 # Comments: 109",
-   "region": "global",
-   "quellen": [
-    "Hacker News Top"
-   ],
-   "anzahl": 11,
-   "links": [
-    "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
-    "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-    "https://nickalexander.org/attention-really-is-all-you-need.html",
-    "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
-    "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"
-   ],
-   "punkte": 13,
-   "text": "https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime... Comments URL: https://news.ycombinator.com/item?id=50844068 Points: 215 # Comments: 109",
+   "punkte": 12,
+   "text": "Zum dritten Mal innerhalb weniger Tage muss sich Nvidia-Chef Jensen Huang den Fragen des US-Kongresses stellen. Mit einer Änderung des Geschäftsmodells versucht er, seine Kritiker zu beschwichtigen.",
    "positiv": [],
    "negativ": []
   }
  ],
  "ketten": [],
  "gegenthese": {
-  "konsens": "Die Märkte erwarten ein weiter hohes Zinsniveau, Risikoaversion und schwächere Aktien, insbesondere US‑Tech, während geopolitische und regulatorische Risiken die Stimmung dämpfen.",
-  "gegen": "Sollte die Fed überraschend früher als erwartet Zinsen senken oder positive Wirtschaftsdaten die Risikoaversion mindern, könnte die Marktstimmung rasch umschlagen."
+  "konsens": "Derzeit herrscht breiter Konsens, dass die Märkte risk‑avers werden: nach dem Wall‑Street‑Ausverkauf, breiten KI‑Angst, Chip‑Knappheit und regulatorischen Eingriffen fließt Kapital aus spekulativen Titeln in sichere Anlagen.",
+  "gegen": "Stärkstes Gegenargument: Die zugrundeliegenden Trends – KI‑Durchdringung, steigender Chip‑Bedarf und neue Geschäftsmodelle wie Nvidias Chip‑Leasing – haben langfristiges Wachstumspotenzial, das kurzfristige Panikverkäufe nicht aufheben."
  },
  "matrix": [
   {
@@ -400,11 +399,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "106.6 Mrd"
+     "104.7 Mrd"
     ],
     [
      "KGV (erw.)",
-     "14,1"
+     "13,9"
     ],
     [
      "Umsatzwachstum",
@@ -437,13 +436,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmeinung ist überwiegend positiv (25 Kauf‑Empfehlungen, nur 1 Halten, 2 Verkaufen). Das Unternehmen verzeichnet ein starkes Umsatzwachstum von +23 % und ein moderates KGV von 14,1, was im Vergleich zur Branche attraktiv erscheint. Die Diversifizierung über Gas‑, Netz‑ und Wind‑Geschäfte reduziert das Geschäfts‑Risiko.",
-   "dagegen": "Trotz positiver Analystenmeinungen gibt es Bedenken: Siemens Gamesa hat in den letzten Jahren Qualitäts‑ und Lieferprobleme erlebt, was die Marge belastet. Das Unternehmen ist stark kapitalintensiv und abhängig von konjunkturellen Schwankungen im Energie‑Investitionszyklus. Der geringe Medien‑ und Reddit‑Buzz widerspricht der hohen Kauf‑Nachfrage.",
-   "katalysatoren": [
-    "Auslieferung der neuen SG 8.0 Gasturbine ab Q2 2027, erwartet höhere Effizienz und Auftragsvolumen.",
-    "Großauftrag für Netz‑Infrastruktur in Europa, angekündigt für 2025‑2026, stärkt Grid‑Technologies.",
-    "Mögliche Restrukturierung/Spin‑off von Siemens Gamesa im Jahresende, könnte Bilanz entlasten."
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "RHM.DE": {
    "ticker": "RHM.DE",
@@ -453,7 +448,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "38.0 Mrd"
+     "37.8 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -490,12 +485,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Rheinmetall verzeichnet ein starkes Umsatzwachstum von 36 % und profitiert von einer diversifizierten Produktpalette in Fahrzeugsystemen, Waffen und Elektronik. Das Forward‑KGV von 17,5 liegt im Branchenvergleich moderat. Analysten‑Consensus von 16 Buy‑Ratings und fehlende Short‑Positionen signalisieren Marktvertrauen.",
-   "dagegen": "Die Bewertung könnte angesichts hoher Investitionen in neue Rüstungssysteme überbewertet sein. Abhängigkeit von staatlichen Verteidigungsbudgets erhöht das Risiko politischer Änderungen. Sechs Analysten halten die Aktie, was auf Unsicherheit hinweist, und es fehlen Insider‑Transaktionen, die zusätzliche Signale geben könnten.",
+   "dafuer": "Rheinmetall profitiert von steigenden Verteidigungsausgaben in Europa und den USA, was das Umsatzwachstum von 36 % erklärt. Das Unternehmen verfügt über ein robustes Auftragsbuch in den Segmenten Vehicle Systems und Weapon & Ammunition. Die breite geografische Präsenz mindert regionale Konjunkturrisiken.",
+   "dagegen": "Ein KGV von 17,5 liegt über dem Branchendurchschnitt, was die Bewertung hoch erscheinen lässt. Rheinmetall ist stark von staatlichen Rüstungsaufträgen abhängig; Änderungen in Politik oder Haushaltsprioritäten könnten das Ergebnis belasten. Die Informationslage ist dünn: keine Insider‑Meldungen, kaum Short‑Positionen und nur begrenzte Diskussionen in Medien.",
    "katalysatoren": [
-    "Ankündigung des deutschen Rüstungshaushalts 2025 mit erhöhten Mitteln für gepanzerte Fahrzeuge.",
-    "Vertrag über Lieferung von Lenkflugkörpern an ein asiatisches Land, voraussichtlich Q2 2027.",
-    "Markteinführung des nächsten Generationen‑Kampfpanzer‑Prototyps im Herbst 2026."
+    "Q3‑2026 Ergebnisveröffentlichung",
+    "Verteidigungsbudget‑Entscheidungen der deutschen Bundesregierung im Herbst",
+    "Vertrag über neue Panzerplattform für NATO‑Partner"
    ]
   },
   "ASML.AS": {
@@ -506,11 +501,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "456.7 Mrd"
+     "468.2 Mrd"
     ],
     [
      "KGV (erw.)",
-     "20,8"
+     "21,3"
     ],
     [
      "Umsatzwachstum",
@@ -543,12 +538,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "ASML profitiert von starkem Umsatzwachstum von +55 % und einem soliden KGV von 20,8, was im Vergleich zu Branchenkollegen attraktiv erscheint. Die Marktkapitalisierung von 456,7 Mrd. EUR unterstreicht die Marktführerschaft. Analysten‑Consensus ist mit 38 Kauf‑Empfehlungen überwiegend positiv.",
-   "dagegen": "Das KGV von 20,8 könnte im Kontext der hohen Bewertung übertrieben sein, besonders bei einer möglichen Abschwächung der Chipnachfrage. ASML ist stark von der globalen Lieferkette abhängig; Engpässe bei Halbleitermaterialien könnten das Wachstum bremsen. Fehlende Insider‑Informationen und keine Short‑Positionen lassen Unsicherheit bestehen.",
+   "dafuer": "ASML profitiert von seiner quasi‑Monopolstellung im EUV‑Lithografie‑Markt, was zu starkem Auftragseingang und einem Umsatzwachstum von 55 % führte. Die steigende Nachfrage nach KI‑ und Hochleistungs‑Chips unterstützt die langfristige Auftragslage. Analysten bewerten das Unternehmen mit 38 Käufen, Zielkurs 2 064 €.",
+   "dagegen": "Die Bewertung von 21,3‑fachem erwarteten Gewinn erscheint hoch, insbesondere bei möglicher Abschwächung der Chip‑Nachfrage. ASML ist stark von wenigen Großkunden abhängig, was das Risiko bei Lieferketten‑ oder geopolitischen Störungen erhöht. Fehlende Insider‑Informationen und kaum Short‑Positionen lassen Unsicherheit über Marktstimmung vermuten.",
    "katalysatoren": [
-    "Q4‑2024‑Ergebnisveröffentlichung mit erwarteter Umsatz‑ und Gewinnsteigerung",
-    "Markteinführung des nächsten EUV‑High‑NA‑Systems",
-    "Neue Großaufträge von führenden Foundries (z. B. TSMC, Samsung) für 2025"
+    "Q3‑2024 Quartalsbericht",
+    "Einführung des High‑NA‑EUV‑Systems",
+    "Großauftrag von TSMC für 2025‑2026"
    ]
   },
   "SU.PA": {
@@ -559,11 +554,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "134.3 Mrd"
+     "132.8 Mrd"
     ],
     [
      "KGV (erw.)",
-     "18,2"
+     "18,0"
     ],
     [
      "Umsatzwachstum",
@@ -581,7 +576,7 @@
     ],
     [
      "Newsletter",
-     "in 9 Clustern"
+     "in 12 Clustern"
     ],
     [
      "Reddit",
@@ -608,11 +603,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "183.1 Mrd"
+     "181.4 Mrd"
     ],
     [
      "KGV (erw.)",
-     "26,4"
+     "26,1"
     ],
     [
      "Umsatzwachstum",
@@ -630,7 +625,7 @@
     ],
     [
      "Newsletter",
-     "nicht erwaehnt"
+     "in 1 Clustern"
     ],
     [
      "Reddit",
@@ -645,9 +640,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Das Unternehmen verzeichnet ein starkes Umsatzwachstum von +27 % und deckt mit den Segmenten Power, Wind und Electrification ein breites Marktsegment, was Diversifikation und stabile Cashflows unterstützt. Analysten bewerten die Aktie überwiegend mit Kauf‑Empfehlungen (30 Buy, 7 Hold) und ein Kursziel von 1 121 USD signalisiert Aufwärtspotenzial.",
+   "dagegen": "Gegen die positive Sicht spricht ein signifikanter Insider‑Verkauf (0 Käufe, 4 Verkäufe), was auf mögliche Bedenken im Management hindeuten könnte. Die Bewertung erscheint mit einem forward‑KGV von 26,1 hoch, und die geringe Präsenz in Reddit‑Diskussionen sowie das Fehlen von Short‑Positionen deuten auf ein geringes Marktinteresse hin.",
+   "katalysatoren": [
+    "Fertigstellung und Inbetriebnahme neuer Windturbinen‑Modelle im nächsten Quartal",
+    "Erwartete regulatorische Förderungen für erneuerbare Energien in den USA und der EU",
+    "Veröffentlichung des nächsten Quartals‑Ergebnisses mit aktualisierter Umsatz‑ und Gewinnprognose"
+   ]
   },
   "CCJ": {
    "ticker": "CCJ",
@@ -657,11 +656,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "27.3 Mrd"
+     "27.7 Mrd"
     ],
     [
      "KGV (erw.)",
-     "37,4"
+     "38,0"
     ],
     [
      "Umsatzwachstum",
@@ -706,11 +705,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "73.7 Mrd"
+     "73.2 Mrd"
     ],
     [
      "KGV (erw.)",
-     "12,4"
+     "12,3"
     ],
     [
      "Umsatzwachstum",
@@ -718,7 +717,7 @@
     ],
     [
      "Kursziel",
-     "77 USD"
+     "76 USD"
     ]
    ],
    "quellen": [
@@ -755,11 +754,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.032.1 Mrd"
+     "3.060.7 Mrd"
     ],
     [
      "KGV (erw.)",
-     "7,5"
+     "7,7"
     ],
     [
      "Umsatzwachstum",
@@ -785,7 +784,7 @@
     ],
     [
      "Insider",
-     "0 Kaeufe / 8 Verkaeufe"
+     "0 Kaeufe / 7 Verkaeufe"
     ],
     [
      "Shorts",
@@ -800,44 +799,8 @@
  "shorts": [
   {
    "land": "NL",
-   "halter": "Point72 Asset Management, L.P.",
-   "emittent": "Pharming Group N.V.",
-   "prozent": 0.71,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Capital Fund Management S.A.",
-   "emittent": "Akzo Nobel N.V.",
-   "prozent": 0.69,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Point72 Asset Management, L.P.",
-   "emittent": "BE Semiconductor Industries N.V.",
-   "prozent": 0.65,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Wellington Management International Ltd.",
-   "emittent": "Basic-Fit N.V.",
-   "prozent": 0.51,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Winton Capital Management Limited",
-   "emittent": "AMG Critical Materials N.V.",
+   "halter": "AQR Capital Management, LLC",
+   "emittent": "IMCD N.V.",
    "prozent": 0.5,
    "datum": "",
    "status": "neu",
@@ -845,8 +808,8 @@
   },
   {
    "land": "NL",
-   "halter": "Squarepoint Ops LLC",
-   "emittent": "Theon International Plc",
+   "halter": "D. E. Shaw & Co., L.P.",
+   "emittent": "Basic-Fit N.V.",
    "prozent": 0.49,
    "datum": "",
    "status": "neu",
@@ -1067,10 +1030,46 @@
    "datum": "2019-06-13",
    "status": "aufgestockt",
    "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 14.29,
+   "datum": "2019-06-12",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 14.08,
+   "datum": "2019-06-11",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 13.82,
+   "datum": "2019-06-10",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "GUEVOURA FUND LTD",
+   "emittent": "HAMMERSON PLC",
+   "prozent": 13.78,
+   "datum": "2020-09-24",
+   "status": "aufgestockt",
+   "zuvor": 0.57
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 6,
+  "neu_diese_woche": 2,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
@@ -1180,6 +1179,6 @@
    "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 159,
+ "meldungen_gesamt": 155,
  "llm_aktiv": false
 }
