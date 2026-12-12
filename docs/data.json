@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-12T00:00",
- "lauf": "2026121200",
+ "stand": "2026-12-12T22:49",
+ "lauf": "2026121222",
  "synthese": {
-  "kern": "Alle Meldungen drehen sich um wachsende Unsicherheit: regulatorische Risiken, Technologie‑Umbrüche und steigende Kosten, die der Markt unterschätzt.",
-  "erlaeuterung": "Während die Märkte noch auf die jüngste Volatilität an der Wall Street und den Rückgang des KI‑Euphorie‑Bubbles reagieren, verkennen sie die strukturellen Belastungen durch steigenden Zinsdruck, geopolitische Spannungen und Lieferketten‑Unsicherheiten, die in Energie, Chip‑Entwicklung und Rechtsstreitigkeiten sichtbar werden."
+  "kern": "Cyber‑Angriffe, Lieferketten‑Störungen und regulatorische Änderungen erhöhen operative Risiken, die der Markt unterschätzt.",
+  "erlaeuterung": "Die Angriffe auf Fluggesellschaften und Fintechs zeigen wachsende Schwachstellen in digitalen Infrastrukturen, während Produktionsverlagerungen und Steuerungsinnovationen operative Komplexität erhöhen. Trotz steigender Zins- und Liquiditätsdrucks vernachlässigt die Preisbildung die potenziellen Kosten von Unterbrechungen und regulatorischen Anpassungen."
  },
  "regime": [
   {
@@ -40,11 +40,11 @@
      "delta": -6
     },
     "eur": {
-     "wert": 63,
-     "delta": -13
+     "wert": 67,
+     "delta": -9
     }
    },
-   "differenz": 2
+   "differenz": 6
   },
   {
    "name": "risikoappetit",
@@ -84,58 +84,80 @@
  ],
  "cluster": [
   {
-   "id": "bbf37dba",
-   "titel": "Wall Street: Wall Street legt nach Ausverkauf zu – Gamestop-Aktie verliert zweistellig",
-   "anriss": "Die Stimmung hellt sich zum Wochenende an den US-Börsen wieder auf. Auf Anleger könnte allerdings bereits die nächste Belastung warten. In den USA droht ein Shutdown.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen",
-    "SPIEGEL Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 6,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-uneinheitlich-gamestop-aktie-faellt/100277033.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-minus-autowerte-legen-zu/100277000.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/maerkte-zinssorgen-und-nvidia-belasten-boersen-in-asien/100276933.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
-    "https://www.spiegel.de/wirtschaft/boerse-zinsaengste-sorgen-fuer-anhaltende-dax-talfahrt-a-278523d5-b5a1-4c56-8b30-7b0d2730af28#ref=rss"
-   ],
-   "punkte": 22,
-   "text": "Nach einem starken Ausverkauf erholten sich die US‑Börsen zum Wochenende, während die Gamestop‑Aktie zweistellig an Wert verlor. Ein drohender US‑Regierungsshutdown könnte jedoch bereits neue Belastungen für die Märkte mit sich bringen.",
-   "positiv": [
-    "US‑Aktienmarkt ↑"
-   ],
-   "negativ": [
-    "Gamestop ↓",
-    "US‑Regierungsshutdown‑Risiko ↓"
-   ]
-  },
-  {
-   "id": "a8f0d3b4",
-   "titel": "Geldanlage: Neue Angst um den KI‑Boom – „Investoren verkaufen nahezu alles“",
-   "anriss": "Der Stopp eines Rechenzentrumsprojekts in den USA verunsichert Anleger weltweit. SpaceX-Chef Elon Musk verstärkt diesen Effekt. Die Folgen reichen weit über Chip-Aktien hinaus.",
+   "id": "597abd1a",
+   "titel": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+   "anriss": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
-    "Handelsblatt Finanzen",
     "SPIEGEL Wirtschaft",
-    "manager magazin"
+    "Tagesschau Wirtschaft",
+    "heise"
    ],
    "anzahl": 4,
    "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/geldanlage-neue-angst-um-den-kiboom-finanzierungssorgen-belasten-boersen/100276990.html",
-    "https://www.spiegel.de/wirtschaft/nvidia-partner-nscale-stoppt-bau-von-rechenzentrum-fuer-anthropic-a-66efc0e6-6e53-4387-b37d-628c978484fa#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/nscale-stoppt-rechenzentrums-bau-die-werften-der-ki-welt-geraten-in-schwierigkeiten-201766731.html",
-    "https://www.manager-magazin.de/unternehmen/tech/nvidia-partner-nscale-stoppt-bau-von-rechenzentrum-fuer-anthropic-a-b12b9caa-4e1d-4e50-846c-9bdf97536b58#ref=rss"
+    "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+    "https://www.spiegel.de/wirtschaft/ryanair-wizz-air-jet2-hacker-erbeuten-daten-von-fast-600-000-billigflieger-kunden-a-f6e0015f-d9e2-4199-8c88-af9ca4ca86e3#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-daten-von-575-000-ryanair-kunden-gestohlen-accg-201769226.html",
+    "https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
-   "punkte": 21,
-   "text": "Der Stopp eines großen Rechenzentrumsprojekts in den USA löste weltweit Panikverkäufe in KI‑ und Chip‑Aktien aus, verstärkt durch Äußerungen von Elon Musk. Die Angst breitet sich über reine Halbleiter‑Titel hinaus auf das gesamte KI‑Ökosystem aus.",
+   "punkte": 16,
+   "text": "Mehrere Fluggesellschaften – Ryanair, Wizz Air und Jet2 – wurden von einem Cyberangriff getroffen, bei dem Hunderttausende Kundendaten kompromittiert wurden. Wizz Air fordert betroffene Passagiere zur Passwortänderung auf, während Ryanair und Jet2 noch keine konkreten Gegenmaßnahmen kommuniziert haben.",
    "positiv": [],
    "negativ": [
-    "KI‑Chiphersteller ↓",
-    "KI‑Aktien allgemein ↓",
-    "Chip‑ETFs ↓"
+    "Luftfahrtbranche",
+    "Fluggesellschaften",
+    "Kundendaten"
+   ]
+  },
+  {
+   "id": "8ff15787",
+   "titel": "Gewerbeimmobilien: Warum eine moderne Gebäudesteuerung immer wichtiger wird",
+   "anriss": "Bis Ende 2029 brauchen mehr Gebäude ein intelligentes Steuerungssystem. Das kann nicht nur die Betriebskosten von Gewerbeimmobilien senken, sondern sie auch attraktiver für Mieter machen.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "Handelsblatt Finanzen"
+   ],
+   "anzahl": 4,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/immobilien/gewerbeimmobilien-warum-eine-moderne-gebaeudesteuerung-immer-wichtiger-wird/100275080.html",
+    "https://www.handelsblatt.com/finanzen/immobilien/immobilien-so-erzielen-sie-zehn-prozent-rendite-mit-dem-eigenen-weingut/100272529.html",
+    "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-diese-vorteile-kann-der-immobilienverkauf-an-die-kinder-bieten/100171196.html",
+    "https://www.faz.net/aktuell/wirtschaft/immobilienfonds-in-der-krise-ploetzlich-sind-immobilien-ein-risiko-201766506.html"
+   ],
+   "punkte": 15,
+   "text": "Bis Ende 2029 sollen immer mehr Gewerbeimmobilien mit intelligenten Steuerungssystemen ausgestattet werden, um Betriebskosten zu senken und die Attraktivität für Mieter zu erhöhen. Die steigende Nachfrage nach moderner Gebäudetechnik dürfte die Wertentwicklung von Immobilienfonds und Bauunternehmen positiv beeinflussen.",
+   "positiv": [
+    "Gewerbeimmobilien",
+    "Immobilienfonds",
+    "Bau‑ und Gebäudetechnik"
+   ],
+   "negativ": []
+  },
+  {
+   "id": "83b01d8d",
+   "titel": "Viele Zugfahrten zwischen Hamburg und Berlin weiter unpünktlich",
+   "anriss": "Trotz Generalsanierung der Bahnstrecke zwischen Hamburg und Berlin kommt es weiter zu vielen Verspätungen. Noch immer ist fast jeder zweite Zug zwischen Hanse- und Hauptstadt unpünktlich. Allerdings ist das schon eine Verbesserung.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/unternehmen/bahn-puenktlichkeit-hamburg-berlin-100.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-nur-jeder-zweite-zug-zwischen-hamburg-und-berlin-puenktlich-a-42255715-e50a-451d-9c3b-f246bfa7feaf#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/bahnstrecke-hamburg-berlin-zuege-werden-auf-sanierter-strecke-unpuenktlicher-accg-201769349.html"
+   ],
+   "punkte": 12,
+   "text": "Trotz einer umfassenden Generalsanierung der Bahnstrecke Hamburg‑Berlin bleibt fast jeder zweite Zug unpünktlich, was die Zuverlässigkeit des Schienenverkehrs beeinträchtigt. Die anhaltenden Verspätungen könnten die Kundenzufriedenheit und den Umsatz der Deutschen Bahn belasten.",
+   "positiv": [],
+   "negativ": [
+    "Schienenverkehr",
+    "Deutsche Bahn",
+    "Pendlerverkehr"
    ]
   },
   {
@@ -144,146 +166,146 @@
    "anriss": "Die letzten Autos rollten in der Gläsernen Manufaktur in Dresden bereits 2025 vom Band. Ab den 2030er Jahren will Volkswagen dort eigene Chips entwickeln.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
-    "SPIEGEL Wirtschaft",
     "Tagesschau Wirtschaft",
     "heise",
     "manager magazin"
    ],
-   "anzahl": 5,
+   "anzahl": 3,
    "links": [
     "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
-    "https://www.spiegel.de/wirtschaft/volkswagen-will-in-dresden-kuenftig-chips-entwickeln-a-a7dd542e-3b9c-4545-8289-d3ca1f415f84#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/vw-will-in-der-glaesernen-manufaktur-in-dresden-eigene-chips-entwickeln-accg-201766780.html",
     "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-glaeserne-manufaktur-in-dresden-wird-chip-entwicklungszentrum-a-427fc2a1-3f7c-4601-86b4-10122fc6ec91#ref=rss",
     "https://www.heise.de/news/Volkswagen-will-eigene-Fahrzeugchips-in-Dresden-entwickeln-11557747.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
-   "punkte": 20,
-   "text": "Volkswagen plant, ab den 2030er‑Jahren eigene Chips in Dresden zu entwickeln, um die Abhängigkeit von externen Lieferanten zu reduzieren. Das Vorhaben stärkt langfristig die lokale Halbleiter‑Industrie und könnte den VW‑Kurs unterstützen.",
+   "punkte": 12,
+   "text": "Volkswagen plant, ab den 2030er‑Jahren in Dresden eigene Halbleiter zu entwickeln, um die Abhängigkeit von externen Lieferanten zu reduzieren. Das Vorhaben stärkt die Chip‑Industrie in Deutschland und könnte langfristig die Wettbewerbsfähigkeit von VW erhöhen.",
    "positiv": [
-    "Volkswagen ↑",
-    "Deutsche Halbleiter‑Industrie ↑"
+    "Automobilindustrie",
+    "Volkswagen",
+    "Halbleiter‑ und Chip‑Sektor"
    ],
    "negativ": []
   },
   {
-   "id": "8ed28cd9",
-   "titel": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
-   "anriss": "Im Wirecard-Prozess fordert die Staatsanwaltschaft eine Haftstrafe von 13 Jahren für den früheren Vorstandschef Braun. Die beiden Mitangeklagten sollen ebenfalls für mehrere Jahre hinter Gitter.",
+   "id": "b455a42f",
+   "titel": "Wall Street: Wall Street schließt uneinheitlich – Gamestop-Aktie verliert zweistellig",
+   "anriss": "Die Stimmung hellt sich zum Wochenende an den US-Börsen wieder auf. Auf Anleger könnte allerdings bereits die nächste Belastung warten. In den USA droht ein Shutdown.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
+    "Handelsblatt Finanzen"
    ],
-   "anzahl": 6,
+   "anzahl": 3,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
-    "https://www.spiegel.de/wirtschaft/wirecard-prozess-staatsanwaeltin-beantragt-13-jahre-haft-fuer-markus-braun-a-04172490-741b-47fd-b636-18ad0c1a667b#ref=rss",
-    "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-markus-braun-im-gefaengnis-interview-podcast-firewall-a-49e03ae8-f8c6-429a-9638-4773f2e806fb#ref=rss",
-    "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-markus-braun-a-b7dfcbe4-6401-4352-a13c-55a56c3d0e43#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/andreas-scheuer-staatsanwaltschaft-fordert-54-000-euro-geldstrafe-im-maut-prozess-201763057.html"
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-uneinheitlich-gamestop-aktie-faellt/100277033.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-minus-autowerte-legen-zu/100277000.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/maerkte-zinssorgen-und-nvidia-belasten-boersen-in-asien/100276933.html"
    ],
-   "punkte": 20,
-   "text": "Die Staatsanwaltschaft fordert im Wirecard‑Prozess eine Haftstrafe von 13 Jahren für den ehemaligen Vorstandschef Braun, weitere Mitangeklagte sollen ebenfalls mehrere Jahre erhalten. Das Verfahren belastet das Vertrauen in deutsche Unternehmens‑ und Finanz‑Governance.",
-   "positiv": [],
-   "negativ": [
-    "Wirecard‑bezogene Wertpapiere ↓",
-    "Deutsche Finanz‑Branche (Stimmungs‑Risiko) ↓"
-   ]
-  },
-  {
-   "id": "556de96a",
-   "titel": "Spritpreisdeckel kommt - was sich an der Tankstelle ändert",
-   "anriss": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen. Außerdem soll zum Jahreswechsel die 12-Uhr-Regel für Tankstellen abgeschafft werden. Was Verbraucherinnen und Verbraucher wissen müssen.",
-   "region": "dach",
-   "quellen": [
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 6,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
-    "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html",
-    "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
-    "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
-    "https://www.spiegel.de/wirtschaft/bundestag-beschliesst-spritpreisdeckel-und-abschaffung-von-zwoelf-uhr-regel-a-009a1567-2899-47aa-9b38-3f2760eaf4ea#ref=rss"
-   ],
-   "punkte": 18,
-   "text": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen. Außerdem soll zum Jahreswechsel die 12-Uhr-Regel für Tankstellen abgeschafft werden. Was Verbraucherinnen und Verbraucher wissen müssen.",
+   "punkte": 11,
+   "text": "Die Stimmung hellt sich zum Wochenende an den US-Börsen wieder auf. Auf Anleger könnte allerdings bereits die nächste Belastung warten. In den USA droht ein Shutdown.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "64756c4e",
-   "titel": "Vermögen: Statt Schenkung: Warum Sie Ihren Kindern die Immobilien verkaufen sollten",
-   "anriss": "Aus dem Handelsblatt-Archiv: Um Erbschaftsteuer zu sparen, übertragen viele Eltern schon zu Lebzeiten Vermögen auf ihre Kinder. Bei vermieteten Immobilien kann Verkaufen statt Schenken die bessere Lösung sein.",
+   "id": "3a100993",
+   "titel": "Cybersicherheit: Kunden kritisieren Fintech Kontist für Umgang mit Cyberangriff",
+   "anriss": "Auch eine Woche nach dem IT-Sicherheitsvorfall sagen einige Kontist-Kunden, sie hätten keinen Zugriff auf ihr Konto. Sie werfen dem Berliner Fintech eine mangelhafte Kommunikation vor.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "heise"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cybersicherheit-kunden-kritisieren-fintech-kontist-fuer-umgang-mit-cyberangriff/100274433.html",
+    "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "https://www.heise.de/news/Jugendherbergen-warnen-nach-Cyberangriff-vor-WhatsApp-Phishing-11558144.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+   ],
+   "punkte": 11,
+   "text": "Auch eine Woche nach dem IT-Sicherheitsvorfall sagen einige Kontist-Kunden, sie hätten keinen Zugriff auf ihr Konto. Sie werfen dem Berliner Fintech eine mangelhafte Kommunikation vor.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "fa3bf748",
+   "titel": "Zahlungsverkehr: So sieht die EU-Einigung zum digitalen Euro aus",
+   "anriss": "EU-Staaten und Europaparlament verständigen sich auf ein Gesetz zur geplanten Digitalwährung. Händler können mit geringen Gebühren rechnen, die Banken sind skeptisch.",
    "region": "dach",
    "quellen": [
     "Handelsblatt Finanzen",
     "Tagesschau Wirtschaft"
    ],
-   "anzahl": 3,
+   "anzahl": 2,
    "links": [
-    "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-diese-vorteile-kann-der-immobilienverkauf-an-die-kinder-bieten/100171196.html",
-    "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-ki-agent-vs.-vermoegensverwaltung-wer-macht-sie-reicher/100272647.html",
-    "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html"
+    "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/zahlungsverkehr-so-sieht-die-eu-einigung-zum-digitalen-euro-aus/100276627.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html"
    ],
-   "punkte": 12,
-   "text": "Aus dem Handelsblatt-Archiv: Um Erbschaftsteuer zu sparen, übertragen viele Eltern schon zu Lebzeiten Vermögen auf ihre Kinder. Bei vermieteten Immobilien kann Verkaufen statt Schenken die bessere Lösung sein.",
+   "punkte": 9,
+   "text": "EU-Staaten und Europaparlament verständigen sich auf ein Gesetz zur geplanten Digitalwährung. Händler können mit geringen Gebühren rechnen, die Banken sind skeptisch.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "aa5d2fc5",
-   "titel": "Evonik: Chemiekonzern will Raketentreibstoff in Deutschland herstellen",
-   "anriss": "Die Luft- und Raumfahrtbranche ist ein Wachstumsmarkt: Der Chemiekonzern Evonik plant deshalb in Deutschland eine Anlage für eine Komponente von Raketentreibstoffen. Binnen drei Jahren soll der Betrieb losgehen.",
+   "id": "2dd28a43",
+   "titel": "Immobilien: Was hinter Vonovias harter Kehrtwende im Wohnungsbau steckt",
+   "anriss": "Deutschlands größter Vermieter wickelt seine Neubautochter Buwog in Deutschland ab. Der Dax-Konzern richtet sein Projektgeschäft damit komplett neu aus. Das sind die Gründe.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
-    "SPIEGEL Wirtschaft",
-    "manager magazin"
+    "Handelsblatt Finanzen"
    ],
-   "anzahl": 3,
+   "anzahl": 2,
    "links": [
-    "https://www.spiegel.de/wirtschaft/unternehmen/evonik-chemiekonzern-will-raketentreibstoff-in-deutschland-herstellen-a-a265596c-086b-4985-b557-c71a9745c464#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-sportartikelhersteller-puma-kappt-prognose-faz-200452404.html",
-    "https://www.manager-magazin.de/unternehmen/industrie/evonik-chemiekonzern-baut-anlage-fuer-raketen-treibstoff-in-deutschland-a-33a4f56f-60b4-4a8f-a1d3-ce0ac04457af#ref=rss"
+    "https://www.handelsblatt.com/finanzen/immobilien/immobilien-was-hinter-vonovias-harter-kehrtwende-im-wohnungsbau-steckt/100276898.html",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/markus-braun-schlussakt-fuer-mister-wirecard-201759977.html"
    ],
-   "punkte": 12,
-   "text": "Die Luft- und Raumfahrtbranche ist ein Wachstumsmarkt: Der Chemiekonzern Evonik plant deshalb in Deutschland eine Anlage für eine Komponente von Raketentreibstoffen. Binnen drei Jahren soll der Betrieb losgehen.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "030f8bf8",
-   "titel": "Jensen Huang: Nvidia will strategisch wichtige Chips nur noch vermieten",
-   "anriss": "Zum dritten Mal innerhalb weniger Tage muss sich Nvidia-Chef Jensen Huang den Fragen des US-Kongresses stellen. Mit einer Änderung des Geschäftsmodells versucht er, seine Kritiker zu beschwichtigen.",
-   "region": "dach",
-   "quellen": [
-    "SPIEGEL Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 4,
-   "links": [
-    "https://www.spiegel.de/wirtschaft/nvidia-will-strategisch-wichtige-chips-nur-noch-vermieten-a-11acebd6-3bdf-402c-9bcb-d8e992237c57#ref=rss",
-    "https://www.spiegel.de/wirtschaft/nvidia-affaere-wie-die-ki-chips-trotz-sanktionen-nach-china-gelangen-a-d514615a-0414-4a66-bfe5-e259047ed670#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/tech/nvidia-neue-sec-informationen-erhoehen-unsicherheit-fuer-pwc-a-10709ec5-ae8b-4811-b38a-a5243d2fc3e3#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/tech/nvidia-affaere-jensen-huang-erklaert-neues-vermietmodell-fuer-ki-chips-a-f6034cac-c7f5-4492-b056-47d3c9a2b5d9#ref=rss"
-   ],
-   "punkte": 12,
-   "text": "Zum dritten Mal innerhalb weniger Tage muss sich Nvidia-Chef Jensen Huang den Fragen des US-Kongresses stellen. Mit einer Änderung des Geschäftsmodells versucht er, seine Kritiker zu beschwichtigen.",
+   "punkte": 9,
+   "text": "Deutschlands größter Vermieter wickelt seine Neubautochter Buwog in Deutschland ab. Der Dax-Konzern richtet sein Projektgeschäft damit komplett neu aus. Das sind die Gründe.",
    "positiv": [],
    "negativ": []
   }
  ],
  "ketten": [],
- "gegenthese": {
-  "konsens": "Der Konsens ist risk‑averse Stimmung, Tech‑ und KI‑Aktien verlieren Schwung, während reale Sektoren (Chips, Energie, Rechtsrisiken) im Fokus stehen.",
-  "gegen": "Gegenargument: Trotz kurzfristiger Korrekturen bleiben die Fundamentaldaten vieler Tech‑Firmen stark, KI‑Investitionen langfristig wachstumsfördernd, und Chip‑Projekte könnten erhebliche Erträge bringen."
- },
+ "gegenthese": [
+  {
+   "thema": "Cyberangriff auf Ryanair, Wizz Air, Jet2",
+   "konsens": "Kurzfristiger Kursdruck, Versicherungen decken Schäden, operative Abläufe bleiben weitgehend intakt.",
+   "gegen": "Mögliche Regulierungsstrafen und Reputationsverlust könnten die Nachfrage langfristig beeinträchtigen."
+  },
+  {
+   "thema": "Moderne Gebäudesteuerung in Gewerbeimmobilien",
+   "konsens": "Steigert Immobilienwert, senkt Betriebskosten, erhöht Attraktivität für Mieter.",
+   "gegen": "Hohe Anfangsinvestitionen und Risiko schneller Technologie‑Veraltung."
+  },
+  {
+   "thema": "Unpünktliche Zugverbindungen Hamburg‑Berlin",
+   "konsens": "Pünktlichkeitsprobleme belasten Kundenzufriedenheit und könnten Nachfrage mindern.",
+   "gegen": "Saisonale Nachfragespitzen und laufende Infrastruktur‑Investitionen könnten die Situation bald verbessern."
+  },
+  {
+   "thema": "VW entwickelt Chips in Dresden",
+   "konsens": "Eigenentwicklung reduziert Lieferkettenrisiko und stärkt EV‑Strategie.",
+   "gegen": "Enorme F&E‑Kosten und fehlende Skaleneffekte gegenüber etablierten Halbleiter‑Fabriken."
+  },
+  {
+   "thema": "Wall Street‑Schlusskurs, Gamestop verliert zweistellig",
+   "konsens": "Marktvolatilität lässt Short‑Squeeze‑Effekte nachlassen, Gamestop verliert Momentum.",
+   "gegen": "Retail‑Sentiment könnte überraschend wieder anziehen, spekulative Trades bleiben möglich."
+  },
+  {
+   "thema": "Fintech Kontist und Cyberangriff",
+   "konsens": "Erhöhte regulatorische Aufmerksamkeit, potenzieller Nutzerverlust, Image‑Schaden.",
+   "gegen": "Schnelle Incident‑Response stärkt langfristige Sicherheit, tatsächlicher Schaden begrenzt."
+  },
+  {
+   "thema": "EU‑Einigung zum digitalen Euro",
+   "konsens": "Rahmenbedingungen stehen, Pilotphase startet, fördert FinTech‑Innovation.",
+   "gegen": "Datenschutz‑ und Akzeptanzfragen könnten die breite Nutzung hemmen."
+  },
+  {
+   "thema": "Vonovia: Kehrtwende im Wohnungsbau",
+   "konsens": "Fokus auf Vermietung, Kostensenkungen verbessern Marge, Markt sieht Erholung.",
+   "gegen": "Bau‑Verzögerungen und Mietpreis‑Deckelungen begrenzen weiteres Gewinnpotenzial."
+  }
+ ],
  "matrix": [
   {
    "ticker": "SU.PA",
@@ -399,7 +421,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "104.7 Mrd"
+     "103.4 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -421,7 +443,7 @@
     ],
     [
      "Newsletter",
-     "in 1 Clustern"
+     "nicht erwaehnt"
     ],
     [
      "Reddit",
@@ -436,12 +458,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analysten‑Mehrheit (25 Kauf‑Empfehlungen) spricht für Siemens Energy. Das erwartete KGV von 13,9 liegt unter dem Branchendurchschnitt, und das Umsatzwachstum von +23 % deutet auf starkes Top‑Line‑Momentum hin. Das breit aufgestellte Portfolio (Gas‑Services, Grid‑Tech, Industrie‑Transformation, Siemens Gamesa) bietet mehrere Wachstumstreiber.",
-   "dagegen": "Gegen die Aktie spricht die geringe Aufmerksamkeit auf Reddit und das Fehlen von Insider‑Transaktionen, was auf mögliche Unsicherheiten hindeutet. Die hohen Investitionskosten für Turbinen und Netzinfrastruktur können die Margen belasten. Zudem besteht das Risiko, dass die Energiewende‑Politik langsamer voranschreitet als erwartet.",
+   "dafuer": "Analysten sehen Siemens Energy stark bewertet: KGV von 13,9 liegt unter Branchendurchschnitt, Umsatzwachstum von 23 % signalisiert robuste Nachfrage. Marktwert von 103,4 Mrd. EUR bietet Skaleneffekte. Kursziel von 190 EUR impliziert rund 30 % Aufwärtspotenzial.",
+   "dagegen": "Risiken bleiben: hohe Verschuldung belastet Cashflow, Lieferkettenprobleme bei Turbinen und Windanlagen können Margen drücken. Die Transformation von Industrie ist kapitalintensiv und erfordert langfristige Aufträge. Fehlende Insider‑Informationen und kaum Short‑Aktivität deuten auf Unsicherheit hin.",
    "katalysatoren": [
-    "Auslieferung neuer Siemens Gamesa‑Windturbinen im Q1 2027",
-    "Vertrag über Gas‑Turbinen‑Nachrüstung bei europäischen Kraftwerken",
-    "EU‑Förderprogramme für Netzausbau, die Grid‑Technologies‑Aufträge generieren"
+    "Veröffentlichung des Q3‑Ergebnisses (Erwartungen zu Umsatz und Gewinn)",
+    "Zulassung neuer Windturbinen‑Modelle von Siemens Gamesa",
+    "Abschluss großer Grid‑Technologie‑Aufträge in Europa und Asien"
    ]
   },
   "RHM.DE": {
@@ -489,12 +511,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmehrheit (16 Kauf‑, 6 Halte‑Empfehlungen) spricht für Rheinmetall: starkes Umsatzwachstum von 36 % und ein moderates KGV von 17,5 deuten auf solide Bewertung und Wachstumspotenzial hin. Das Kursziel von 1.147 € impliziert weitere Kurssteigerungen.",
-   "dagegen": "Reddit‑Diskussionen sind kaum vorhanden, was auf geringe Retail‑Interesse oder Informationsdefizite hindeutet. Zudem fehlen Insider‑Meldungen und Short‑Positionen, sodass das Marktbild einseitig von institutionellen Analysten dominiert wird – ein möglicher Hinweis auf fehlende Transparenz.",
+   "dafuer": "Starkes Umsatzwachstum von +36 % zeigt steigende Auftragslage, insbesondere im Rüstungssektor. Das diversifizierte Portfolio (Vehicle Systems, Weapon & Ammunition, Electronic Solutions) reduziert konjunkturelle Risiken. Mit einem KGV von 17,5 liegt die Bewertung im Branchendurchschnitt. Analysten‑Konsens (16 Buy, 6 Hold) spricht für positive Erwartungshaltung.",
+   "dagegen": "Abhängigkeit von staatlichen Rüstungsetats macht das Unternehmen anfällig für politische Entscheidungen und Haushaltskürzungen. Ein Großteil des Umsatzes stammt aus Deutschland, wodurch geografische Konzentration entsteht. Das Kursziel von 1.147 € lässt nur begrenztes Aufwärtspotenzial gegenüber dem aktuellen Kurs erkennen. Fehlende Insider‑Transaktionen und kaum Reddit‑Diskussionen deuten auf geringe Marktaufmerksamkeit hin.",
    "katalysatoren": [
-    "Vertragserweiterungen im Bereich Vehicle Systems für internationale Kunden",
-    "Lieferungen von Rüstungsgütern an NATO‑Partner im Rahmen neuer Verteidigungsbudgets",
-    "Einführung neuer Elektronik‑Solutions‑Produkte für vernetzte Gefechtssysteme"
+    "Erhöhung des deutschen Bundesverteidigungsbudgets und neue Beschaffungsaufträge (2025)",
+    "Auslieferung neuer gepanzerter Fahrzeugplattformen und Exportaufträge",
+    "Q3‑2024 Ergebnisveröffentlichung und aktualisierte Unternehmensguidance"
    ]
   },
   "ASML.AS": {
@@ -542,12 +564,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Starkes Umsatzwachstum von +55 % zeigt steigende Nachfrage nach EUV‑Lithografie, wo ASML praktisch Monopol hält. Analysten bewerten das Unternehmen mit 38 Buy‑Empfehlungen, ein Kursziel von 2.064 € impliziert weiteres Aufwärtspotenzial. Das KGV von 21,3 liegt im Branchendurchschnitt, unterstützt die Bewertung.",
-   "dagegen": "Das KGV von 21,3 ist im Vergleich zu historischen Werten hoch, was die Bewertung belastet. Fehlende Insider‑Transaktionen und keine Short‑Positionen deuten auf geringe Marktmeinung hin. Das Unternehmen ist stark konjunkturabhängig; ein Abschwung im Halbleitermarkt könnte Aufträge stark reduzieren.",
+   "dafuer": "Die Mehrheit der Analysten (38 Kauf‑Empfehlungen) bewertet ASML positiv. Das Unternehmen verzeichnet ein starkes Umsatzwachstum von 55 % und ein moderates KGV von 21,3, was auf solide Ertragskraft hinweist. Das Kursziel von 2.064 EUR spiegelt optimistische Erwartungen an zukünftige Marktanteile im Lithografie‑Segment wider.",
+   "dagegen": "Nur ein Analyst empfiehlt Verkauf, und es gibt kaum Erwähnung in Reddit‑Diskussionen, was auf mögliche Unsicherheiten oder fehlende Marktstimmung hindeuten könnte. Zudem ist die Bewertung stark von der Annahme fortlaufender Nachfrage nach EUV‑Technologie abhängig; ein Rückgang der Chip‑Ausgaben könnte das Wachstum bremsen.",
    "katalysatoren": [
-    "Q4‑2026 Ergebnis und Ausblick",
-    "Einführung des High‑NA EUV‑Systems (geplant für 2027)",
-    "Großauftrag von TSMC oder Samsung im ersten Halbjahr 2027"
+    "Einführung der nächsten EUV‑Generation (High‑NA) im Jahr 2025",
+    "Vertragserweiterungen mit Großkunden wie TSMC und Samsung",
+    "Steigende Investitionen in KI‑ und Hochleistungs‑Rechenzentren, die höhere Chip‑Dichten erfordern"
    ]
   },
   "SU.PA": {
@@ -580,7 +602,7 @@
     ],
     [
      "Newsletter",
-     "in 12 Clustern"
+     "in 8 Clustern"
     ],
     [
      "Reddit",
@@ -595,13 +617,9 @@
      "1648,06 % ueber 1700 Halter"
     ]
    ],
-   "dafuer": "Die Analystenmeinung ist überwiegend positiv (19 Kauf, 4 Halten, 0 Verkauf). Das Unternehmen weist ein Umsatzwachstum von 10 % und ein moderates KGV von 18 auf. Die breite Produktpalette in Energiemanagement und Industrieautomation stärkt die Marktposition.",
-   "dagegen": "Ein extrem hohes Short‑Interest von 1648 % (1700 Halter) signalisiert Skepsis und mögliche Preisvolatilität. Reddit‑Erwähnungen sind kaum vorhanden, Insider‑Meldungen fehlen, was Transparenz einschränkt. Das Kursziel von 318 € könnte im Vergleich zum aktuellen Kurs überbewertet sein.",
-   "katalysatoren": [
-    "Veröffentlichung der Q3‑2024‑Quartalszahlen mit Fokus auf das erneuerbare‑Energie‑Segment",
-    "Markteinführung neuer Microgrid‑ und Batteriemanagement‑Lösungen",
-    "EU‑Regulierungsänderungen für Energieeffizienz, die die Nachfrage nach Gebäudemanagement‑Systemen steigern könnten"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "GEV": {
    "ticker": "GEV",
@@ -615,7 +633,7 @@
     ],
     [
      "KGV (erw.)",
-     "26,1"
+     "25,8"
     ],
     [
      "Umsatzwachstum",
@@ -633,7 +651,7 @@
     ],
     [
      "Newsletter",
-     "in 1 Clustern"
+     "nicht erwaehnt"
     ],
     [
      "Reddit",
@@ -690,7 +708,7 @@
     ],
     [
      "Insider",
-     "0 Kaeufe / 0 Verkaeufe"
+     "keine Meldungen"
     ],
     [
      "Shorts",
@@ -801,24 +819,6 @@
   }
  },
  "shorts": [
-  {
-   "land": "NL",
-   "halter": "AQR Capital Management, LLC",
-   "emittent": "IMCD N.V.",
-   "prozent": 0.5,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "D. E. Shaw & Co., L.P.",
-   "emittent": "Basic-Fit N.V.",
-   "prozent": 0.49,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
   {
    "land": "UK",
    "halter": "Anavio Capital Partners LLP",
@@ -1070,10 +1070,28 @@
    "datum": "2020-09-24",
    "status": "aufgestockt",
    "zuvor": 0.57
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 13.68,
+   "datum": "2019-06-07",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 13.5,
+   "datum": "2019-06-06",
+   "status": "aufgestockt",
+   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 2,
+  "neu_diese_woche": 0,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
@@ -1086,14 +1104,6 @@
  },
  "gespraech": [],
  "termine": [
-  {
-   "datum": "2026-12-11",
-   "zeit": "",
-   "region": "us",
-   "was": "FOMC Press Release",
-   "konsens": "",
-   "wucht": "hoch"
-  },
   {
    "datum": "2026-12-12",
    "zeit": "",
@@ -1181,8 +1191,16 @@
    "was": "FOMC Press Release",
    "konsens": "",
    "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-20",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 152,
+ "meldungen_gesamt": 104,
  "llm_aktiv": false
 }
