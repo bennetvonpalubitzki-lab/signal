@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-13T22:24",
- "lauf": "2026121322",
+ "stand": "2026-12-14T21:23",
+ "lauf": "2026121421",
  "synthese": {
-  "kern": "Alle Meldungen drehen sich um unerwartete Systemrisiken, die der Markt trotz hoher Liquidität unterschätzt.",
-  "erlaeuterung": "Bankenprobleme, Cyberangriffe und geopolitische Unsicherheiten zeigen, dass operative und technologische Schwachstellen die Stabilität gefährden. Der Fokus auf Zins- und Wachstumsdaten blendet diese latenten Gefahren aus, was zu einer unterschätzten Risikoaversion führen kann."
+  "kern": "Der Markt verkennt die schwindende Liquidität und das niedrige Risikoappetit‑Signal, während er sich auf Einzelereignisse fokussiert.",
+  "erlaeuterung": "Trotz kaum veränderter DAX‑Kurse zeigen die Regimewerte eine stark rückläufige Liquidität (US‑48, EU‑0) und ein sehr niedriges globales Risikoappetit‑Perzentil von 8. Diese makroökonomischen Schwächen werden von den aktuellen Meldungen zu Energiepreisen, KI‑Strombedarf und geopolitischen Risiken kaum beachtet."
  },
  "regime": [
   {
@@ -37,22 +37,22 @@
    "spuren": {
     "us": {
      "wert": 61,
-     "delta": -6
+     "delta": -3
     },
     "eur": {
-     "wert": 64,
-     "delta": -12
+     "wert": 66,
+     "delta": -7
     }
    },
-   "differenz": 3
+   "differenz": 5
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 11,
-     "delta": -6
+     "wert": 8,
+     "delta": -5
     }
    }
   },
@@ -62,7 +62,7 @@
    "spuren": {
     "us": {
      "wert": 48,
-     "delta": 7
+     "delta": 8
     },
     "eur": {
      "wert": 0,
@@ -84,109 +84,139 @@
  ],
  "cluster": [
   {
-   "id": "94463c6a",
-   "titel": "Banken: Probleme im Immobiliengeschäft – Merkur Bank in München wird gestützt",
-   "anriss": "Der Einlagensicherungsfonds der Privatbanken muss mit 175 Millionen Euro einspringen. Die Bank erklärte, die Immobiliengeschäfte haben sich in diesem Jahr nochmal „deutlich verschlechtert“.",
+   "id": "ce3560c1",
+   "titel": "Dax aktuell: Dax schließt fast unverändert – Puma-Aktie verliert deutlich",
+   "anriss": "Zinssorgen und Unsicherheit rund um die KI-Branche haben Anleger zu Wochenbeginn beschäftigt. Der Pharmakonzern Bayer profitierte von einem Rückschlag bei der Konkurrenz.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
     "Handelsblatt Finanzen",
-    "SPIEGEL Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 5,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken-probleme-im-immobiliengeschaeft-merkur-bank-in-muenchen-wird-gestuetzt/100277422.html",
-    "https://www.handelsblatt.com/finanzen/immobilien/gewerbeimmobilien-warum-eine-moderne-gebaeudesteuerung-immer-wichtiger-wird/100275080.html",
-    "https://www.spiegel.de/wirtschaft/service/immobilien-kaeufer-koennen-auf-preisnachlaesse-hoffen-zinsen-steigen-a-4d907800-f8ac-4606-b70a-3081e7e4a324#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/immobilienfonds-in-der-krise-ploetzlich-sind-immobilien-ein-risiko-201766506.html",
-    "https://www.manager-magazin.de/finanzen/immobilien/immobilien-kaeufer-koennen-auf-preisnachlaesse-hoffen-zinsen-steigen-a-76c26775-816d-4887-8c53-173c54d15c8c#ref=rss"
-   ],
-   "punkte": 20,
-   "text": "Die Merkur Bank in München muss wegen stark rückläufiger Immobiliengeschäfte im laufenden Jahr mit einem Eingriff des Einlagensicherungsfonds in Höhe von 175 Mio. €, der die Bank stützt, rechnen. Die Verschlechterung des Immobiliengeschäfts belastet die Bank und die deutsche Immobilienbranche, während der Einlagensicherungsfonds kurzfristig von der Auszahlung profitiert.",
-   "positiv": [
-    "Einlagensicherungsfonds (Einzahlungseingang)"
-   ],
-   "negativ": [
-    "Merkur Bank (Kreditqualität)",
-    "Deutsche Immobilienbranche (Ertragslage)"
-   ]
-  },
-  {
-   "id": "88d146cc",
-   "titel": "AI is writing the equivalent of the public internet every 15 days",
-   "anriss": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 236 # Comments: 194",
-   "region": "global",
-   "quellen": [
-    "Hacker News Top"
-   ],
-   "anzahl": 11,
-   "links": [
-    "https://www.sid.ai/research/llm-output-vs-human-text",
-    "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-    "https://iforgot.apple.com/"
-   ],
-   "punkte": 13,
-   "text": "Ein neuer Bericht zeigt, dass große Sprachmodelle (LLMs) alle 15 Tage Texte produzieren, die dem öffentlichen Internet in Umfang und Themenvielfalt entsprechen. Das stärkt die Marktposition von KI‑Anbietern, während klassische Medien und professionelle Texter mit wachsendem Konkurrenzdruck konfrontiert werden.",
-   "positiv": [
-    "KI‑Anbieter (Umsatzwachstum)",
-    "Plattformen für KI‑Content (Nutzerbasis)"
-   ],
-   "negativ": [
-    "Traditionelle Medien (Reichweite)",
-    "Freiberufliche Texter (Auftragslage)"
-   ]
-  },
-  {
-   "id": "82fd7284",
-   "titel": "Sachsen-Anhalt: Kommt Elon Musk nach Magdeburg?",
-   "anriss": "Ulrich Siegmund trifft sich mit dem schwäbischen Milchmilliardär Theo Müller in Magdeburg. Bekommt der AfD-Ministerpräsident von Sachsen-Anhalt demnächst Besuch von Elon Musk in der Staatskanzlei?",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
     "manager magazin"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/ulrich-siegmund-wirbt-um-elon-musk-als-investor-fuer-sachsen-anhalt-201771646.html",
-    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/ulrich-siegmund-und-die-afd-in-sachsen-anhalt-was-immobilieninvestoren-jetzt-fragen-201759900.html",
-    "https://www.manager-magazin.de/politik/deutschland/dgb-kuendigt-konkreten-widerstand-gegen-afd-politik-an-a-1268009b-ec36-44bd-a56d-66f22d01ba73#ref=rss"
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-fast-unveraendert-puma-aktie-ist-eingebrochen/100277524.html",
+    "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/anlage-halbleiter-aktien-sind-nach-dem-kursverfall-extrem-niedrig-bewertet/100277497.html",
+    "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-mit-leichtem-plus-erwartet-puma-aktien-brechen-ein-a-89920f78-4bb0-408b-980f-99bb760d774d#ref=rss"
    ],
-   "punkte": 10,
-   "text": "Ein möglicher Besuch von Elon Musk in Magdeburg wird derzeit nur spekulativ diskutiert; bislang gibt es keine offizielle Bestätigung. Aufgrund der dünnen Faktenlage lässt sich keine klare Auswirkung auf einzelne Branchen oder Anlagen ableiten.",
+   "punkte": 16,
+   "text": "Der DAX schloss die Woche nahezu unverändert, während die Puma‑Aktie deutlich an Wert verlor. Bayer profitierte von einem Rückschlag bei einem Konkurrenten, was die Aktie nach oben trieb.",
+   "positiv": [
+    "Bayer"
+   ],
+   "negativ": [
+    "Puma",
+    "KI‑Branche",
+    "Zins‑Markt"
+   ]
+  },
+  {
+   "id": "0502c26c",
+   "titel": "ECB selects design for new euro banknotes",
+   "anriss": "",
+   "region": "eu",
+   "quellen": [
+    "ECB Press",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft"
+   ],
+   "anzahl": 4,
+   "links": [
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+    "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
+    "https://www.spiegel.de/wirtschaft/service/neue-euro-scheine-ezb-stellt-banknoten-mit-vogelmotiven-vor-a-32c80f8e-9cae-4f7e-9478-39d27c2a9e9f#ref=rss"
+   ],
+   "punkte": 15,
+   "text": "Die Europäische Zentralbank hat das Design für die neuen Euro‑Banknoten ausgewählt. Der Beschluss hat bislang keine klaren Auswirkungen auf Finanzmärkte oder einzelne Branchen.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "2f00297d",
-   "titel": "Was sich mit dem Fahrplanwechsel für Bahnreisende ändert",
-   "anriss": "Weniger umsteigen und mehr Verbindungen ins Ausland: Mit dem heutigen Fahrplanwechsel verspricht die Bahn einige Verbesserungen. Doch es stehen auch zahlreiche Bauarbeiten an - mit Sperrungen und Umleitungen.",
+   "id": "34ea68b0",
+   "titel": "Was sich im Mietrecht ändern soll - und was nicht",
+   "anriss": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Sowohl für Vermieter als auch für Mieter soll sich einiges ändern. Worauf sich die Expertengruppe geeinigt hat und wo keine Einigung gelang.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
     "Tagesschau Wirtschaft"
+   ],
+   "anzahl": 4,
+   "links": [
+    "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
+    "https://www.spiegel.de/wirtschaft/kommission-legt-vorschlaege-zur-verschaerfung-des-mietrechts-vor-a-4e929af1-976c-4c2b-9bb3-384edffa24c7#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/mietrechtskommission-legt-abschlussbericht-vor-schaerfere-regeln-gegen-mietwucher-201773439.html",
+    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/mietrechtskommission-die-beste-mietenbremse-ist-bauen-201774342.html"
+   ],
+   "punkte": 14,
+   "text": "Die Mietrechtskommission hat ihre Empfehlungen zu geplanten Änderungen im Mietrecht veröffentlicht, wobei sowohl Vermieter als auch Mieter von einzelnen Maßnahmen betroffen sind. In einigen Bereichen wurde Einigkeit erzielt, in anderen nicht, sodass die konkreten Marktfolgen noch unklar bleiben.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "5dfbe2f7",
+   "titel": "Wirtschaft vor acht vom 14.12.2026",
+   "anriss": "Wirtschaft vor acht vom 14.12.2026",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft"
+   ],
+   "anzahl": 4,
+   "links": [
+    "https://www.tagesschau.de/video/video-1701184.html",
+    "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1700798.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-interne-kontrollmaengel-ruecken-wirtschaftspruefer-pwc-in-den-fokus-a-2b3192d5-14cb-44ea-83da-b9d2ef210d1a#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/joachim-starbatty-erinnerungen-des-oekonomen-zwischen-hoersaal-und-politik-201752276.html"
+   ],
+   "punkte": 14,
+   "text": "Am 14. Dezember 2026 erschien die Sendung „Wirtschaft vor acht“, die aktuelle wirtschaftliche Themen behandelte. Ohne weitere Details lässt sich keine Aussage zu betroffenen Anlagen oder Branchen treffen.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "93615ae0",
+   "titel": "Energie: Preis für europäisches Erdgas fällt erstmals seit September unter 70 Euro",
+   "anriss": "Importe aus den USA, mildes Wetter und eine gedämpfte Nachfrage in Asien sind Grund für den Rückgang. Entwarnung am Gasmarkt bedeutet das trotzdem nicht.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "Handelsblatt Finanzen"
    ],
    "anzahl": 2,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html",
-    "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/deutsche-bahn-neuer-fahrplan-bringt-mehr-sprinter-und-stabile-preise-accg-201770797.html"
+    "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/energie-preis-fuer-europaeisches-erdgas-faellt-erstmals-seit-september-unter-70-euro/100277726.html",
+    "https://www.faz.net/aktuell/wirtschaft/was-ist-aus-den-eu-coronafonds-geworden-573-milliarden-euro-mit-gemischter-bilanz-201694400.html"
    ],
-   "punkte": 8,
-   "text": "Der aktuelle Fahrplanwechsel der Deutschen Bahn reduziert Umstiege und erhöht die Direktverbindungen ins Ausland, was voraussichtlich die Attraktivität des Schienenverkehrs steigert. Gleichzeitig führen umfangreiche Bauarbeiten zu Sperrungen, was kurzfristig die Bau‑ und Infrastrukturbranche belastet, aber langfristig Auftragsvolumen schaffen kann.",
-   "positiv": [
-    "Deutsche Bahn (Kundenaufkommen)",
-    "Tourismus‑ und Reisebranche (Auslandsreisen)"
-   ],
-   "negativ": [
-    "Bau‑ und Infrastrukturunternehmen (Projektverzögerungen)"
-   ]
+   "punkte": 13,
+   "text": "Importe aus den USA, mildes Wetter und eine gedämpfte Nachfrage in Asien sind Grund für den Rückgang. Entwarnung am Gasmarkt bedeutet das trotzdem nicht.",
+   "positiv": [],
+   "negativ": []
   },
   {
-   "id": "2342c9fc",
-   "titel": "Weihnachten: Einzelhandel beklagt schleppendes Weihnachtsgeschäft",
-   "anriss": "Fast drei von vier Einzelhändlern sind einer Umfrage zufolge unzufrieden mit den bisherigen Verkäufen in der Weihnachtszeit. Dennoch hofft ihr Verband noch auf einen »versöhnlichen Jahresabschluss«.",
+   "id": "848ae908",
+   "titel": "Inselkauf: Der Preis der Abgeschiedenheit: Warum Käufer von Privatinseln nicht nur auf den Preis achten sollten",
+   "anriss": "Eine eigene Insel ist wohl die höchste Stufe des Luxus. Weltweit gibt es einen Nischenmarkt für Menschen, die Ruhe und Privatsphäre suchen. Worauf es beim Kauf ankommt.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "SPIEGEL Wirtschaft"
+   ],
+   "anzahl": 2,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/immobilien/privatinseln-warum-kaeufer-nicht-nur-auf-den-preis-achten-sollten/100276660.html",
+    "https://www.spiegel.de/wirtschaft/service/weihnachten-warum-die-geschenke-trotz-inflation-nicht-teuer-werden-muessen-a-b32c55f4-0d55-47bd-a56a-0a8d1227e0f6#ref=rss"
+   ],
+   "punkte": 13,
+   "text": "Eine eigene Insel ist wohl die höchste Stufe des Luxus. Weltweit gibt es einen Nischenmarkt für Menschen, die Ruhe und Privatsphäre suchen. Worauf es beim Kauf ankommt.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "82d939ae",
+   "titel": "Künstliche Intelligenz: Ifo-Chef Fuest warnt vor Strommangel für KI-Rechenzentren",
+   "anriss": "KI-Anwendungen benötigen große Rechenzentren, die wiederum viel Strom verbrauchen. Ifo-Chef Fuest fordert einen massiven Ausbau der Kraftwerke, wenn Europa auf diesem Feld nicht den Anschluss verlieren soll.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
@@ -194,76 +224,40 @@
    ],
    "anzahl": 2,
    "links": [
-    "https://www.spiegel.de/wirtschaft/service/weihnachten-einzelhandel-beklagt-schleppendes-weihnachtsgeschaeft-a-38f8f971-5c14-46e5-860f-ccef038e4aaa#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/thalia-rossmann-dm-warum-ploetzlich-alle-alles-verkaufen-accg-201715628.html"
+    "https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots-a-a99b51ab-6edb-4c6a-aebf-953574061c09#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/bitkom-studie-fast-fuenf-jahre-fuer-ein-neues-rechenzentrum-accg-201774158.html"
    ],
-   "punkte": 8,
-   "text": "Fast drei von vier Einzelhändlern sind einer Umfrage zufolge unzufrieden mit den bisherigen Verkäufen in der Weihnachtszeit. Dennoch hofft ihr Verband noch auf einen »versöhnlichen Jahresabschluss«.",
+   "punkte": 12,
+   "text": "KI-Anwendungen benötigen große Rechenzentren, die wiederum viel Strom verbrauchen. Ifo-Chef Fuest fordert einen massiven Ausbau der Kraftwerke, wenn Europa auf diesem Feld nicht den Anschluss verlieren soll.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "79fd6c3e",
-   "titel": "Business-Ticker: Hackerangriff auf britische Atomenergiebehörde – Microsoft-Dienste offline",
-   "anriss": "Bill Gates warnt vor einer Cyberattacke „jede Woche“ +++ OpenAI präsentiert sein KI-Gerät wohl erst nächstes Jahr +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "id": "76c15928",
+   "titel": "AOK-Auswertung: Mehr Krankschreibungen bei jungen Männern zum GTA-6-Start",
+   "anriss": "Der Start des Videospiels „Grand Theft Auto VI“ fiel in Berlin mit mehr Krankschreibungen bei jungen Männern zusammen. Die AOK warnt allerdings davor, Beschäftigte unter Generalverdacht zu stellen.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
-    "heise"
-   ],
-   "anzahl": 2,
-   "links": [
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-hackerangriff-auf-britische-atomenergiebehoerde-microsoft-dienste-offline-faz-200452404.html",
-    "https://www.heise.de/news/Cyberangriff-auf-britische-Atomenergiebehoerde-UKAEA-11558733.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-   ],
-   "punkte": 8,
-   "text": "Bill Gates warnt vor einer Cyberattacke „jede Woche“ +++ OpenAI präsentiert sein KI-Gerät wohl erst nächstes Jahr +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "a4b231ba",
-   "titel": "Koreas Ministerpräsidentin: Die Google-Bändigerin",
-   "anriss": "In Deutschland geht ohne die Techkonzerne aus Amerika wenig. In Südkorea hält ein einheimisches Unternehmen dagegen. Dessen frühere Chefin ist inzwischen sogar Ministerpräsidentin des Landes.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "heise"
-   ],
-   "anzahl": 2,
-   "links": [
-    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/han-seong-sook-wie-naver-google-in-suedkorea-schlaegt-accg-201713066.html",
-    "https://www.heise.de/news/Ministerpraesidenten-wollen-schnellere-Ueberpruefung-der-Windkraft-Flaechenziele-11558695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-   ],
-   "punkte": 8,
-   "text": "In Deutschland geht ohne die Techkonzerne aus Amerika wenig. In Südkorea hält ein einheimisches Unternehmen dagegen. Dessen frühere Chefin ist inzwischen sogar Ministerpräsidentin des Landes.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "0aefb224",
-   "titel": "Digital aufrüsten: Es geht auch ohne Palantir",
-   "anriss": "Die Überwachungssoftware des US-Unternehmens Palantir hilft Polizei und Militär bei der Arbeit. Doch die Firma ist umstritten. Deutsche Unternehmen können sie bald ersetzen.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
+    "heise",
     "manager magazin"
    ],
-   "anzahl": 2,
+   "anzahl": 3,
    "links": [
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/palantir-ersetzen-deutsche-firmen-wie-celonis-und-helsing-machen-es-moeglich-accg-201755032.html",
-    "https://www.manager-magazin.de/unternehmen/pharma/astrazeneca-plant-milliardenuebernahme-in-den-usa-a-34c59587-fbdf-4040-8faa-30ef93a54554#ref=rss"
+    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/gta-6-mehr-krankschreibungen-bei-jungen-maennern-zum-spielstart-accg-201773275.html",
+    "https://www.manager-magazin.de/unternehmen/handel/puma-millionenabschreibung-zieht-puma-tiefer-in-die-krise-a-7aef67fd-d531-4da9-ae1c-f94e05c4301c#ref=rss",
+    "https://www.heise.de/news/Mehr-Krankschreibungen-bei-jungen-Maennern-zum-GTA-6-Start-11559245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
-   "punkte": 8,
-   "text": "Die Überwachungssoftware des US-Unternehmens Palantir hilft Polizei und Militär bei der Arbeit. Doch die Firma ist umstritten. Deutsche Unternehmen können sie bald ersetzen.",
+   "punkte": 12,
+   "text": "Der Start des Videospiels „Grand Theft Auto VI“ fiel in Berlin mit mehr Krankschreibungen bei jungen Männern zusammen. Die AOK warnt allerdings davor, Beschäftigte unter Generalverdacht zu stellen.",
    "positiv": [],
    "negativ": []
   }
  ],
  "ketten": [],
  "gegenthese": {
-  "konsens": "Markt sieht steigende Risiken im Immobilien‑Bankengeschäft, AI‑Hype bleibt hoch, Einzelhandel schwächelt, Cyber‑Risiken nehmen zu, regulatorischer Druck auf Big‑Tech, digitale Aufrüstung ohne Palantir wird als realistisch eingeschätzt.",
-  "gegen": "Datenlage zu Immobilien‑Exposés ist dünn, AI‑Produktivität könnte länger brauchen, Einzelhandel könnte durch Online‑Boost erholen, Cyber‑Attacken sind Einzelfälle, regulatorischer Druck könnte abflauen, Palantir bietet einzigartige Datenintegration."
+  "konsens": "Der DAX bleibt stabil, die fallenden Gaspreise stärken die europäische Energie‑Markt‑Stimmung, während das Ifo‑Risiko von Stromengpässen für KI‑Rechenzentren als moderat eingeschätzt wird. Rechts‑ und Immobilien‑Updates gelten als wenig marktbewegend.",
+  "gegen": "Die Datenlage ist dünn: Unsicherheit über die tatsächliche Dauer der Gas‑Preis‑Rückgänge, mögliche regulatorische Änderungen im Mietrecht, unklare Umsetzung der neuen Euro‑Banknoten und das Ausmaß von Stromengpässen für KI‑Rechenzentren."
  },
  "matrix": [
   {
@@ -380,11 +374,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "103.4 Mrd"
+     "104.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "13,9"
+     "14,1"
     ],
     [
      "Umsatzwachstum",
@@ -392,7 +386,7 @@
     ],
     [
      "Kursziel",
-     "190 EUR"
+     "189 EUR"
     ]
    ],
    "quellen": [
@@ -402,7 +396,7 @@
     ],
     [
      "Newsletter",
-     "in 2 Clustern"
+     "in 1 Clustern"
     ],
     [
      "Reddit",
@@ -417,13 +411,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Das Unternehmen profitiert von starkem Umsatzwachstum von 23 % und einem attraktiven erwarteten KGV von 13,9, was im Vergleich zur Branche günstig erscheint. Das breite Produktportfolio in Turbinen, Netzinfrastruktur und digitalen Services bietet Diversifikation und langfristige Nachfrage.",
-   "dagegen": "Trotz Wachstum birgt Siemens Energy erhebliche Risiken: Die hohe Marktkapitalisierung von 103,4 Mrd. € erhöht die Sensitivität gegenüber makroökonomischen Schwankungen. Die Gamesa‑Sparte steht weiterhin unter Druck wegen Lieferkettenproblemen und Qualitätsmängeln, was die Gewinnmargen belasten könnte. Zudem fehlt klare Insider‑Information.",
-   "katalysatoren": [
-    "Abschluss großer Offshore‑Windaufträge im Jahr 2025",
-    "Einführung einer neuen digitalen Serviceplattform für Turbinen",
-    "Q4‑2024‑Ergebnisbericht mit erwarteter Margenverbesserung"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "RHM.DE": {
    "ticker": "RHM.DE",
@@ -433,11 +423,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "37.8 Mrd"
+     "37.4 Mrd"
     ],
     [
      "KGV (erw.)",
-     "17,5"
+     "17,3"
     ],
     [
      "Umsatzwachstum",
@@ -470,12 +460,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Rheinmetall profitiert von starkem Auftragsbestand im Vehicle‑Systems‑Segment und einem Umsatzwachstum von +36 %. Das KGV von 17,5 liegt im Branchendurchschnitt, die Marktkapitalisierung von 37,8 Mrd. € signalisiert Stabilität. Analysten‑Consensus ist mit 16 Buy‑Ratings deutlich positiv, Shorts fehlen.",
-   "dagegen": "Das Unternehmen ist stark von staatlichen Rüstungsaufträgen abhängig; ein Rückgang der Verteidigungsausgaben oder Verzögerungen bei Genehmigungen könnten das Ergebnis belasten. Die Bewertung erscheint angesichts potenzieller politischer Risiken hoch, und die geringe Medien‑ und Reddit‑Präsenz deutet auf begrenzte Markttransparenz hin.",
+   "dafuer": "Rheinmetall profitiert von starkem Auftragsbestand im Verteidigungssektor und einem Umsatzwachstum von 36 % im letzten Geschäftsjahr. Das KGV von 17,3 liegt unter dem Branchendurchschnitt, was relativ günstige Bewertung suggeriert. Analystenfavoriten mit 16 Kauf‑Empfehlungen stärken das positive Sentiment.",
+   "dagegen": "Das Unternehmen ist stark auf Rüstungsgeschäfte fokussiert, wodurch es anfällig für geopolitische Spannungen und mögliche Beschränkungen staatlicher Auftragsvergaben ist. Die Bewertung bleibt im Vergleich zu internationalen Wettbewerbern hoch, und fehlende Insider‑Transaktionen oder Short‑Positionen deuten auf begrenzte Marktliquidität hin.",
    "katalysatoren": [
-    "Veröffentlichung neuer Bundeswehr‑Beschaffungsaufträge (z. B. Panzer‑ oder Fahrzeugprogramme) im ersten Quartal 2025",
-    "Quartalsbericht Q3 2024 mit erwarteter Fortsetzung des Umsatzwachstums",
-    "Markteinführung bzw. Auftragszusage für elektronische Lösung im Bereich Radar‑ und Sensorik für NATO‑Partner"
+    "Erhöhung des deutschen Verteidigungsbudgets 2025",
+    "Vergabe neuer Aufträge für gepanzerte Fahrzeuge",
+    "Quartalsbericht Q4 2024 mit erwarteter Fortsetzung des Umsatzwachstums"
    ]
   },
   "ASML.AS": {
@@ -486,7 +476,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "468.2 Mrd"
+     "468.1 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -498,7 +488,7 @@
     ],
     [
      "Kursziel",
-     "2064 EUR"
+     "2033 EUR"
     ]
    ],
    "quellen": [
@@ -523,12 +513,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "ASML profitiert von seiner Monopolstellung im EUV‑Lithografie‑Markt, was zu einem Umsatzwachstum von 55 % führte. Der Konsens von 38 Analysten‑Buy‑Ratings und ein Kursziel von 2.064 € spiegeln starkes Vertrauen wider. Das moderate KGV von 21,3 deutet auf relative Bewertung im Branchenvergleich hin.",
-   "dagegen": "Die Abhängigkeit von der EUV‑Technologie macht ASML anfällig für konjunkturelle Schwankungen der Halbleiternachfrage. Fehlende Insider‑Informationen und kaum Reddit‑Diskussionen deuten auf geringe Markttransparenz hin. Ein einzelner Analyst‑Verkaufsignal und mögliche Exportbeschränkungen für China erhöhen das Risiko einer Kurskorrektur.",
+   "dafuer": "Dafür spricht das robuste Umsatzwachstum von +55 % und die marktführende Position von ASML im EUV‑Lithografie‑Segment, das kritische Technologie für fortschrittliche Halbleiter. Die Analystenmeinung ist stark positiv (38 Buy, 2 Hold, 1 Sell) und das Kursziel liegt bei 2033 EUR.",
+   "dagegen": "Dagegen spricht ein relativ hohes KGV von 21,3, das im Vergleich zu anderen Halbleiter‑Equipment‑Herstellern teuer erscheint. Die Abhängigkeit von wenigen Großkunden erhöht das Risiko, und ein Abschwung im Chip‑Zyklus könnte Aufträge reduzieren. Zudem könnten regulatorische Beschränkungen den Export erschweren.",
    "katalysatoren": [
-    "Q3‑2024 Ergebnisbericht",
-    "Einführung des EUV‑0,55 NA‑Systems",
-    "Auftrag von TSMC für neue EUV‑Produktionslinien"
+    "Q4‑2024 Ergebnisveröffentlichung (Umsatz, Marge, Ausblick)",
+    "Start der Serienproduktion des High‑NA‑EUV‑Systems",
+    "Großauftrag von TSMC oder Samsung für neue Lithografie‑Linie"
    ]
   },
   "SU.PA": {
@@ -539,7 +529,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "132.8 Mrd"
+     "133.5 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -551,17 +541,17 @@
     ],
     [
      "Kursziel",
-     "318 EUR"
+     "315 EUR"
     ]
    ],
    "quellen": [
     [
      "Analysten",
-     "19 Kauf / 4 Halten / 0 Verkauf"
+     "18 Kauf / 5 Halten / 0 Verkauf"
     ],
     [
      "Newsletter",
-     "in 14 Clustern"
+     "in 15 Clustern"
     ],
     [
      "Reddit",
@@ -576,12 +566,12 @@
      "1648,06 % ueber 1700 Halter"
     ]
    ],
-   "dafuer": "Dafür spricht die starke Analystenmeinung (19 Kauf, 4 Halten), ein erwartetes Umsatzwachstum von 10 % und ein moderates erwartetes KGV von 18. Das Kursziel von 318 € impliziert Aufwärtspotenzial. Das breit gefächerte Portfolio in Energie‑Management, Industrie‑Automation und erneuerbaren Lösungen stärkt die Marktposition.",
-   "dagegen": "Ein Gegenargument ist das extrem hohe Short‑Interest von 1.648 % bei über 1.700 Haltern, das auf erhebliche Bedenken hinsichtlich Bewertung oder Geschäftsrisiken hindeutet. Fehlende Insider‑Meldungen und kaum Diskussionen auf Reddit deuten auf geringe Marktaufmerksamkeit hin. Zudem könnten steigende Zinsen und Konkurrenz im Automatisierungssegment die Margen belasten.",
+   "dafuer": "Schneider Electric verfügt über ein breites Portfolio in Energie‑Management und Industrieautomation, profitiert von steigender Nachfrage nach erneuerbaren Lösungen und Gebäudetechnik. Das erwartete Umsatzwachstum von 10 % und ein KGV von 18 gelten als attraktiv. Analysten bewerten die Aktie überwiegend mit Kauf (18 von 23).",
+   "dagegen": "Die Short‑Interest‑Quote von 1.648 % bei über 1.700 Haltern signalisiert starkes Misstrauen, während Insider‑Meldungen fehlen. Reddit‑Erwähnungen sind kaum vorhanden, was auf geringe Markt‑Aufmerksamkeit schließen lässt. Das Kursziel von 315 € könnte überhöht sein, wenn das Umsatzwachstum nicht hält.",
    "katalysatoren": [
-    "Veröffentlichung des Quartalsberichts Q3 2024",
-    "Markteinführung des neuen Microgrid‑Steuerungssystems",
-    "EU‑Förderprogramme für Energie‑Management‑Lösungen"
+    "Veröffentlichung des Q4‑2024 Geschäftsergebnisses (Februar 2025)",
+    "Markteinführung der neuen Microgrid‑Plattform",
+    "Abschluss einer strategischen Akquisition im Gebäudemanagement"
    ]
   },
   "GEV": {
@@ -592,11 +582,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "181.3 Mrd"
+     "186.2 Mrd"
     ],
     [
      "KGV (erw.)",
-     "25,8"
+     "26,5"
     ],
     [
      "Umsatzwachstum",
@@ -690,11 +680,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "73.2 Mrd"
+     "70.0 Mrd"
     ],
     [
      "KGV (erw.)",
-     "12,4"
+     "11,8"
     ],
     [
      "Umsatzwachstum",
@@ -702,13 +692,13 @@
     ],
     [
      "Kursziel",
-     "76 USD"
+     "74 USD"
     ]
    ],
    "quellen": [
     [
      "Analysten",
-     "19 Kauf / 3 Halten / 1 Verkauf"
+     "18 Kauf / 4 Halten / 1 Verkauf"
     ],
     [
      "Newsletter",
@@ -739,11 +729,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.060.7 Mrd"
+     "2.966.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "7,7"
+     "7,4"
     ],
     [
      "Umsatzwachstum",
@@ -751,7 +741,7 @@
     ],
     [
      "Kursziel",
-     "233 USD"
+     "232 USD"
     ]
    ],
    "quellen": [
@@ -782,6 +772,15 @@
   }
  },
  "shorts": [
+  {
+   "land": "NL",
+   "halter": "SIH Partners LLLP",
+   "emittent": "Signify N.V.",
+   "prozent": 0.87,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
   {
    "land": "UK",
    "halter": "Anavio Capital Partners LLP",
@@ -1042,39 +1041,22 @@
    "datum": "2019-06-07",
    "status": "aufgestockt",
    "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.5,
-   "datum": "2019-06-06",
-   "status": "aufgestockt",
-   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 0,
+  "neu_diese_woche": 1,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
   },
   "aktivster_halter": {
    "name": "Marshall Wace LLP",
-   "anzahl": 14037
+   "anzahl": 14038
   },
   "gesamt": 107395
  },
  "gespraech": [],
  "termine": [
-  {
-   "datum": "2026-12-13",
-   "zeit": "",
-   "region": "us",
-   "was": "FOMC Press Release",
-   "konsens": "",
-   "wucht": "hoch"
-  },
   {
    "datum": "2026-12-14",
    "zeit": "",
@@ -1162,8 +1144,16 @@
    "was": "FOMC Press Release",
    "konsens": "",
    "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-22",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 83,
+ "meldungen_gesamt": 136,
  "llm_aktiv": false
 }
