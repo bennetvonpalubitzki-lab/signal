@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-14T21:23",
- "lauf": "2026121421",
+ "stand": "2026-12-15T02:57",
+ "lauf": "2026121502",
  "synthese": {
-  "kern": "Der Markt verkennt die schwindende Liquidität und das niedrige Risikoappetit‑Signal, während er sich auf Einzelereignisse fokussiert.",
-  "erlaeuterung": "Trotz kaum veränderter DAX‑Kurse zeigen die Regimewerte eine stark rückläufige Liquidität (US‑48, EU‑0) und ein sehr niedriges globales Risikoappetit‑Perzentil von 8. Diese makroökonomischen Schwächen werden von den aktuellen Meldungen zu Energiepreisen, KI‑Strombedarf und geopolitischen Risiken kaum beachtet."
+  "kern": "Markt vernachlässigt strukturelle Risiken: sinkende Liquidität, steigender Energie‑ und KI‑Strombedarf trotz scheinbarer Stabilität.",
+  "erlaeuterung": "Die Meldungen zeigen gleichzeitig neue Geldpolitiken, Handelsabkommen, sinkende Gaspreise und wachsende Stromnachfrage für KI. Während der DAX kaum reagiert, bleibt das globale Risikoappetit‑Defizit und die drohende Liquiditätsknappheit weitgehend unbeachtet."
  },
  "regime": [
   {
@@ -40,19 +40,19 @@
      "delta": -3
     },
     "eur": {
-     "wert": 66,
-     "delta": -7
+     "wert": 65,
+     "delta": -8
     }
    },
-   "differenz": 5
+   "differenz": 4
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 8,
-     "delta": -5
+     "wert": 9,
+     "delta": -4
     }
    }
   },
@@ -84,6 +84,30 @@
  ],
  "cluster": [
   {
+   "id": "0502c26c",
+   "titel": "ECB selects design for new euro banknotes",
+   "anriss": "",
+   "region": "eu",
+   "quellen": [
+    "ECB Press",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "heise"
+   ],
+   "anzahl": 5,
+   "links": [
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+    "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
+    "https://www.spiegel.de/wirtschaft/service/neue-euro-scheine-ezb-stellt-banknoten-mit-vogelmotiven-vor-a-32c80f8e-9cae-4f7e-9478-39d27c2a9e9f#ref=rss",
+    "https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+   ],
+   "punkte": 19,
+   "text": "",
+   "positiv": [],
+   "negativ": []
+  },
+  {
    "id": "ce3560c1",
    "titel": "Dax aktuell: Dax schließt fast unverändert – Puma-Aktie verliert deutlich",
    "anriss": "Zinssorgen und Unsicherheit rund um die KI-Branche haben Anleger zu Wochenbeginn beschäftigt. Der Pharmakonzern Bayer profitierte von einem Rückschlag bei der Konkurrenz.",
@@ -99,35 +123,29 @@
     "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-mit-leichtem-plus-erwartet-puma-aktien-brechen-ein-a-89920f78-4bb0-408b-980f-99bb760d774d#ref=rss"
    ],
    "punkte": 16,
-   "text": "Der DAX schloss die Woche nahezu unverändert, während die Puma‑Aktie deutlich an Wert verlor. Bayer profitierte von einem Rückschlag bei einem Konkurrenten, was die Aktie nach oben trieb.",
-   "positiv": [
-    "Bayer"
-   ],
-   "negativ": [
-    "Puma",
-    "KI‑Branche",
-    "Zins‑Markt"
-   ]
+   "text": "Zinssorgen und Unsicherheit rund um die KI-Branche haben Anleger zu Wochenbeginn beschäftigt. Der Pharmakonzern Bayer profitierte von einem Rückschlag bei der Konkurrenz.",
+   "positiv": [],
+   "negativ": []
   },
   {
-   "id": "0502c26c",
-   "titel": "ECB selects design for new euro banknotes",
-   "anriss": "",
-   "region": "eu",
+   "id": "15ca64ee",
+   "titel": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
+   "anriss": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.",
+   "region": "dach",
    "quellen": [
-    "ECB Press",
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft"
+    "Tagesschau Wirtschaft",
+    "heise",
+    "manager magazin"
    ],
    "anzahl": 4,
    "links": [
-    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-    "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
-    "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
-    "https://www.spiegel.de/wirtschaft/service/neue-euro-scheine-ezb-stellt-banknoten-mit-vogelmotiven-vor-a-32c80f8e-9cae-4f7e-9478-39d27c2a9e9f#ref=rss"
+    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
+    "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-konzern-scheitert-in-indien-mit-klage-gegen-milliarden-steuerforderung-a-55aecc31-06b9-4553-af0f-f10c9644e33c#ref=rss",
+    "https://www.heise.de/news/Apple-vs-EU-Kommission-Gericht-verhandelt-ueber-1-84-Milliarden-Strafe-11560461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "https://www.heise.de/news/Volkswagen-in-Indien-Klage-gegen-Milliardenforderung-gescheitert-11560174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
-   "punkte": 15,
-   "text": "Die Europäische Zentralbank hat das Design für die neuen Euro‑Banknoten ausgewählt. Der Beschluss hat bislang keine klaren Auswirkungen auf Finanzmärkte oder einzelne Branchen.",
+   "punkte": 14,
+   "text": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.",
    "positiv": [],
    "negativ": []
   },
@@ -149,7 +167,7 @@
     "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/mietrechtskommission-die-beste-mietenbremse-ist-bauen-201774342.html"
    ],
    "punkte": 14,
-   "text": "Die Mietrechtskommission hat ihre Empfehlungen zu geplanten Änderungen im Mietrecht veröffentlicht, wobei sowohl Vermieter als auch Mieter von einzelnen Maßnahmen betroffen sind. In einigen Bereichen wurde Einigkeit erzielt, in anderen nicht, sodass die konkreten Marktfolgen noch unklar bleiben.",
+   "text": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Sowohl für Vermieter als auch für Mieter soll sich einiges ändern. Worauf sich die Expertengruppe geeinigt hat und wo keine Einigung gelang.",
    "positiv": [],
    "negativ": []
   },
@@ -171,7 +189,7 @@
     "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/joachim-starbatty-erinnerungen-des-oekonomen-zwischen-hoersaal-und-politik-201752276.html"
    ],
    "punkte": 14,
-   "text": "Am 14. Dezember 2026 erschien die Sendung „Wirtschaft vor acht“, die aktuelle wirtschaftliche Themen behandelte. Ohne weitere Details lässt sich keine Aussage zu betroffenen Anlagen oder Branchen treffen.",
+   "text": "Wirtschaft vor acht vom 14.12.2026",
    "positiv": [],
    "negativ": []
   },
@@ -195,21 +213,23 @@
    "negativ": []
   },
   {
-   "id": "848ae908",
-   "titel": "Inselkauf: Der Preis der Abgeschiedenheit: Warum Käufer von Privatinseln nicht nur auf den Preis achten sollten",
-   "anriss": "Eine eigene Insel ist wohl die höchste Stufe des Luxus. Weltweit gibt es einen Nischenmarkt für Menschen, die Ruhe und Privatsphäre suchen. Worauf es beim Kauf ankommt.",
-   "region": "dach",
+   "id": "3dbd7aac",
+   "titel": "Technical Review at Oxide",
+   "anriss": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 208 # Comments: 63",
+   "region": "global",
    "quellen": [
-    "Handelsblatt Finanzen",
-    "SPIEGEL Wirtschaft"
+    "Hacker News Top"
    ],
-   "anzahl": 2,
+   "anzahl": 11,
    "links": [
-    "https://www.handelsblatt.com/finanzen/immobilien/privatinseln-warum-kaeufer-nicht-nur-auf-den-preis-achten-sollten/100276660.html",
-    "https://www.spiegel.de/wirtschaft/service/weihnachten-warum-die-geschenke-trotz-inflation-nicht-teuer-werden-muessen-a-b32c55f4-0d55-47bd-a56a-0a8d1227e0f6#ref=rss"
+    "https://rfd.shared.oxide.computer/rfd/0801",
+    "https://openai.com/index/meet-skydive/",
+    "https://arm.jonpalmisc.com/?date=20261214",
+    "https://ethanmarcotte.com/wrote/no-home/",
+    "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/"
    ],
    "punkte": 13,
-   "text": "Eine eigene Insel ist wohl die höchste Stufe des Luxus. Weltweit gibt es einen Nischenmarkt für Menschen, die Ruhe und Privatsphäre suchen. Worauf es beim Kauf ankommt.",
+   "text": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 208 # Comments: 63",
    "positiv": [],
    "negativ": []
   },
@@ -231,33 +251,12 @@
    "text": "KI-Anwendungen benötigen große Rechenzentren, die wiederum viel Strom verbrauchen. Ifo-Chef Fuest fordert einen massiven Ausbau der Kraftwerke, wenn Europa auf diesem Feld nicht den Anschluss verlieren soll.",
    "positiv": [],
    "negativ": []
-  },
-  {
-   "id": "76c15928",
-   "titel": "AOK-Auswertung: Mehr Krankschreibungen bei jungen Männern zum GTA-6-Start",
-   "anriss": "Der Start des Videospiels „Grand Theft Auto VI“ fiel in Berlin mit mehr Krankschreibungen bei jungen Männern zusammen. Die AOK warnt allerdings davor, Beschäftigte unter Generalverdacht zu stellen.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "heise",
-    "manager magazin"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/gta-6-mehr-krankschreibungen-bei-jungen-maennern-zum-spielstart-accg-201773275.html",
-    "https://www.manager-magazin.de/unternehmen/handel/puma-millionenabschreibung-zieht-puma-tiefer-in-die-krise-a-7aef67fd-d531-4da9-ae1c-f94e05c4301c#ref=rss",
-    "https://www.heise.de/news/Mehr-Krankschreibungen-bei-jungen-Maennern-zum-GTA-6-Start-11559245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-   ],
-   "punkte": 12,
-   "text": "Der Start des Videospiels „Grand Theft Auto VI“ fiel in Berlin mit mehr Krankschreibungen bei jungen Männern zusammen. Die AOK warnt allerdings davor, Beschäftigte unter Generalverdacht zu stellen.",
-   "positiv": [],
-   "negativ": []
   }
  ],
  "ketten": [],
  "gegenthese": {
-  "konsens": "Der DAX bleibt stabil, die fallenden Gaspreise stärken die europäische Energie‑Markt‑Stimmung, während das Ifo‑Risiko von Stromengpässen für KI‑Rechenzentren als moderat eingeschätzt wird. Rechts‑ und Immobilien‑Updates gelten als wenig marktbewegend.",
-  "gegen": "Die Datenlage ist dünn: Unsicherheit über die tatsächliche Dauer der Gas‑Preis‑Rückgänge, mögliche regulatorische Änderungen im Mietrecht, unklare Umsetzung der neuen Euro‑Banknoten und das Ausmaß von Stromengpässen für KI‑Rechenzentren."
+  "konsens": "Die Märkte sehen die neue Euro‑Banknote als rein technisches Update, den DAX‑Stagnation als kurzfristige Seitwärtsbewegung, die US‑Abkommen als wachstumsfördernd, den Gas‑Preisrückgang als inflationsentlastend und die KI‑Stromfrage als Risiko.",
+  "gegen": "Kritiker warnen, dass das Design‑Projekt Kosten verursacht, die DAX‑Stagnation auf strukturelle Schwächen hindeutet, die Handelsabkommen nur begrenzte Wirkung haben, Gas‑Preise volatil bleiben und KI‑Strombedarf die Netzstabilität gefährdet."
  },
  "matrix": [
   {
@@ -396,7 +395,7 @@
     ],
     [
      "Newsletter",
-     "in 1 Clustern"
+     "nicht erwaehnt"
     ],
     [
      "Reddit",
@@ -411,9 +410,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Die Analystenmeinung ist überwiegend positiv (25 Kauf‑Empfehlungen, nur 2 Verkäufe). Das Kurs‑Gewinn‑Verhältnis von 14,1 liegt im historischen Mittelfeld, das Umsatzwachstum von +23 % deutet auf eine starke Geschäftsausweitung hin. Das Kursziel von 189 € spiegelt optimistische Erwartungen wider.",
+   "dagegen": "Die Faktenlage ist dünn: Es fehlen detaillierte Angaben zu Gewinnentwicklung, Verschuldungsgrad und operativen Risiken. Marktvolatilität im Energiesektor und mögliche Probleme bei Siemens Gamesa‑Windturbinen könnten die Performance belasten. Ohne klare Insider‑ oder Short‑Informationen bleibt das Bild unvollständig.",
+   "katalysatoren": [
+    "Zulassung neuer Windturbinen‑Modelle von Siemens Gamesa",
+    "Abschluss großer Grid‑Technology‑Aufträge in Asien",
+    "Einführung digitaler Service‑Plattformen für Gas‑ und Dampfturbinen"
+   ]
   },
   "RHM.DE": {
    "ticker": "RHM.DE",
@@ -460,12 +463,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Rheinmetall profitiert von starkem Auftragsbestand im Verteidigungssektor und einem Umsatzwachstum von 36 % im letzten Geschäftsjahr. Das KGV von 17,3 liegt unter dem Branchendurchschnitt, was relativ günstige Bewertung suggeriert. Analystenfavoriten mit 16 Kauf‑Empfehlungen stärken das positive Sentiment.",
-   "dagegen": "Das Unternehmen ist stark auf Rüstungsgeschäfte fokussiert, wodurch es anfällig für geopolitische Spannungen und mögliche Beschränkungen staatlicher Auftragsvergaben ist. Die Bewertung bleibt im Vergleich zu internationalen Wettbewerbern hoch, und fehlende Insider‑Transaktionen oder Short‑Positionen deuten auf begrenzte Marktliquidität hin.",
+   "dafuer": "Starkes Auftragsbuch im Verteidigungssektor, steigende Rüstungsausgaben in Deutschland und Europa, Umsatzwachstum von 36 % im letzten Geschäftsjahr und ein relativ niedriges KGV von 17,3 unterstützen die positive Analystenmeinung (16 Buy, 6 Hold).",
+   "dagegen": "Bewertung könnte im Vergleich zu internationalen Wettbewerbern überhöht sein, die Abhängigkeit von staatlichen Rüstungsetats birgt politisches Risiko, und das fehlende Insider‑ oder Short‑Interest signalisiert mögliche Marktunsicherheit; zudem gibt es keine klaren Wachstumsimpulse jenseits der konjunkturellen Rüstungstrends.",
    "katalysatoren": [
     "Erhöhung des deutschen Verteidigungsbudgets 2025",
-    "Vergabe neuer Aufträge für gepanzerte Fahrzeuge",
-    "Quartalsbericht Q4 2024 mit erwarteter Fortsetzung des Umsatzwachstums"
+    "Zulassung und Auslieferung neuer gepanzerter Fahrzeugplattformen",
+    "Q3‑Ergebnisbericht mit erwarteter Gewinnsteigerung"
    ]
   },
   "ASML.AS": {
@@ -513,12 +516,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Dafür spricht das robuste Umsatzwachstum von +55 % und die marktführende Position von ASML im EUV‑Lithografie‑Segment, das kritische Technologie für fortschrittliche Halbleiter. Die Analystenmeinung ist stark positiv (38 Buy, 2 Hold, 1 Sell) und das Kursziel liegt bei 2033 EUR.",
-   "dagegen": "Dagegen spricht ein relativ hohes KGV von 21,3, das im Vergleich zu anderen Halbleiter‑Equipment‑Herstellern teuer erscheint. Die Abhängigkeit von wenigen Großkunden erhöht das Risiko, und ein Abschwung im Chip‑Zyklus könnte Aufträge reduzieren. Zudem könnten regulatorische Beschränkungen den Export erschweren.",
+   "dafuer": "Starkes Umsatzwachstum von 55 % zeigt, dass die Nachfrage nach Lithographie‑Systemen, insbesondere EUV, weiter steigt. Der Konsens von 38 Kauf‑Empfehlungen gegenüber nur einem Verkauf spricht für Vertrauen der Analysten. Das moderate KGV von 21,3 relativiert die Bewertung im Kontext des Wachstums.",
+   "dagegen": "Der aktuelle Marktwert von 468 Mrd. € macht ASML zu einem der teuersten Halbleiter‑Zulieferer; ein Rückgang der Chip‑Investitionen könnte die Bewertung stark belasten. Das Unternehmen ist stark von EUV‑Technologie abhängig, was technologische Risiken birgt. Fehlende Insider‑Transaktionen und keine Short‑Positionen deuten auf Unsicherheit hin.",
    "katalysatoren": [
-    "Q4‑2024 Ergebnisveröffentlichung (Umsatz, Marge, Ausblick)",
-    "Start der Serienproduktion des High‑NA‑EUV‑Systems",
-    "Großauftrag von TSMC oder Samsung für neue Lithografie‑Linie"
+    "Einführung des EUV‑High‑NA‑Systems im nächsten Geschäftsjahr",
+    "Großauftrag von TSMC für neue 3‑nm‑Fertigungslinien",
+    "Steigende Chip‑Investitionen nach Konjunkturerholung im zweiten Halbjahr"
    ]
   },
   "SU.PA": {
@@ -551,7 +554,7 @@
     ],
     [
      "Newsletter",
-     "in 15 Clustern"
+     "in 12 Clustern"
     ],
     [
      "Reddit",
@@ -566,12 +569,12 @@
      "1648,06 % ueber 1700 Halter"
     ]
    ],
-   "dafuer": "Schneider Electric verfügt über ein breites Portfolio in Energie‑Management und Industrieautomation, profitiert von steigender Nachfrage nach erneuerbaren Lösungen und Gebäudetechnik. Das erwartete Umsatzwachstum von 10 % und ein KGV von 18 gelten als attraktiv. Analysten bewerten die Aktie überwiegend mit Kauf (18 von 23).",
-   "dagegen": "Die Short‑Interest‑Quote von 1.648 % bei über 1.700 Haltern signalisiert starkes Misstrauen, während Insider‑Meldungen fehlen. Reddit‑Erwähnungen sind kaum vorhanden, was auf geringe Markt‑Aufmerksamkeit schließen lässt. Das Kursziel von 315 € könnte überhöht sein, wenn das Umsatzwachstum nicht hält.",
+   "dafuer": "Die Analystenmeinung ist überwiegend positiv (18 Kauf, 5 Halten, kein Verkauf). Das erwartete Umsatzwachstum von 10 % und ein erwartetes KGV von 18 deuten auf solide Bewertung hin. Das Kursziel von 315 € liegt über dem aktuellen Kurs, was Aufwärtspotenzial suggeriert.",
+   "dagegen": "Ein extrem hoher Short‑Interest von 1.648 % bei über 1.700 Haltern widerspricht der positiven Analystenstimmung und signalisiert mögliche Bedenken hinsichtlich der Bewertung oder zukünftiger Risiken. Reddit‑Erwähnungen sind kaum vorhanden, was auf geringe Retail‑Aufmerksamkeit hindeutet.",
    "katalysatoren": [
-    "Veröffentlichung des Q4‑2024 Geschäftsergebnisses (Februar 2025)",
-    "Markteinführung der neuen Microgrid‑Plattform",
-    "Abschluss einer strategischen Akquisition im Gebäudemanagement"
+    "Q3‑Ergebnisveröffentlichung (voraussichtlich Q4‑2026)",
+    "Einführung neuer Microgrid‑Lösungen",
+    "Abschluss möglicher Akquisition im Bereich erneuerbare Energien"
    ]
   },
   "GEV": {
@@ -772,15 +775,6 @@
   }
  },
  "shorts": [
-  {
-   "land": "NL",
-   "halter": "SIH Partners LLLP",
-   "emittent": "Signify N.V.",
-   "prozent": 0.87,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
   {
    "land": "UK",
    "halter": "Anavio Capital Partners LLP",
@@ -1041,10 +1035,19 @@
    "datum": "2019-06-07",
    "status": "aufgestockt",
    "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 13.5,
+   "datum": "2019-06-06",
+   "status": "aufgestockt",
+   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 1,
+  "neu_diese_woche": 0,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
@@ -1058,26 +1061,10 @@
  "gespraech": [],
  "termine": [
   {
-   "datum": "2026-12-14",
-   "zeit": "",
-   "region": "us",
-   "was": "FOMC Press Release",
-   "konsens": "",
-   "wucht": "hoch"
-  },
-  {
    "datum": "2026-12-15",
    "zeit": "",
    "region": "us",
    "was": "FOMC Press Release",
-   "konsens": "",
-   "wucht": "hoch"
-  },
-  {
-   "datum": "2026-12-15",
-   "zeit": "",
-   "region": "us",
-   "was": "Producer Price Index",
    "konsens": "",
    "wucht": "hoch"
   },
@@ -1152,8 +1139,24 @@
    "was": "FOMC Press Release",
    "konsens": "",
    "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-22",
+   "zeit": "",
+   "region": "us",
+   "was": "Monthly State Retail Sales",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-23",
+   "zeit": "",
+   "region": "us",
+   "was": "Debt to Gross Domestic Product Ratios",
+   "konsens": "",
+   "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 136,
+ "meldungen_gesamt": 124,
  "llm_aktiv": false
 }
