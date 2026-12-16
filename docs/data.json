@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-16T15:33",
- "lauf": "2026121615",
+ "stand": "2026-12-16T17:40",
+ "lauf": "2026121617",
  "synthese": {
-  "kern": "Trotz positiver Unternehmens- und Politiknachrichten übersehen Investoren den stark rückläufigen Risikoappetit und die schwache Liquidität.",
-  "erlaeuterung": "Die Meldungen betonen Erholung von KI‑Aktien, strategische Investitionen und regulatorische Initiativen, was kurzfristig Optimismus erzeugt. Gleichzeitig zeigen die Regimewerte ein historisch niedriges globales Risikoappetit‑Perzentil (9) und stagnierende US‑Liquidität, was potenzielle Volatilität impliziert."
+  "kern": "Trotz stabiler Inflation und sinkender Energiepreise übersehen die Märkte die stark rückläufige Risikobereitschaft und regulatorischen Belastungen.",
+  "erlaeuterung": "Die aktuelle Datenlage zeigt einen niedrigen globalen Risikoappetit (Perzentil 9) und kaum Liquidität in Europa (Perzentil 2). Zusätzlich erhöhen neue regulatorische Themen – von KI‑Klagen bis zu Handelsabkommen – das strukturelle Unsicherheitsniveau, das vom Markt kaum bepreist wird."
  },
  "regime": [
   {
@@ -36,12 +36,12 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 61,
-     "delta": -5
+     "wert": 62,
+     "delta": -4
     },
     "eur": {
-     "wert": 64,
-     "delta": -9
+     "wert": 65,
+     "delta": -8
     }
    },
    "differenz": 3
@@ -84,67 +84,6 @@
  ],
  "cluster": [
   {
-   "id": "9c4c035c",
-   "titel": "US-Börsen: KI-Aktien erholen sich – Nasdaq startet im Plus",
-   "anriss": "Tech-Aktien führen die Gewinne an den US-Börsen an, nachdem die USA und China laut Xinhua eine Chip-Kooperation vereinbart haben. Die Sorgen um steigende Zinsen halten an.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "Handelsblatt Finanzen",
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "heise",
-    "manager magazin"
-   ],
-   "anzahl": 6,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-ki-aktien-erholen-sich-nasdaq-startet-im-plus/100278287.html",
-    "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html",
-    "https://www.spiegel.de/wirtschaft/usa-und-china-vereinbaren-offenbar-chip-kooperation-jensen-huang-soll-weitere-affaeren-eingeraeumt-haben-a-62c172e4-9afe-4e13-89c1-fd9d6edf0df5#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-soll-im-us-kongress-weitere-affaeren-mit-auslaenderinnen-eingestanden-haben-201780448.html",
-    "https://www.manager-magazin.de/unternehmen/tech/nvidia-chef-jensen-huang-raeumte-offenbar-weitere-affaeren-ein-a-b372b73d-6354-4be7-857f-1c4c9f1ab01b#ref=rss"
-   ],
-   "punkte": 25,
-   "text": "Technologie‑ und KI‑Aktien an den US‑Börsen steigen, getrieben von der Ankündigung einer US‑China‑Chip‑Kooperation. Gleichzeitig bleibt die Sorge um weiter steigende Zinsen bestehen, was Zins‑sensible Anlagen belastet.",
-   "positiv": [
-    "Technologie‑Aktien",
-    "KI‑Aktien",
-    "Nasdaq"
-   ],
-   "negativ": [
-    "Zins‑sensible Anlagen (z. B. Anleihen)"
-   ]
-  },
-  {
-   "id": "4ce9558c",
-   "titel": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
-   "anriss": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "heise",
-    "manager magazin"
-   ],
-   "anzahl": 5,
-   "links": [
-    "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-    "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-vw-aufsichtsrat-winkt-audi-werk-in-den-usa-durch-a-09bb59a2-37a8-4cee-a3b6-c0cbad10d9d2#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/vw-aufsichtsrat-genehmigt-neues-audi-werk-in-amerika-accg-201780951.html",
-    "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-aufsichtsrat-vertagt-entscheidung-ueber-audi-us-werk-1797419536-a-7291524b-93a6-43a8-a6d0-1658f1b54ad8#ref=rss",
-    "https://www.heise.de/news/VW-Aufsichtsrat-gibt-gruenes-Licht-Audi-baut-erstes-US-Werk-in-Georgia-11563170.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-   ],
-   "punkte": 20,
-   "text": "Der VW‑Aufsichtsrat hat den Bau eines Audi‑Werks in den USA genehmigt, wobei das Unternehmen auf Steuer‑ und Zollerleichterungen sowie staatliche Zuschüsse hofft. Die Entscheidung dürfte die Aktien von VW und Audi sowie den US‑Automobilsektor unterstützen.",
-   "positiv": [
-    "VW‑Aktien",
-    "Audi‑Aktien",
-    "US‑Automobilsektor"
-   ],
-   "negativ": []
-  },
-  {
    "id": "d61b42ce",
    "titel": "Rente: „Wer in Eigenregie anlegt, läuft Gefahr, teure Fehler zu begehen“ – Die zwölf wichtigsten Antworten zum Vorsorgedepot",
    "anriss": "Das Altersvorsorgedepot ersetzt ab 2027 die Riester-Rente und lockt mit staatlicher Förderung. Das sorgt bei vielen Fachleuten für Begeisterung. Doch die neue Förderrente ist nicht in allen Belangen spitze.",
@@ -162,12 +101,44 @@
     "https://www.manager-magazin.de/finanzen/etf-rente-union-investment-kapituliert-vor-dem-billigwettbewerb-a-173f4c91-f616-4c90-bd54-e0351c1b4cde#ref=rss"
    ],
    "punkte": 20,
-   "text": "Das neue Altersvorsorgedepot, das ab 2027 die Riester‑Rente ersetzt, wird mit staatlicher Förderung beworben und könnte das Interesse an privaten Vorsorgeprodukten steigern. Gleichzeitig besteht das Risiko, dass Anleger in Eigenregie teure Fehlentscheidungen treffen.",
+   "text": "Ab 2027 ersetzt das Altersvorsorgedepot die Riester‑Rente und wird staatlich gefördert, wobei die Eigenverwaltung von Anlegern ein erhöhtes Fehlerrisiko birgt. Die neue Förderrente soll private Vorsorge stärken, erfordert jedoch mehr professionelle Beratung, um Fehlentscheidungen zu vermeiden.",
    "positiv": [
-    "Vorsorge‑ und Sparprodukte"
+    "Altersvorsorgedepot",
+    "Finanzberatungs‑ und Vermögensverwaltungsunternehmen"
    ],
    "negativ": [
-    "Privatanleger ohne professionelle Beratung"
+    "Selbstverwaltende Privatanleger",
+    "Riester‑Rente (als bestehendes Produkt)"
+   ]
+  },
+  {
+   "id": "83247357",
+   "titel": "EU und Indien unterzeichnen Freihandelsabkommen",
+   "anriss": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 5,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
+    "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
+    "https://www.spiegel.de/wirtschaft/eu-und-indien-unterzeichnen-abkommen-fuer-riesige-freihandelszone-a-88db2dd1-e51f-4513-8fbf-dcb3b0a93d42#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/wer-vom-freihandelsabkommen-mit-indien-profitiert-faz-201780434.html",
+    "https://www.manager-magazin.de/politik/weltwirtschaft/freihandel-eu-und-indien-besiegeln-mutter-aller-deals-a-81d991e5-6b39-4ed9-af72-8d9a5952d0f8#ref=rss"
+   ],
+   "punkte": 18,
+   "text": "Die EU und Indien haben ein Freihandelsabkommen unterzeichnet, das die größte Freihandelszone der Welt schafft und deutschen Exporteuren neue Auftragschancen eröffnet. Der indische Markt bleibt jedoch stark umkämpft, was den Wettbewerb für in‑ und ausländische Unternehmen erhöht.",
+   "positiv": [
+    "Deutsche Exportbranchen (Automobil, Maschinenbau, Chemie)",
+    "EU‑Handelsunternehmen"
+   ],
+   "negativ": [
+    "Indische Inlandsunternehmen",
+    "Branchen mit niedriger Wettbewerbsfähigkeit"
    ]
   },
   {
@@ -187,36 +158,44 @@
     "https://www.faz.net/aktuell/wirtschaft/unternehmen/autokreditskandal-in-grossbritannien-milliarden-entschaedigung-fuer-12-millionen-kunden-gescheitert-201781238.html"
    ],
    "punkte": 17,
-   "text": "Die britische Inflationsrate blieb im November bei 3,6 % stabil, entgegen den Erwartungen eines weiteren Anstiegs. Die stabile Preisentwicklung unterstützt britische Staatsanleihen, während sie das Zins‑Umfeld für Aktien belastet.",
+   "text": "Die britische Inflationsrate blieb im November bei 3,6 % stabil, entgegen der Erwartung eines weiteren Anstiegs. Die moderate Preisentwicklung lässt die Erwartung von Zinserhöhungen zurückgehen und stärkt die Attraktivität von britischen Staatsanleihen.",
    "positiv": [
-    "Britische Staatsanleihen"
+    "UK‑Staatsanleihen",
+    "Britische Unternehmensaktien (durch geringeren Zinsdruck)"
    ],
    "negativ": [
-    "Britische Aktien"
+    "Inflationsindexierte Wertpapiere",
+    "Rohstoff‑ und Energiepreise (bei niedriger Inflation weniger Auftrieb)"
    ]
   },
   {
-   "id": "f5f2123e",
-   "titel": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
-   "anriss": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzung.",
+   "id": "4ce9558c",
+   "titel": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
+   "anriss": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
     "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft"
+    "Tagesschau Wirtschaft",
+    "heise",
+    "manager magazin"
    ],
-   "anzahl": 5,
+   "anzahl": 4,
    "links": [
-    "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
-    "https://www.spiegel.de/wirtschaft/vergesellschaftung-kabinett-winkt-plaene-von-alexander-dobrindt-durch-a-77fe1139-7a69-48a8-8386-fbbc96a309ba#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/investitionsschutzgesetz-warum-die-unsicherheit-fuer-berliner-investoren-bleibt-201777238.html",
-    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/wie-die-bundesregierung-die-vergesellschaftungsplaene-in-berlin-bremst-201777242.html",
-    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/bebauungsplaene-per-ki-bundestag-beschliesst-reform-des-baugesetzbuchs-accg-201759834.html"
+    "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-vw-aufsichtsrat-winkt-audi-werk-in-georgia-usa-durch-a-09bb59a2-37a8-4cee-a3b6-c0cbad10d9d2#ref=rss",
+    "https://www.manager-magazin.de/unternehmen/mobilitaet/volkswagen-aufsichtsrat-vertagt-entscheidung-ueber-audi-us-werk-1797419536-a-7291524b-93a6-43a8-a6d0-1658f1b54ad8#ref=rss",
+    "https://www.heise.de/news/VW-Aufsichtsrat-gibt-gruenes-Licht-Audi-baut-erstes-US-Werk-in-Georgia-11563170.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
    "punkte": 16,
-   "text": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzun",
-   "positiv": [],
-   "negativ": []
+   "text": "Der VW‑Aufsichtsrat hat den Bau eines neuen Audi‑Werks in den USA genehmigt und hofft auf steuerliche Erleichterungen sowie staatliche Zuschüsse. Das Projekt stärkt die Präsenz von VW/Audi am US‑Automarkt, könnte jedoch Produktionskapazitäten in Europa reduzieren.",
+   "positiv": [
+    "Audi/Volkswagen‑Aktien",
+    "US‑Automobilzulieferer und Bauunternehmen"
+   ],
+   "negativ": [
+    "EU‑Automobilproduktionskapazitäten",
+    "Konkurrenten im US‑Markt ohne vergleichbare Subventionen"
+   ]
   },
   {
    "id": "5024e596",
@@ -242,52 +221,76 @@
    "negativ": []
   },
   {
-   "id": "3f1cae28",
-   "titel": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-   "anriss": "Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b Comments URL: https://news.ycombinator.com/item?id=50918608 Points: 255 # Comments: 244",
-   "region": "global",
+   "id": "686007ec",
+   "titel": "Nvidia-Chef Huang räumt Berichten zufolge weitere Affären ein",
+   "anriss": "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem US-Geheimdienst-Ausschuss weitere Affären eingeräumt haben. US-Präsident Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet.",
+   "region": "dach",
    "quellen": [
-    "Hacker News Top"
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
    ],
-   "anzahl": 11,
+   "anzahl": 4,
    "links": [
-    "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-    "https://cloud-lab-lovis.vercel.app",
-    "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "https://openintelligence.foundation/protect-open-models/"
+    "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html",
+    "https://www.spiegel.de/wirtschaft/usa-und-china-vereinbaren-offenbar-chip-kooperation-jensen-huang-soll-weitere-affaeren-eingeraeumt-haben-a-62c172e4-9afe-4e13-89c1-fd9d6edf0df5#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-soll-im-us-kongress-weitere-affaeren-mit-auslaenderinnen-eingestanden-haben-201780448.html",
+    "https://www.manager-magazin.de/unternehmen/tech/nvidia-chef-jensen-huang-raeumte-offenbar-weitere-affaeren-ein-a-b372b73d-6354-4be7-857f-1c4c9f1ab01b#ref=rss"
    ],
-   "punkte": 13,
-   "text": "Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b Comments URL: https://news.ycombinator.com/item?id=50918608 Points: 255 # Comments: 244",
+   "punkte": 16,
+   "text": "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem US-Geheimdienst-Ausschuss weitere Affären eingeräumt haben. US-Präsident Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "fddce990",
-   "titel": "Krankenkassen, Ärzte und Co.: So soll das Gesundheitssystem gerettet werden",
-   "anriss": "Die Kosten der Krankenkassen laufen aus dem Ruder. Eine Regierungskommission will mit einem Umbau des Gesundheitssystems gegensteuern. Für die Bürger würde das Umstellungen bedeuten.",
+   "id": "f5f2123e",
+   "titel": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
+   "anriss": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzung.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
-    "SPIEGEL Wirtschaft"
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft"
    ],
    "anzahl": 4,
    "links": [
-    "https://www.spiegel.de/wirtschaft/service/hoehere-selbstbehalte-neue-hausaerzte-und-weniger-alkohol-so-soll-das-gesundheitssystem-gerettet-werden-a-b2ebdabd-2557-4257-8a65-97512156385b#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/gesundheitsreform-so-soll-das-gesundheitssystem-radikal-reformiert-werden-accg-201776971.html",
-    "https://www.faz.net/aktuell/wirtschaft/ferdinand-gerlach-deutschland-ist-in-der-praevention-richtig-schlecht-accg-201775970.html",
-    "https://www.faz.net/aktuell/wirtschaft/gesundheitskommission-warum-carsten-linnemann-jetzt-staerke-zeigen-muss-201775871.html"
+    "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
+    "https://www.spiegel.de/wirtschaft/vergesellschaftung-kabinett-winkt-plaene-von-alexander-dobrindt-durch-a-77fe1139-7a69-48a8-8386-fbbc96a309ba#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/investitionsschutzgesetz-warum-die-unsicherheit-fuer-berliner-investoren-bleibt-201777238.html",
+    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/wie-die-bundesregierung-die-vergesellschaftungsplaene-in-berlin-bremst-201777242.html"
+   ],
+   "punkte": 14,
+   "text": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzun",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "df5eb136",
+   "titel": "Gas- und Rohöl-Preise sinken deutlich: Wird Heizen bald billiger?",
+   "anriss": "Der europäische Gaspreis ist erstmals seit mehr als zwei Monaten unter 70 Euro gefallen. Und auch Rohöl ist günstiger geworden. Was das für Verbraucher und ihre Heizkosten bedeutet.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
+    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutschlands-energieverbrauch-faellt-auf-rekordtief-accg-201779794.html",
+    "https://www.manager-magazin.de/unternehmen/energieverbrauch-deutschland-erreicht-niedrigsten-stand-seit-1990-a-6a841bbc-7aff-4707-8945-4d73ba3944e7#ref=rss"
    ],
    "punkte": 12,
-   "text": "Die Kosten der Krankenkassen laufen aus dem Ruder. Eine Regierungskommission will mit einem Umbau des Gesundheitssystems gegensteuern. Für die Bürger würde das Umstellungen bedeuten.",
+   "text": "Der europäische Gaspreis ist erstmals seit mehr als zwei Monaten unter 70 Euro gefallen. Und auch Rohöl ist günstiger geworden. Was das für Verbraucher und ihre Heizkosten bedeutet.",
    "positiv": [],
    "negativ": []
   }
  ],
  "ketten": [],
  "gegenthese": {
-  "konsens": "KI‑Aktien‑Erholung treibt Nasdaq, VW‑USA‑Werk gilt als Wachstums‑Boost, Eigenvorsorge‑Risiko wird betont, stabile UK‑Inflation unterstützt aktuelle Geldpolitik, Wohnungs‑Entlastung positiv, Gender‑Pay‑Gap‑Verbesserung klein, Lutnick‑Anteil als Verhandlungs‑Taktik, Reform‑Debatte im Gesundheitswesen.",
-  "gegen": "Risiken: KI‑Bewertung überhitzt, US‑Investitionen geopolitisch unsicher, Eigenvorsorge‑Fehlentscheidungen, UK‑Inflation könnte unterschätzt werden, Wohnungs‑Politik birgt neue Marktverzerrungen, Gender‑Pay‑Gap‑Trend zu langsam, Lutnick‑Forderung könnte Aktienkurs belasten, Gesundheitsreform ohne klare Finanzierung."
+  "konsens": "Markt sieht die EU‑Indien‑Freihandelsabkommen, stabile UK‑Inflation und VW‑US‑Werk als wachstumsfördernd; sinkende Energiepreise entlasten Verbraucher; Gender‑Pay‑Gap‑Verbesserung stärkt ESG‑Bewertung.",
+  "gegen": "Risiken bleiben: mögliche Inflations‑Aufwärtsdynamik, geopolitische Spannungen, Governance‑Probleme bei Nvidia, unklare Wirkung von Wohnungs‑Politik und volatile Rohstoffmärkte können die positive Einschätzung schnell revidieren."
  },
  "matrix": [
   {
@@ -404,11 +407,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "105.3 Mrd"
+     "104.0 Mrd"
     ],
     [
      "KGV (erw.)",
-     "14,1"
+     "13,8"
     ],
     [
      "Umsatzwachstum",
@@ -441,12 +444,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmeinung ist stark positiv (25 Kauf, 1 Halten, 2 Verkauf). Das erwartete KGV von 14,1 liegt unter Branchen‑Durchschnitt, und das Umsatzwachstum von +23 % deutet auf eine dynamische Geschäftsentwicklung hin. Das Kursziel von 189 € unterstützt die Aufwärts‑Erwartung.",
-   "dagegen": "Einige Analysten (2 Verkauf) warnen vor hohen Risiken: Abhängigkeit von der Windturbinen‑Division, mögliche Lieferverzögerungen und steigende Kosten. Die geringe Präsenz in Reddit und nur ein Newsletter‑Cluster könnten auf begrenzte Markt‑Aufmerksamkeit hindeuten. Insider‑Informationen fehlen komplett.",
+   "dafuer": "Das Unternehmen verzeichnet ein starkes Umsatzwachstum von +23 % und ein attraktives erwartetes KGV von 13,8. Die Analystenmeinung ist überwiegend positiv (25 Buy, nur 1 Hold, 2 Sell). Das Kursziel von 189 EUR impliziert weiteres Aufwärtspotenzial.",
+   "dagegen": "Der Großteil der positiven Analystenmeinungen stammt aus wenigen Quellen; Reddit‑ und Insider‑Signals fehlen, was auf geringe Markttransparenz hindeuten kann. Das Geschäftsmodell bleibt stark von Gas‑ und Dampfturbinen abhängig, wodurch regulatorische und konjunkturelle Risiken im Energiesektor bestehen.",
    "katalysatoren": [
-    "Auslieferung der neuen SG‑8‑Gasturbine (Q2 2025)",
-    "Großauftrag für Netztechnologie‑Projekte in Europa (H1 2025)",
-    "Steigerung der Offshore‑Wind‑Auftragsbücher von Siemens Gamesa (bis Ende 2025)"
+    "Veröffentlichung des nächsten Quartalsberichts (Ergebnis‑ und Margenentwicklung)",
+    "Auslieferung und Inbetriebnahme neuer Siemens‑Gamesa‑Windturbinen‑Modelle",
+    "Auftragseingänge für Gas‑Turbinen‑Retrofits und grüne Wasserstoff‑Projekte"
    ]
   },
   "RHM.DE": {
@@ -457,11 +460,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "37.1 Mrd"
+     "36.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "17,2"
+     "17,1"
     ],
     [
      "Umsatzwachstum",
@@ -494,9 +497,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Dafür spricht ein starkes Umsatzwachstum von 36 % und ein robustes Auftragsbuch in den Segmenten Vehicle Systems und Weapon & Ammunition, das von steigenden Verteidigungsausgaben in Europa und den USA getragen wird. Das erwartete KGV von 17,1 liegt im Branchenvergleich attraktiv.",
+   "dagegen": "Entgegen steht die hohe Abhängigkeit von staatlichen Rüstungsaufträgen, die bei politischen oder budgetären Änderungen volatil sein können. Das Kursziel von 1.147 € impliziert bereits ein starkes Kurswachstum, das bei weiter steigender Bewertung das Risiko einer Überbewertung erhöht.",
+   "katalysatoren": [
+    "Erhöhung des deutschen Verteidigungsbudgets 2025",
+    "Freigabe von Exportgenehmigungen für neue Schützenpanzer",
+    "Q3‑Ergebnisveröffentlichung und Ausblick 2025"
+   ]
   },
   "ASML.AS": {
    "ticker": "ASML.AS",
@@ -506,11 +513,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "480.3 Mrd"
+     "472.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "21,9"
+     "21,5"
     ],
     [
      "Umsatzwachstum",
@@ -543,12 +550,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Dafür spricht das robuste Umsatzwachstum von +55 % und die marktführende Position von ASML im EUV‑Lithografie‑Segment, das von den größten Halbleiterherstellern stark nachgefragt wird. Die Mehrheit der Analysten (38 Buy) bestätigt das positive Ausblick‑Signal.",
-   "dagegen": "Ein Gegenargument ist das relativ hohe KGV von 21,9, das im Vergleich zu anderen Halbleiter‑Equipment‑Herstellern auf eine mögliche Überbewertung hindeutet. Zudem besteht ein Konzentrationsrisiko, weil ein Großteil des Umsatzes von wenigen Kunden stammt, und ein einzelner Verkauf von Analysten widerspricht dem Konsens.",
+   "dafuer": "Die überwältigende Analystenmeinung (38 Kauf‑Empfehlungen) spricht für ASML. Das Unternehmen profitiert von einem Umsatzwachstum von 55 % und einer marktführenden Position im EUV‑Lithographiesegment. Das Kursziel von 2 014 € impliziert weiteres Aufwärtspotenzial, während das moderate KGV von 21,5 das aktuelle Ergebnis relativ fair bewertet.",
+   "dagegen": "Gegen ASML spricht das relativ hohe KGV von 21,5 trotz starkem Wachstum, das mögliche Überbewerten signalisiert. Die Informationslage ist dünn – nur Analysten äußern sich, Reddit und Newsletter fehlen, Insider‑Meldungen gibt es nicht. Lieferengpässe bei kritischen Komponenten oder ein Nachfragerückgang in der Chipindustrie könnten das Ergebnis belasten.",
    "katalysatoren": [
-    "Einführung des High‑NA EUV‑Systems (voraussichtlich 2025)",
-    "Großaufträge von TSMC/Samsung für 3‑nm‑ und 2‑nm‑Prozesse",
-    "Entscheidung über mögliche Export‑Zulassungen für EUV‑Anlagen nach China‑Regulierung"
+    "Auslieferung der nächsten Generation High‑NA‑EUV‑Systeme an TSMC und Intel",
+    "Steigende Aufträge aus KI‑ und Rechenzentrum‑Chips, die höhere Lithografie‑Kapazitäten erfordern",
+    "Veröffentlichung der nächsten Quartalszahlen mit weiterem Umsatz‑ und Gewinnwachstum"
    ]
   },
   "SU.PA": {
@@ -559,11 +566,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "130.4 Mrd"
+     "129.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "17,6"
+     "17,5"
     ],
     [
      "Umsatzwachstum",
@@ -581,7 +588,7 @@
     ],
     [
      "Newsletter",
-     "in 10 Clustern"
+     "in 11 Clustern"
     ],
     [
      "Reddit",
@@ -608,11 +615,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "199.4 Mrd"
+     "200.8 Mrd"
     ],
     [
      "KGV (erw.)",
-     "28,4"
+     "28,6"
     ],
     [
      "Umsatzwachstum",
@@ -645,9 +652,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Das Unternehmen verzeichnet ein Umsatzwachstum von 27 % und deckt mit den Segmenten Power, Wind und Electrification ein breites Marktfeld. Analysten bewerten die Aktie überwiegend positiv (31 Kauf‑Empfehlungen) und das Kursziel von 1 116 USD liegt deutlich über dem aktuellen Kurs.",
+   "dagegen": "Ein KGV von 28,6 deutet auf eine teure Bewertung hin, insbesondere bei steigenden Zinskosten. Insider‑Transaktionen zeigen mehr Verkäufe (3) als Käufe (1), was ein Warnsignal sein kann. Zudem besteht Risiko bei der Umsetzung großer Projekte und starkem Wettbewerb im Wind‑ und Power‑Sektor.",
+   "katalysatoren": [
+    "Veröffentlichung des Q3‑Ergebnisses",
+    "Start der Serienproduktion neuer Windturbinen",
+    "Genehmigung großer Gas‑Turbinen‑Aufträge in Europa"
+   ]
   },
   "CCJ": {
    "ticker": "CCJ",
@@ -706,11 +717,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "68.4 Mrd"
+     "69.0 Mrd"
     ],
     [
      "KGV (erw.)",
-     "11,7"
+     "11,8"
     ],
     [
      "Umsatzwachstum",
@@ -755,7 +766,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "2.884.6 Mrd"
+     "2.879.0 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -1092,6 +1103,14 @@
    "wucht": "hoch"
   },
   {
+   "datum": "2026-12-16",
+   "zeit": "",
+   "region": "us",
+   "was": "G.17 Industrial Production and Capacity Utilization",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
    "datum": "2026-12-17",
    "zeit": "",
    "region": "us",
@@ -1170,16 +1189,8 @@
    "was": "Gross Domestic Product",
    "konsens": "",
    "wucht": "hoch"
-  },
-  {
-   "datum": "2026-12-23",
-   "zeit": "",
-   "region": "us",
-   "was": "Gross Domestic Product by Industry",
-   "konsens": "",
-   "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 154,
+ "meldungen_gesamt": 159,
  "llm_aktiv": false
 }
