@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-17T20:06",
- "lauf": "2026121720",
+ "stand": "2026-12-18T10:43",
+ "lauf": "2026121810",
  "synthese": {
-  "kern": "Regulatorischer Druck dominiert – von EZB‑Entscheid bis TikTok‑Strafe, während Märkte US‑Tech‑Rallye übersehen.",
-  "erlaeuterung": "Die Vielzahl an politischen und rechtlichen Eingriffen signalisiert steigende Unsicherheit für Finanz‑, Energie‑ und Technologiemärkte. Anleger fokussieren sich derzeit auf US‑Aktien, vernachlässigen jedoch das aggregierte regulatorische Risiko, das die globale Liquidität belasten könnte."
+  "kern": "Der Markt verkennt die anhaltende Zinserhöhungsdynamik bei gleichzeitigem politischen Eingriffsdruck.",
+  "erlaeuterung": "Die EZB prognostiziert bis 2027 weitere Zinsanhebungen, während US‑ und Euroraum‑Regimewerte hohen Zinsdruck und niedrige Liquidität anzeigen. Gleichzeitig lenken Regierungen mit Spritpreisdeckel, Glasfaserausbau und Justizentscheidungen die Aufmerksamkeit von der restriktiven Geldpolitik ab."
  },
  "regime": [
   {
@@ -12,7 +12,7 @@
    "spuren": {
     "us": {
      "wert": 80,
-     "delta": -2
+     "delta": -1
     },
     "eur": {
      "wert": 88,
@@ -36,23 +36,23 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 64,
-     "delta": -5
+     "wert": 63,
+     "delta": 2
     },
     "eur": {
      "wert": 69,
-     "delta": -5
+     "delta": 2
     }
    },
-   "differenz": 5
+   "differenz": 6
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 17,
-     "delta": 9
+     "wert": 16,
+     "delta": 4
     }
    }
   },
@@ -61,87 +61,176 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 41,
-     "delta": 3
+     "wert": 43,
+     "delta": -1
     },
     "eur": {
      "wert": 2,
      "delta": 2
     }
    },
-   "differenz": 39
+   "differenz": 41
   },
   {
    "name": "geopolitik",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 76,
-     "delta": 0
+     "wert": 75,
+     "delta": -1
     }
    }
   }
  ],
  "cluster": [
   {
-   "id": "734a86b5",
-   "titel": "Geldpolitik: Legt die EZB im März nach? Auf diese acht Faktoren kommt es an",
-   "anriss": "Bleibt die EZB ihrer gewohnten Herangehensweise treu, müsste der Leitzins im Frühjahr auf drei Prozent steigen. Spricht nach der jetzigen Zinserhöhung mehr dafür oder dagegen?",
+   "id": "70ee3381",
+   "titel": "Leitzins: EZB-Prognose sieht 2027 noch eine weitere Zinserhöhung vor",
+   "anriss": "Einen Tag nach der Anhebung auf 2,75 Prozent gibt EZB-Rat Kocher einen weiteren Ausblick auf die Zinspolitik. Ob und wann der Schritt kommt, sei allerdings offen.",
    "region": "dach",
    "quellen": [
+    "FAZ Wirtschaft",
     "Handelsblatt Finanzen",
     "SPIEGEL Wirtschaft",
     "Tagesschau Wirtschaft",
     "manager magazin"
    ],
-   "anzahl": 9,
+   "anzahl": 8,
    "links": [
+    "https://www.handelsblatt.com/finanzen/geldpolitik/leitzins-ezb-prognose-sieht-2027-noch-eine-weitere-zinserhoehung-vor/100278911.html",
+    "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html",
     "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-legt-die-ezb-im-maerz-nach-auf-diese-acht-faktoren-kommt-es-an/100277855.html",
-    "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-dritte-zinserhoehung-seit-juni-das-sagt-praesidentin-lagarde/100278642.html",
-    "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-britische-notenbank-schreckt-ueberraschend-vor-zinserhoehung-zurueck/100274356.html",
-    "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-hebt-christine-lagarde-die-zinsen-vor-ihrem-abschied-weiter-an/100274425.html",
-    "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html"
+    "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
+    "https://www.spiegel.de/wirtschaft/inflation-in-europa-ezb-hebt-leitzins-auf-2-75-prozent-an-a-843da66f-00d7-4ce1-9a1f-b0b0cd910b83#ref=rss"
    ],
-   "punkte": 38,
-   "text": "Die EZB prüft nach ihrer März‑Sitzung, den Leitzins auf rund drei Prozent anzuheben; acht makroökonomische Indikatoren bestimmen, ob die aktuelle Zinserhöhung weiter nach oben führt. Die aktuelle Zinserhöhung spricht eher für eine Fortsetzung der Straffung, lässt aber die endgültige Entscheidung offen.",
+   "punkte": 33,
+   "text": "Die EZB hat den Leitzins auf 2,75 % angehoben und sieht in ihrer Prognose bis 2027 noch einen weiteren Zinsanstieg vor, wobei der genaue Zeitpunkt offen bleibt. Die Unsicherheit über künftige Zinsschritte belastet zinssensible Anlagen, während Banken von höheren Margen profitieren könnten.",
    "positiv": [
-    "Banken (höhere Zinsmargen)",
-    "Zins‑ und Geldmarkt‑Instrumente (höhere Renditen)"
+    "Banken",
+    "Zins‑Sensitive Finanzwerte"
    ],
    "negativ": [
-    "Aktien (insbesondere wachstumsstarke Unternehmen)",
-    "Immobilien‑ und Bau‑Sektor (steigende Finanzierungskosten)",
-    "Staatsanleihen (Kursverlust bei steigenden Zinsen)"
+    "Immobilien‑ und REIT‑Sektor",
+    "Versorger",
+    "Anleihen (Kurs)"
    ]
   },
   {
-   "id": "405fc721",
-   "titel": "Bundestag beschließt Beschleunigung des Glasfaserausbaus",
-   "anriss": "Schnelleres Internet für Deutschland: Der Bundestag hat eine Reform beschlossen, die den Ausbau von Glasfaser und Mobilfunk beschleunigen soll. Dafür sollen unter anderem Genehmigungsverfahren verkürzt und Bürokratie abgebaut werden.",
+   "id": "97ecc982",
+   "titel": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+   "anriss": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 238 # Comments: 67",
+   "region": "global",
+   "quellen": [
+    "Hacker News Top"
+   ],
+   "anzahl": 13,
+   "links": [
+    "https://github.com/jonathanmuller/NoModem",
+    "https://meet.hn",
+    "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+    "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "https://blog.magnolia-ca.eu/hello/"
+   ],
+   "punkte": 15,
+   "text": "Ein Entwickler hat gezeigt, dass ein ESP32‑S3‑Modul LTE‑Konnektivität ohne separates Modem‑Chip und SIM‑Karte realisieren kann. Das senkt die Stückkosten für IoT‑Geräte und könnte die Nachfrage nach integrierten Mikrocontrollern steigern.",
+   "positiv": [
+    "Halbleiter‑ und Mikrocontroller‑Hersteller",
+    "IoT‑Hardware‑Markt"
+   ],
+   "negativ": [
+    "Hersteller von traditionellen Modem‑Chips"
+   ]
+  },
+  {
+   "id": "2687fe43",
+   "titel": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
+   "anriss": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen.",
+   "region": "dach",
+   "quellen": [
+    "Tagesschau Wirtschaft",
+    "heise",
+    "manager magazin"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
+    "https://www.manager-magazin.de/unternehmen/industrie/benzin-und-diesel-spritpreisdeckel-greift-doch-im-januar-a-c141ecc3-63ee-41f7-9413-9541ad9ea90d#ref=rss",
+    "https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+   ],
+   "punkte": 12,
+   "text": "Der Bundesrat hat nach Zugeständnissen der Bundesregierung einen Spritpreisdeckel für das neue Jahr beschlossen. Der Deckel begrenzt die Gewinnmargen von Öl‑ und Raffinerieunternehmen, während Verbraucher und die Automobilbranche von niedrigeren Kraftstoffpreisen profitieren könnten.",
+   "positiv": [
+    "Automobilhersteller",
+    "Konsumenten"
+   ],
+   "negativ": [
+    "Energie‑ und Öl‑Unternehmen",
+    "Raffinerien"
+   ]
+  },
+  {
+   "id": "48be2984",
+   "titel": "Dax aktuell: Dax notiert leicht im Plus – KI-Werte mit Gewinnen",
+   "anriss": "Am Freitagmorgen notiert der Dax leicht im Plus. Anlegerinnen und Anleger warten auf die Konjunkturprognose der Bundesbank. Kann der deutsche Leitindex die Marke von 25.000 Punkten halten?",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "Tagesschau Wirtschaft"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-oeffnet-unveraendert-bei-ueber-25.000-punkten/100278870.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-ueber-25.000-punkte-ezb-hebt-leitzins/100278491.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html"
+   ],
+   "punkte": 12,
+   "text": "Der DAX notierte am Freitagmorgen leicht im Plus, getrieben von Kursgewinnen im KI‑Sektor, während Anleger auf die bevorstehende Konjunkturprognose der Bundesbank warten. Die kurzfristige Aufwärtsbewegung unterstützt KI‑Aktien, doch die Unsicherheit über die makroökonomische Entwicklung könnte die Gesamtindex‑Stabilität belasten.",
+   "positiv": [
+    "KI‑Aktien",
+    "DAX (leicht positiv)"
+   ],
+   "negativ": [
+    "Breitere Marktstimmung bei unklarer Konjunkturprognose"
+   ]
+  },
+  {
+   "id": "04584a34",
+   "titel": "Wirtschaft vor acht vom 15.12.2026",
+   "anriss": "Wirtschaft vor acht vom 15.12.2026",
    "region": "dach",
    "quellen": [
     "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "heise"
+    "Tagesschau Wirtschaft"
    ],
-   "anzahl": 5,
+   "anzahl": 4,
    "links": [
-    "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html",
-    "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
-    "https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen-a-d01deb58-a293-4aa9-8330-dd01d0fd4a34#ref=rss",
-    "https://www.heise.de/news/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11564829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.tagesschau.de/video/video-1703242.html",
+    "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
+    "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/ifo-index-unternehmer-in-deutschland-wieder-zuversichtlicher-a-7d07b083-68ba-4339-8c42-20f50f7b3350#ref=rss"
    ],
-   "punkte": 16,
-   "text": "Der Bundestag hat ein Gesetz verabschiedet, das Genehmigungsverfahren für den Glasfaserausbau und den Mobilfunk beschleunigt, um schnelleres Internet in Deutschland zu ermöglichen. Ziel ist, die Ausbaugeschwindigkeit zu erhöhen und die digitale Infrastruktur flächendeckend zu verbessern.",
-   "positiv": [
-    "Telekommunikationsunternehmen",
-    "Bau‑ und Tiefbau‑Sektor",
-    "Hersteller von Glasfaser‑ und Netzwerktechnik"
+   "punkte": 12,
+   "text": "Wirtschaft vor acht vom 15.12.2026",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "4f6112e5",
+   "titel": "Märkte Insight: Sendet die US-Zinskurve ein Alarmsignal?",
+   "anriss": "Kurz und lang laufende US-Staatsanleihen liefern Anlegern aktuell fast die gleiche Rendite. Das muss kein Grund zur Sorge sein, meint Martin Müller.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen"
    ],
-   "negativ": [
-    "Kabel‑TV‑Betreiber (Konkurrenzdruck)"
-   ]
+   "anzahl": 2,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-sendet-die-us-zinskurve-ein-alarmsignal/100277498.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/anleihen/anleihen-deutschland-will-sich-2027-rekordvolumen-bei-anlegern-leihen/100277869.html"
+   ],
+   "punkte": 12,
+   "text": "Kurz und lang laufende US-Staatsanleihen liefern Anlegern aktuell fast die gleiche Rendite. Das muss kein Grund zur Sorge sein, meint Martin Müller.",
+   "positiv": [],
+   "negativ": []
   },
   {
    "id": "ae07fba2",
@@ -150,181 +239,44 @@
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
+    "Tagesschau Wirtschaft"
    ],
-   "anzahl": 4,
+   "anzahl": 3,
    "links": [
     "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html",
     "https://www.faz.net/aktuell/wirtschaft/urteil-gegen-andreas-scheuer-ein-exempel-statuiert-201784435.html",
-    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/scheuer-soll-gelogen-haben-ueber-ein-unsinniges-angebot-201785232.html",
-    "https://www.manager-magazin.de/politik/deutschland/zwei-jahre-haft-auf-bewaehrung-fuer-ex-bundesverkehrsminister-scheuer-a-4007874d-9c72-4d30-aa79-7cd6b973b3c5#ref=rss"
+    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/scheuer-soll-gelogen-haben-ueber-ein-unsinniges-angebot-201785232.html"
    ],
-   "punkte": 14,
-   "text": "Das Landgericht Berlin hat den ehemaligen Verkehrsminister Andreas Scheuer wegen falscher Angaben im Untersuchungsausschuss zur Pkw‑Maut zu einer Bewährungsstrafe verurteilt. Das Urteil wirft ein Schlaglicht auf die politische Verantwortung im Verkehrs‑ und Mobilitätsbereich.",
-   "positiv": [],
-   "negativ": [
-    "Automobilindustrie (negative Public‑Relations‑Auswirkungen)",
-    "Verkehrspolitik‑Unternehmen (erhöhte regulatorische Unsicherheit)"
-   ]
-  },
-  {
-   "id": "3707baba",
-   "titel": "Immobilien: Wohnen statt beten: Wenn Kirchen zu Wohnraum werden",
-   "anriss": "Immer mehr Gotteshäuser in Deutschland stehen vor dem Aus. Warum also daraus nicht neue Wohnungen schaffen? Was Eigentümer, Investoren und Kommunen dazu wissen sollten.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "Handelsblatt Finanzen",
-    "Tagesschau Wirtschaft"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/immobilien/immobilien-wohnen-statt-beten-wenn-kirchen-zu-wohnraum-werden/100271741.html",
-    "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
-    "https://www.faz.net/aktuell/wirtschaft/investitionsschutzgesetz-warum-die-unsicherheit-fuer-berliner-investoren-bleibt-201777238.html"
-   ],
-   "punkte": 13,
-   "text": "Immer mehr Kirchengebäude in Deutschland stehen leer und werden als potenzielle Wohnungsprojekte diskutiert, um dem Wohnungsmangel entgegenzuwirken. Eigentümer, Investoren und Kommunen prüfen die Umnutzung, wobei rechtliche und denkmalpflegerische Hürden zu beachten sind.",
-   "positiv": [
-    "Immobilienentwickler (neue Baugrundstücke)",
-    "Bau‑ und Sanierungsunternehmen",
-    "Wohnungsmarkt (Erhöhung des Angebots)"
-   ],
-   "negativ": [
-    "Kirchliche Träger (Verlust von Immobilienwerten)",
-    "Mietpreis‑Entwicklung (potenzieller Druck nach unten)"
-   ]
-  },
-  {
-   "id": "205f7ed9",
-   "titel": "US-Börsen: US-Börsen im Plus – Nvidia-Aktie legt deutlich zu",
-   "anriss": "Die wichtigen Indizes an der Wall Street legen am Freitag weiter zu. Unterdessen läuft die erste öffentliche Anhörung von US-Handelsminister Lutnick zum Nvidia-Fall.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "Handelsblatt Finanzen",
-    "manager magazin"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-im-plus-nvidia-aktie-legt-deutlich-zu/100278631.html",
-    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/us-handelsminister-howard-lutnick-verteidigt-sich-vor-dem-senat-im-nvidia-chip-skandal-201784929.html",
-    "https://www.manager-magazin.de/unternehmen/tech/nvidia-affaere-handelsminister-lutnick-bestreitet-mitverantwortung-a-e055d420-e32c-4d63-95e9-ac00931c4963#ref=rss"
-   ],
-   "punkte": 13,
-   "text": "Die wichtigen Indizes an der Wall Street legen am Freitag weiter zu. Unterdessen läuft die erste öffentliche Anhörung von US-Handelsminister Lutnick zum Nvidia-Fall.",
+   "punkte": 10,
+   "text": "Das Landgericht Berlin hat Ex-Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Laut Gericht hat er vor dem Untersuchungsausschuss im Zusammenhang mit der gescheiterten Pkw-Maut unwahre A",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "1168f25f",
-   "titel": "Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf",
-   "anriss": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
+   "id": "405fc721",
+   "titel": "Bundestag beschließt Beschleunigung des Glasfaserausbaus",
+   "anriss": "Schnelleres Internet für Deutschland: Der Bundestag hat eine Reform beschlossen, die den Ausbau von Glasfaser und Mobilfunk beschleunigen soll. Dafür sollen unter anderem Genehmigungsverfahren verkürzt und Bürokratie abgebaut werden.",
    "region": "dach",
    "quellen": [
     "SPIEGEL Wirtschaft",
     "Tagesschau Wirtschaft"
    ],
-   "anzahl": 4,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
-    "https://www.tagesschau.de/video/video-1703242.html",
-    "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702848.html",
-    "https://www.spiegel.de/wirtschaft/unternehmen/ifo-index-unternehmer-in-deutschland-wieder-zuversichtlicher-a-7d07b083-68ba-4339-8c42-20f50f7b3350#ref=rss"
-   ],
-   "punkte": 12,
-   "text": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "08ac54a5",
-   "titel": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
-   "anriss": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
-   "region": "dach",
-   "quellen": [
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
-   ],
    "anzahl": 3,
    "links": [
-    "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
-    "https://www.spiegel.de/wirtschaft/klimawandel-peruanische-klaeger-fordern-schutzmassnahmen-von-rwe-vor-gericht-a-18e2f937-9eed-4324-b4dc-b7e811b3e2d5#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/energie/klimawandel-peruaner-verklagen-rwe-wegen-moeglicher-flutwelle-a-596d48c5-7bb5-46d4-8f28-bca78c963fbf#ref=rss"
+    "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html",
+    "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+    "https://www.spiegel.de/wirtschaft/service/mieten-so-will-die-regierung-sie-als-mieter-besser-schuetzen-a-d01deb58-a293-4aa9-8330-dd01d0fd4a34#ref=rss"
    ],
-   "punkte": 12,
-   "text": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina ",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "83247357",
-   "titel": "EU und Indien unterzeichnen Freihandelsabkommen",
-   "anriss": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
-   "region": "dach",
-   "quellen": [
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft"
-   ],
-   "anzahl": 4,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
-    "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
-    "https://www.spiegel.de/wirtschaft/unternehmen/berlin-basf-beschaeftigte-demonstrieren-gegen-verlagerung-ihrer-jobs-nach-indien-a-01e882d1-0c66-4158-b6af-3e50a57b2697#ref=rss",
-    "https://www.spiegel.de/wirtschaft/eu-und-indien-unterzeichnen-abkommen-fuer-riesige-freihandelszone-a-88db2dd1-e51f-4513-8fbf-dcb3b0a93d42#ref=rss"
-   ],
-   "punkte": 12,
-   "text": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
+   "punkte": 10,
+   "text": "Schnelleres Internet für Deutschland: Der Bundestag hat eine Reform beschlossen, die den Ausbau von Glasfaser und Mobilfunk beschleunigen soll. Dafür sollen unter anderem Genehmigungsverfahren verkürzt und Bürokratie abg",
    "positiv": [],
    "negativ": []
   }
  ],
- "ketten": [
-  {
-   "ausloeser": "EZB senkt im März überraschend den Leitzins um 25 Basispunkte",
-   "direkt": "Kurzfristige Reduktion der Refinanzierungskosten für Banken; Euro wechselt leicht abwärts",
-   "zweite": "Kreditkosten für Unternehmen sinken, Exportnachfrage aus den USA und Asien steigt; Unternehmensgewinne im exportorientierten Industriesektor verbessern sich",
-   "dritte": "Aktienkurse europäischer Export‑ und Industrieunternehmen steigen, während die Zinsmarge der Banken schrumpft und die Renditen von Staatsanleihen leicht steigen",
-   "positiv": [
-    "Siemens AG",
-    "Volkswagen AG",
-    "Deutsche Lufthansa AG",
-    "Euro‑Stoxx‑50‑Index",
-    "Deutsche Pfandbriefbank AG (wegen höherer Kreditnachfrage)"
-   ],
-   "negativ": [
-    "Deutsche Bank AG",
-    "ING Groep NV",
-    "Bundesrepublik Deutschland 10‑Jahres‑Bundesanleihe",
-    "Euro‑Stoxx‑Bankensektor‑Index"
-   ],
-   "konfidenz": "hoch"
-  },
-  {
-   "ausloeser": "EU‑Indien Freihandelsabkommen tritt nach Ratifikationsbeschluss in Kraft",
-   "direkt": "Zölle auf indische Pharma‑ und IT‑Dienstleistungen fallen; EU‑Landwirtschaftsprodukte erhalten besseren Marktzugang in Indien",
-   "zweite": "Umsätze europäischer Pharmaunternehmen und Agrarexporte steigen; indische IT‑Firmen erhöhen ihre EU‑Umsätze, was zu höheren Bewertungen europäischer Technologie‑Aktien führt",
-   "dritte": "Handelsbilanz der Eurozone verbessert sich, Euro stärkt sich gegenüber anderen Währungen; Kapitalzuflüsse in Euro‑Staatsanleihen erhöhen die Nachfrage nach sicheren europäischen Vermögenswerten",
-   "positiv": [
-    "Bayer AG",
-    "Merck KGaA",
-    "SAP SE",
-    "Euro‑Stoxx‑50‑Index (Technologie‑ und Pharma‑Komponente)",
-    "Deutsche Bundesanleihe 10‑Jahre (wegen Euro‑Stärkung)"
-   ],
-   "negativ": [
-    "Deutsche Landwirtschafts‑Verbund (z. B. Getreide‑ und Reisproduzenten)",
-    "Europäische Zucker‑ und Gewürzexporte (z. B. K+S AG, wenn Konkurrenz aus Indien steigt)",
-    "Euro‑Stoxx‑Agrarsektor‑Index"
-   ],
-   "konfidenz": "mittel"
-  }
- ],
+ "ketten": [],
  "gegenthese": {
-  "konsens": "Die Märkte gehen davon aus, dass die EZB im März die Zinsen senkt, weil die Inflation weiter nachlässt und das Wachstum schwächer wird.",
-  "gegen": "Gegenargument: Die Kerninflation bleibt hartnäckig, und die EZB könnte die Preisstabilität priorisieren und die Zinswende verschieben."
+  "konsens": "Die Märkte gehen von einer leichten weiteren Straffung der Geldpolitik aus, erwarten 2027 eine EZB‑Zinserhöhung und sehen die US‑Zinskurve als möglicher Rezessionsindikator, während der DAX dank KI‑Gewinne leicht steigt.",
+  "gegen": "Gegenargument: Die Datenlage ist dünn; eine weitere Zinserhöhung könnte das Wachstum bremsen und die Kreditkosten erhöhen, während die flache Zinskurve auch von Liquiditätsengpässen statt Rezession getrieben sein kann."
  },
  "matrix": [
   {
@@ -441,11 +393,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "109.9 Mrd"
+     "110.6 Mrd"
     ],
     [
      "KGV (erw.)",
-     "14,8"
+     "14,7"
     ],
     [
      "Umsatzwachstum",
@@ -463,7 +415,7 @@
     ],
     [
      "Newsletter",
-     "nicht erwaehnt"
+     "in 2 Clustern"
     ],
     [
      "Reddit",
@@ -478,12 +430,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Analysten sehen überwiegend Kauf (25 von 28), gestützt durch ein starkes Umsatzwachstum von 23 % und ein attraktives KGV von 14,8. Das Kursziel von 189 € impliziert erheblichen Aufwärtspotenzial. Die Diversifikation über Gas‑, Grid‑ und Wind‑Geschäfte reduziert konjunkturelle Risiken.",
-   "dagegen": "Risiken bestehen in der Abhängigkeit von der Windturbinen‑Sparte, die unter Lieferverzögerungen und Preisdruck leidet. Hohe Investitionskosten und mögliche Kostenüberschreitungen bei Großprojekten können die Marge belasten. Zudem bleibt die Branche stark von regulatorischen Rahmenbedingungen und Energiepreisen abhängig.",
+   "dafuer": "Dafür spricht ein starkes Umsatzwachstum von 23 % und ein attraktives erwartetes KGV von 14,7, was im Branchenvergleich unterbewertet wirkt. Die Marktkapitalisierung von 110,6 Mrd EUR bietet Liquidität, und das Kursziel von 189 EUR impliziert rund 30 % Aufwärtspotenzial.",
+   "dagegen": "Dagegen stehen strukturelle Risiken: Abhängigkeit von Gas‑Turbinen in einem volatilen Energiemarkt, mögliche Schwächen im Wind‑Segment Siemens Gamesa und hohe Verschuldung, die die Bilanz belasten. Fehlende Insider‑Meldungen und kaum Reddit‑Diskussion deuten auf geringe Markt‑Transparenz hin.",
    "katalysatoren": [
-    "Q3‑Ergebnisveröffentlichung mit Fokus auf Margenentwicklung",
-    "Inbetriebnahme neuer Gasturbinen‑Modelle und Auftragsbestätigungen",
-    "Fortschritt bei Siemens Gamesa‑Offshore‑Windprojekten und mögliche EU‑Subventionszusage"
+    "Abschluss großer Gasturbinen‑Aufträge in Asien",
+    "Ausbau von Digital‑Services und Wartungsverträgen",
+    "Umsetzung von Kostensynergien nach der Trennung von Siemens AG"
    ]
   },
   "RHM.DE": {
@@ -494,11 +446,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "36.7 Mrd"
+     "36.6 Mrd"
     ],
     [
      "KGV (erw.)",
-     "17,0"
+     "16,9"
     ],
     [
      "Umsatzwachstum",
@@ -531,12 +483,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Starkes Umsatzwachstum von +36 % zeigt steigende Nachfrage in den Segmenten Vehicle Systems, Weapon & Ammunition sowie Electronic Solutions. Das KGV von 17 ist im Branchenvergleich moderat. Analystenfavoriten (16 Buy vs. 6 Hold) und ein Kursziel von 1.147 € deuten auf weiteres Aufwärtspotenzial hin.",
-   "dagegen": "Hohe Abhängigkeit von staatlichen Rüstungsausgaben macht das Unternehmen anfällig für politische Budgetkürzungen. Das Markt‑Cap von 36,7 Mrd € und das Kursziel implizieren bereits hohe Bewertung, während fehlende Insider‑ und Short‑Informationen Unsicherheit signalisieren. Geringe Erwähnung in Newslettern und Reddit weist auf mögliche Marktblindheit hin.",
+   "dafuer": "Dafür spricht das robuste Umsatzwachstum von +36 % und die breite Aufstellung in Fahrzeugsysteme, Waffen und Elektronik, die von steigenden Verteidigungsausgaben in Europa und den USA profitieren. Das erwartete KGV von 16,9 liegt im Branchendurchschnitt, das Kursziel von 1.147 € impliziert weiteres Aufwärtspotenzial.",
+   "dagegen": "Dagegen steht die Abhängigkeit von staatlichen Rüstungsetats, die bei politischen oder wirtschaftlichen Änderungen schnell sinken können. Das aktuelle Kursziel spiegelt bereits ein hohes Bewertungsniveau; ein Rückgang der Auftragslage oder Lieferverzögerungen könnten den Kurs stark belasten. Retail-Interesse ist gering.",
    "katalysatoren": [
-    "Veröffentlichung der Q3‑2024‑Ergebnisse, um das Umsatz‑ und Gewinnwachstum zu bestätigen",
-    "Bekanntgabe neuer Großaufträge im Vehicle‑Systems‑Segment, z. B. Panzer‑Modernisierungen",
-    "Entscheidung der deutschen Bundesregierung zu Rüstungsetats 2025"
+    "Erhöhung des deutschen Verteidigungsbudgets 2025",
+    "Auslieferung des neuen Panzerfahrzeugs „Puma“ an die Bundeswehr",
+    "Quartalsbericht Q3 2024 mit erwarteter Umsatzsteigerung"
    ]
   },
   "ASML.AS": {
@@ -547,7 +499,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "500.7 Mrd"
+     "501.6 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -584,13 +536,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmeinung ist überwiegend positiv (38 Kauf‑Empfehlungen, nur 1 Verkauf). Das Unternehmen verzeichnet ein starkes Umsatzwachstum von 55 % und ein moderates KGV von 22,8, was im Vergleich zur Branche attraktiv erscheint. Das Kursziel von 1 989 € impliziert erhebliches Aufwärtspotenzial.",
-   "dagegen": "Trotz der positiven Analystenlage ist die Bewertung mit einem KGV von 22,8 und einer Marktkapitalisierung von 500,7 Mrd. € hoch, was bei einer möglichen Abschwächung der Chipnachfrage das Risiko erhöht. Die Abhängigkeit von EUV‑Technologie und fehlende Insider‑Informationen erhöhen Unsicherheit.",
-   "katalysatoren": [
-    "Markteinführung des High‑NA EUV‑Systems im nächsten Geschäftsjahr",
-    "Ausbau der EUV‑Produktionskapazitäten bei Hauptkunden wie TSMC und Samsung",
-    "Staatliche Förderprogramme für Halbleiterausrüstung in Europa und den USA"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "SU.PA": {
    "ticker": "SU.PA",
@@ -600,7 +548,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "134.9 Mrd"
+     "135.2 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -622,7 +570,7 @@
     ],
     [
      "Newsletter",
-     "in 12 Clustern"
+     "in 17 Clustern"
     ],
     [
      "Reddit",
@@ -637,13 +585,9 @@
      "1648,06 % ueber 1700 Halter"
     ]
    ],
-   "dafuer": "Dafür spricht die starke Marktposition im Energie‑Management, ein erwartetes Umsatzwachstum von 10 % und ein moderates forward KGV von 18,2, das im Branchenvergleich attraktiv erscheint. Analysten bewerten das Unternehmen überwiegend positiv (18 Buy, 5 Hold) und das Kursziel von 315 EUR impliziert Aufwärtspotenzial.",
-   "dagegen": "Ein Gegenargument ist das extrem hohe Short‑Interest von über 1.600 % bei mehr als 1.700 Haltern, was auf erhebliche Skepsis des Marktes hindeutet. Fehlende Insider‑Meldungen und kaum Diskussionen auf Reddit deuten auf Unsicherheit hin; das Kursziel könnte bereits im aktuellen Kurs eingebettet sein.",
-   "katalysatoren": [
-    "Quartalsbericht Q4 2024 mit erwarteter Umsatzsteigerung",
-    "Markteinführung einer neuen IoT‑basierten Gebäude‑Management‑Plattform",
-    "Abschluss einer strategischen Akquisition im Bereich erneuerbare‑Energien‑Software"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "GEV": {
    "ticker": "GEV",
@@ -653,11 +597,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "213.5 Mrd"
+     "213.1 Mrd"
     ],
     [
      "KGV (erw.)",
-     "30,4"
+     "30,5"
     ],
     [
      "Umsatzwachstum",
@@ -800,7 +744,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.317.9 Mrd"
+     "3.306.5 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -845,63 +789,9 @@
  "shorts": [
   {
    "land": "NL",
-   "halter": "Bridgewater Associates, LP",
-   "emittent": "Akzo Nobel N.V.",
-   "prozent": 1.26,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Centiva Capital LP",
-   "emittent": "Signify N.V.",
-   "prozent": 0.77,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Whitebox Advisors LLC",
-   "emittent": "Pharming Group N.V.",
-   "prozent": 0.65,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "D. E. Shaw & Co. (London), LLP",
-   "emittent": "Pharming Group N.V.",
-   "prozent": 0.54,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "AQR Capital Management, LLC",
-   "emittent": "Aalberts N.V.",
-   "prozent": 0.5,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Voleon Capital Management LP",
-   "emittent": "Fugro N.V.",
-   "prozent": 0.49,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Centiva Capital LP",
-   "emittent": "Signify N.V.",
-   "prozent": 0.1,
+   "halter": "Numeric Investors LLC",
+   "emittent": "NSI N.V.",
+   "prozent": 0.74,
    "datum": "",
    "status": "neu",
    "zuvor": null
@@ -1112,30 +1002,76 @@
    "datum": "2019-06-14",
    "status": "aufgestockt",
    "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 14.49,
+   "datum": "2019-06-13",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 14.29,
+   "datum": "2019-06-12",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 14.08,
+   "datum": "2019-06-11",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 13.82,
+   "datum": "2019-06-10",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "GUEVOURA FUND LTD",
+   "emittent": "HAMMERSON PLC",
+   "prozent": 13.78,
+   "datum": "2020-09-24",
+   "status": "aufgestockt",
+   "zuvor": 0.57
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 13.68,
+   "datum": "2019-06-07",
+   "status": "aufgestockt",
+   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 7,
+  "neu_diese_woche": 1,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
   },
   "aktivster_halter": {
    "name": "Marshall Wace LLP",
-   "anzahl": 14037
+   "anzahl": 14038
   },
   "gesamt": 107395
  },
  "gespraech": [],
  "termine": [
-  {
-   "datum": "2026-12-17",
-   "zeit": "",
-   "region": "us",
-   "was": "FOMC Press Release",
-   "konsens": "",
-   "wucht": "hoch"
-  },
   {
    "datum": "2026-12-18",
    "zeit": "",
@@ -1223,8 +1159,16 @@
    "was": "Personal Income and Outlays",
    "konsens": "",
    "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-23",
+   "zeit": "",
+   "region": "us",
+   "was": "Personal Income by State",
+   "konsens": "",
+   "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 173,
- "llm_aktiv": true
+ "meldungen_gesamt": 160,
+ "llm_aktiv": false
 }
