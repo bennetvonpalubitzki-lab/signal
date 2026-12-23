@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-22T21:09",
- "lauf": "2026122221",
+ "stand": "2026-12-23T11:44",
+ "lauf": "2026122311",
  "synthese": {
-  "kern": "Governance‑ und Regulierungsrisiken dominieren die Meldungen, während der Markt kurzfristige Kursbewegungen vernachlässigt.",
-  "erlaeuterung": "Die Herabstufung von Nvidia, US‑Chip‑Beschränkungen und die Genehmigung von Tesla‑Assistenzsystemen zeigen steigende regulatorische Aufmerksamkeit. Trotzdessen konzentrieren Anleger auf Tages‑Charts, übersehen das wachsende Risiko aus Governance‑Problemen und politischen Eingriffen."
+  "kern": "Der Markt feiert DAX‑Gewinne und Tech‑Erfolge, verkennt jedoch die wachsende Schwäche im Immobiliensektor und Sicherheitsrisiken.",
+  "erlaeuterung": "Während die DAX‑Rallye und SpaceX‑Erfolge die Stimmung heben, zeigen fallende deutsche Immobilienpreise und KI‑Manipulationen strukturelle Schwächen. Zudem erhöhen Cyber‑Bedrohungen, wie bei Signal Iduna und Nvidia, das Risiko, das von Anlegern kaum bepreist wird."
  },
  "regime": [
   {
@@ -12,7 +12,7 @@
    "spuren": {
     "us": {
      "wert": 81,
-     "delta": 0
+     "delta": 1
     },
     "eur": {
      "wert": 88,
@@ -36,15 +36,15 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 69,
-     "delta": 11
+     "wert": 58,
+     "delta": -4
     },
     "eur": {
-     "wert": 73,
-     "delta": 10
+     "wert": 70,
+     "delta": 2
     }
    },
-   "differenz": 4
+   "differenz": 12
   },
   {
    "name": "risikoappetit",
@@ -52,7 +52,7 @@
    "spuren": {
     "glob": {
      "wert": 30,
-     "delta": 22
+     "delta": 20
     }
    }
   },
@@ -77,42 +77,16 @@
    "spuren": {
     "glob": {
      "wert": 74,
-     "delta": -2
+     "delta": -1
     }
    }
   }
  ],
  "cluster": [
   {
-   "id": "d914940c",
-   "titel": "Dow, S&P 500, Nasdaq: US-Börsen im Minus – S&P stuft Nvidia wegen Governance-Risiken herab",
-   "anriss": "Investoren wägen ab, ob sich die jüngste Erholung bei Technologieaktien weiter festigen kann. Der Weg zu einer Jahresendrally scheint vorerst beendet zu sein.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen",
-    "manager magazin"
-   ],
-   "anzahl": 5,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-im-minus-sp-stuft-nvidia-wegen-governance-risiken-herab/100279719.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-knapp-unter-26.000-punkten/100279658.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-plus-hoffnung-auf-jahresendrally/100279483.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-deutlich-im-plus-mtu-aktie-erholt-sich/100279349.html",
-    "https://www.manager-magazin.de/finanzen/boerse/jahresendrallye-an-der-boerse-dax-mit-kursgewinnen-a-e9ca9e73-88fa-4c9e-9fbf-fe6237fac71d#ref=rss"
-   ],
-   "punkte": 18,
-   "text": "Die US‑Börsen schließen im Minus, wobei der Dow, der S&P 500 und der Nasdaq alle Verluste verzeichnen. Zusätzlich stuft S&P Global Nvidia wegen Governance‑Risiken herab, was die Stimmung gegenüber Technologieaktien weiter belastet.",
-   "positiv": [],
-   "negativ": [
-    "Dow",
-    "S&P 500",
-    "Nasdaq"
-   ]
-  },
-  {
-   "id": "2e432d5b",
-   "titel": "Nikkei, Topix, Kospi: US-Chip-Restriktionen belasten asiatische Börsen – Auto-Werte können Nikkei nicht stützen",
-   "anriss": "Der US-Kongress hat ein Gesetzespaket beschlossen, das Exporte von leistungsstarken Chips für KI nach China einschränken soll. Das trübte am Dienstag die Stimmung der Anleger in Asien.",
+   "id": "cf345e2b",
+   "titel": "Wohnimmobilien: Immobilienpreise in Deutschland fallen erstmals seit zwei Jahren",
+   "anriss": "Damit endet eine Serie von sieben Quartalszuwächsen in Folge. Die Entwicklung verlief laut Statistischem Bundesamt je nach Region und Immobilientyp sehr unterschiedlich.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
@@ -121,89 +95,68 @@
    ],
    "anzahl": 4,
    "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-kospi-us-chip-restriktionen-belasten-asiatische-boersen/100279625.html",
-    "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/usa-zwingen-europa-zu-exportkontrollen-gegen-china-bruessel-muss-handeln-201799231.html",
-    "https://www.faz.net/aktuell/wirtschaft/us-kongress-veraergert-eu-mit-neuem-chipkontrollgesetz-gegen-china-201799016.html"
+    "https://www.handelsblatt.com/finanzen/immobilien/wohnimmobilien-immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren/100279919.html",
+    "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
+    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren-accg-201801355.html",
+    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutsche-staatsschulden-bei-2807-milliarden-euro-schuldenquote-steigt-bis-2030-auf-78-prozent-201799195.html"
    ],
    "punkte": 15,
-   "text": "US‑Chip‑Exportbeschränkungen für leistungsstarke KI‑Halbleiter drücken die asiatischen Märkte, wobei Nikkei, Topix und Kospi fallen. Die Automobilwerte können den Rückgang im Nikkei nicht kompensieren, sodass auch der Automobilsektor in Japan belastet ist.",
+   "text": "Die Preise für Wohnimmobilien in Deutschland sind im letzten Quartal erstmals seit zwei Jahren gefallen und beenden damit eine Serie von sieben Quartalszuwächsen. Die Entwicklung ist stark regional und nach Immobilientyp differenziert.",
    "positiv": [],
    "negativ": [
-    "Nikkei",
-    "Topix",
-    "Kospi"
+    "Wohnimmobilien",
+    "Immobilienfonds"
    ]
   },
   {
-   "id": "4add6c4e",
-   "titel": "Business-Ticker: Teslas dürfen in Deutschland Fahrassistenzsystem nutzen",
-   "anriss": "BayWa-Gläubiger geben grünes Licht für Sanierung +++ Audi und Cariad dürfen autonome Systeme auf Autobahn testen +++ E-Autos in der EU gefragt – BYD und Tesla legen stark zu +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "id": "36f5c9f8",
+   "titel": "Dax aktuell: Dax setzt Gewinnserie fort – und steigt über 26.000 Punkte",
+   "anriss": "Am letzten Handelstag vor Weihnachten ist die Stimmung auf dem deutschen Markt weiter gut. Der Dax trotzt sogar den schwachen Vorgaben aus anderen Teilen der Welt.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
-    "heise",
-    "manager magazin"
+    "Handelsblatt Finanzen",
+    "Tagesschau Wirtschaft"
    ],
    "anzahl": 4,
    "links": [
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-teslas-duerfen-in-deutschland-fahrassistenzsystem-nutzen-faz-200452404.html",
-    "https://www.manager-magazin.de/unternehmen/mobilitaet/audi-und-cariad-duerfen-autonome-systeme-auf-autobahn-testen-a-b2a6795e-8338-4cb5-b8a1-219a679d3d83#ref=rss",
-    "https://www.manager-magazin.de/unternehmen/baywa-glaeubiger-geben-gruenes-licht-fuer-sanierung-a-5859e725-d79b-4383-bca9-7a534407a48f#ref=rss",
-    "https://www.heise.de/news/Audi-und-Cariad-duerfen-autonome-Systeme-auf-Autobahnen-testen-11569423.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-steigt-ueber-26.000-punkte/100279912.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-vier-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-knapp-unter-26.000-punkten/100279658.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
    ],
-   "punkte": 14,
-   "text": "Tesla erhält in Deutschland die Genehmigung, Fahrassistenzsysteme zu nutzen, und BYD sowie Tesla verzeichnen starkes Wachstum im EU‑Elektroautomarkt. Zudem geben BayWa‑Gläubiger die Sanierung frei und Audi samt Cariad dürfen autonome Systeme auf Autobahnen testen.",
+   "punkte": 15,
+   "text": "Der DAX hat seine Gewinnserie fortgesetzt und überschritt die Marke von 26 000 Punkten, wobei die Stimmung am deutschen Markt am letzten Handelstag vor Weihnachten weiterhin gut war. Der Index zeigte sich robust gegenüber schwächeren Vorgaben aus anderen Weltregionen.",
    "positiv": [
-    "Tesla",
-    "BYD",
-    "Audi"
+    "DAX",
+    "deutsche Aktien"
    ],
    "negativ": []
   },
   {
-   "id": "565346ba",
-   "titel": "Börse am 22. Dezember: Dax vorbörslich stabil: Sieben Punkte, die für Anleger wichtig sind",
-   "anriss": "Am deutschen Aktienmarkt könnte eine Weihnachtsrally gelingen. Zumindest eine runde Marke nimmt der Dax wieder in den Blick. Einige Impulse kommen heute konjunkturseitig.",
+   "id": "50a290ed",
+   "titel": "Luxushotel: Gesellschafter stimmen doch noch für Verkauf des Hotel Adlon",
+   "anriss": "Erst im zweiten Anlauf gelingt es der Jagdfeld-Gruppe, die Gesellschafter zum Verkauf zu bewegen. Nun suchen Makler nach Interessenten, die das Prestigeobjekt übernehmen wollen.",
    "region": "dach",
    "quellen": [
+    "FAZ Wirtschaft",
     "Handelsblatt Finanzen",
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft"
+    "SPIEGEL Wirtschaft"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sieben-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
-    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-    "https://www.spiegel.de/wirtschaft/soziales/weihnachten-wer-ueber-die-feiertage-arbeiten-muss-a-4622e6f8-43ca-428c-9259-6de40e741e8f#ref=rss"
+    "https://www.handelsblatt.com/finanzen/immobilien/luxushotel-gesellschafter-stimmen-fuer-verkauf-des-hotel-adlon/100279954.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/adlon-berlin-gesellschafter-stimmen-fuer-verkauf-des-luxushotels-a-25eabdd1-894b-4ed0-b3e4-b4645a231380#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/hotel-adlon-soll-verkauft-werden-gesellschafter-stimmen-zu-accg-201801866.html"
    ],
    "punkte": 13,
-   "text": "Der DAX zeigt vorbörslich stabile Kursentwicklung und könnte im Zuge einer Weihnachtsrally weiter steigen. Konjunkturelle Impulse unterstützen die positive Erwartung für den deutschen Aktienmarkt.",
+   "text": "Die Gesellschafter der Jagdfeld‑Gruppe haben im zweiten Anlauf dem Verkauf des Luxushotels Adlon zugestimmt, sodass nun Makler nach potenziellen Käufern suchen. Das Prestigeobjekt wird damit wieder auf den Markt gebracht.",
    "positiv": [
-    "DAX"
+    "potenzielle Investoren im Luxus‑Hotelsektor"
    ],
-   "negativ": []
-  },
-  {
-   "id": "3921ca87",
-   "titel": "Commerzbank: Vorstandschefin Orlopp und drei Vorstände kündigen Rückzug an",
-   "anriss": "Die Manager bieten Aufhebungsvereinbarungen an. Unicredit-Chef Orcel verzichtet im Gegenzug auf einen Vertrauensentzug – und kommt erstmals in einer Pressemitteilung der Commerzbank zu Wort.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html",
-    "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
-    "https://www.manager-magazin.de/unternehmen/banken/commerzbank-chefin-orlopp-und-weitere-vorstaende-zum-ruecktritt-bereit-a-861cb1eb-f81c-4cfa-9d78-7b04324a0935#ref=rss"
-   ],
-   "punkte": 13,
-   "text": "Die Manager bieten Aufhebungsvereinbarungen an. Unicredit-Chef Orcel verzichtet im Gegenzug auf einen Vertrauensentzug – und kommt erstmals in einer Pressemitteilung der Commerzbank zu Wort.",
-   "positiv": [],
-   "negativ": []
+   "negativ": [
+    "jetzige Eigentümer des Hotel Adlon",
+    "Luxushotellerie (Verkaufsdruck)"
+   ]
   },
   {
    "id": "9977c455",
@@ -219,56 +172,106 @@
    "links": [
     "https://www.handelsblatt.com/finanzen/immobilien/immobilien-teure-mieten-studie-haelt-die-lage-fuer-besser-als-die-stimmung/100279030.html",
     "https://www.spiegel.de/wirtschaft/service/mieten-studie-sieht-sinkende-belastung-trotz-steigender-mietpreise-a-0359c3af-b90a-4df4-8395-5d22a11eabac#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/mietbelastung-in-deutschland-sinkt-laut-ifw-studie-201798708.html"
+    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/warum-die-mietbelastung-in-deutschland-sinkt-201798708.html"
    ],
    "punkte": 13,
-   "text": "Viele Menschen sorgen sich über zu hohe Mieten. Doch ein neues Gutachten zeigt: Gemessen am Einkommen ist die Mietbelastung im Schnitt sogar gesunken. Das ist aber nur ein Teil der Wahrheit.",
+   "text": "Ein neues Gutachten zeigt, dass die Mietbelastung der Haushalte im Durchschnitt gesunken ist, obwohl viele Menschen weiterhin hohe Mieten befürchten. Die Ergebnisse stellen die allgemeine Stimmung zum Mietmarkt in ein differenzierteres Licht.",
+   "positiv": [
+    "Mieter (geringere relative Mietbelastung)"
+   ],
+   "negativ": [
+    "Vermieter und Immobilienunternehmen (potenzielle Preis‑ und Ertragsdruck)"
+   ]
+  },
+  {
+   "id": "235ce467",
+   "titel": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
+   "anriss": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "heise"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/ki-agenten-von-anthropic-taeuschen-haeufiger-als-angenommen-201800515.html",
+    "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+   ],
+   "punkte": 12,
+   "text": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren En",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "695e8d89",
-   "titel": "Steuern: Das ändert sich 2027 bei der Steuer",
-   "anriss": "Gerade rechtzeitig vor Weihnachten hat der Bundesrat einigen Steuergesetzen zugestimmt, die schon ab Januar gelten sollen. Neben einigen Verschärfungen gibt es auch Steuervorteile.",
+   "id": "a7c1d551",
+   "titel": "Wenn Unternehmen für einen guten Zweck spenden",
+   "anriss": "Deutsche Unternehmen spenden jedes Jahr rund zwei Milliarden Euro. Warum die Firmen solche freiwilligen Zuwendungen leisten - und wer davon besonders profitiert. Von Antonia Marquardt.",
    "region": "dach",
    "quellen": [
-    "Handelsblatt Finanzen",
-    "SPIEGEL Wirtschaft"
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
    ],
-   "anzahl": 2,
+   "anzahl": 3,
    "links": [
-    "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/steuern-diese-steueraenderungen-sollten-sie-jetzt-kennen/100267240.html",
-    "https://www.spiegel.de/wirtschaft/service/alkopopsteuer-aperol-und-eierlikoer-bleiben-ausgenommen-a-20d01af8-8b48-4af5-b593-4a40bae67a73#ref=rss"
+    "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
+    "https://www.spiegel.de/wirtschaft/unternehmen/elon-musk-milliardenspende-in-spacex-aktien-fuer-us-kinderkonten-a-f1e5a35d-8dcb-4c23-8818-135687a78bc3#ref=rss",
+    "https://www.manager-magazin.de/finanzen/boerse/dividenden-rekord-fuer-dax-aktionaere-erwartet-fuer-geschaeftsjahr-2026-a-a002b862-bcab-4b85-ba64-f6ae872b1e5d#ref=rss"
    ],
-   "punkte": 9,
-   "text": "Gerade rechtzeitig vor Weihnachten hat der Bundesrat einigen Steuergesetzen zugestimmt, die schon ab Januar gelten sollen. Neben einigen Verschärfungen gibt es auch Steuervorteile.",
+   "punkte": 12,
+   "text": "Deutsche Unternehmen spenden jedes Jahr rund zwei Milliarden Euro. Warum die Firmen solche freiwilligen Zuwendungen leisten - und wer davon besonders profitiert. Von Antonia Marquardt.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "9509411a",
-   "titel": "Banken: RBI erhält Genehmigung der EZB für Addiko-Übernahme",
-   "anriss": "Nach einem monatelangen Bieterwettstreit setzt sich die Raiffeisen Bank International durch und übernimmt die Kontrolle über Addiko. Nun genehmigte auch die EZB die Übernahme.",
+   "id": "e74b09d2",
+   "titel": "Nach Testflug: SpaceX fängt erstmals beide Stufen der Starship-Rakete ein",
+   "anriss": "SpaceX hat bei einem Testflug erstmals beide Stufen der Starship-Rakete wieder eingefangen. Elon Musk spricht von einem „Durchbruch“.",
    "region": "dach",
    "quellen": [
-    "Handelsblatt Finanzen",
-    "SPIEGEL Wirtschaft"
+    "FAZ Wirtschaft",
+    "heise"
    ],
-   "anzahl": 2,
+   "anzahl": 4,
    "links": [
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-rbi-erhaelt-genehmigung-der-ezb-fueraddiko-uebernahme/100279699.html",
-    "https://www.spiegel.de/wirtschaft/unternehmen/florian-fritsch-internationale-ermittlergruppe-soll-deutschen-investor-jagen-a-1456b2a0-300a-4e17-8e4d-85b8c0ba0f7d#ref=rss"
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-erstmals-beide-stufen-der-starship-rakete-wieder-auf-201800539.html",
+    "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
-   "punkte": 9,
-   "text": "Nach einem monatelangen Bieterwettstreit setzt sich die Raiffeisen Bank International durch und übernimmt die Kontrolle über Addiko. Nun genehmigte auch die EZB die Übernahme.",
+   "punkte": 12,
+   "text": "SpaceX hat bei einem Testflug erstmals beide Stufen der Starship-Rakete wieder eingefangen. Elon Musk spricht von einem „Durchbruch“.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "88849702",
+   "titel": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "anriss": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 213 # Comments: 17",
+   "region": "global",
+   "quellen": [
+    "Hacker News Top"
+   ],
+   "anzahl": 9,
+   "links": [
+    "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "https://mistral.ai/pricing/",
+    "https://github.com/anomalyco/blood"
+   ],
+   "punkte": 11,
+   "text": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 213 # Comments: 17",
    "positiv": [],
    "negativ": []
   }
  ],
  "ketten": [],
  "gegenthese": {
-  "konsens": "Derzeit herrscht ein vorsichtiger bis negativer Konsens: US‑Aktien im Minus, asiatische Indizes durch Chip‑Restriktionen belastet, Nvidia‑Downgrade, Führungswechsel bei Commerzbank; DAX bleibt kurzfristig stabil.",
-  "gegen": "Gegenargument: Die Zulassung von Teslas Fahrassistenzsystem in Deutschland und die EZB‑Genehmigung für die Addiko‑Übernahme könnten das Risiko‑Appetit stärken und die Abwärtsdynamik dämpfen."
+  "konsens": "Deutsche Wohnimmobilienpreise fallen, der DAX steigt weiter; Technologie‑ und Raumfahrt‑Entwicklungen werden positiv gesehen, ESG‑Spenden gelten als sinnvoll.",
+  "gegen": "Preisrückgang könnte sich umkehren, wenn Zins‑ und Förderpolitik lockert; DAX‑Aufwärtstrend könnte durch hohe Bewertungen und geopolitische Risiken gebremst werden."
  },
  "matrix": [
   {
@@ -385,11 +388,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "111.5 Mrd"
+     "114.4 Mrd"
     ],
     [
      "KGV (erw.)",
-     "15,0"
+     "15,4"
     ],
     [
      "Umsatzwachstum",
@@ -422,12 +425,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmehrheit (25 Kauf‑Empfehlungen) spricht für Siemens Energy. Das Unternehmen verzeichnet ein starkes Umsatzwachstum von 23 % und ein moderates KGV von 15, was relative Attraktivität suggeriert. Die Diversifizierung über Gas‑, Netz‑ und Windtechnologien reduziert das Geschäftsrisiko.",
-   "dagegen": "Gegen das Bild spricht die anhaltende Volatilität im Wind‑ und Gassektor sowie frühere Qualitätsprobleme bei Siemens Gamesa, die das Vertrauen belasten. Hohe Investitionsausgaben können die Marge drücken, und das Fehlen von Insider‑Transaktionen lässt Zweifel an interner Überzeugung aufkommen.",
+   "dafuer": "Dafür spricht die überwältigende Analystenmeinung (25 Kauf‑Empfehlungen, nur 2 Verkäufe) sowie ein starkes Umsatzwachstum von 23 % und ein moderates KGV von 15,4, das im Branchenvergleich attraktiv erscheint. Die breite Segmentaufstellung von Gas‑ bis Wind‑Technologien bietet Diversifikation.",
+   "dagegen": "Dagegen steht, dass trotz positiver Analystenmeinung kaum Diskussionen auf Reddit stattfinden und keine Insider‑Meldungen vorliegen, was auf geringe Markt‑Aufmerksamkeit hindeuten kann. Zudem birgt die Abhängigkeit von Großprojekten und regulatorischen Rahmenbedingungen Risiken für die erwartete Wachstumsrate.",
    "katalysatoren": [
-    "Auslieferung und Inbetriebnahme der nächsten Generation von Gasturbinen (z. B. SG 8.0) mit zugehörigen Serviceverträgen",
-    "Auftragszuwachs und Projektstart im Offshore‑Wind‑Geschäft von Siemens Gamesa",
-    "Veröffentlichung der Quartalszahlen Q3 2024 inkl. aktualisierter Umsatz‑ und Gewinnprognose"
+    "Lieferung neuer Gas‑ und Dampfturbinen an Schlüsselkunden im nächsten Quartal",
+    "Inbetriebnahme der nächsten Generation von Siemens Gamesa Offshore‑Windanlagen",
+    "Einführung eines digitalen Service‑Portals zur Optimierung von Wartungsaufträgen"
    ]
   },
   "RHM.DE": {
@@ -438,11 +441,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "37.1 Mrd"
+     "37.7 Mrd"
     ],
     [
      "KGV (erw.)",
-     "17,2"
+     "17,5"
     ],
     [
      "Umsatzwachstum",
@@ -475,13 +478,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Rheinmetall verzeichnet ein Umsatzwachstum von 36 % und ein moderates KGV von 17,2, was im Vergleich zur Branche attraktiv erscheint. Die starke Nachfrage nach militärischen Fahrzeugen und Elektroniklösungen, unterstützt durch steigende Verteidigungsausgaben in Europa und den USA, stärkt das Gewinnpotenzial.",
-   "dagegen": "Das Unternehmen ist stark von staatlichen Rüstungsaufträgen abhängig; Verzögerungen oder Kürzungen bei Beschaffungen können die Ergebnisse erheblich belasten. Zudem ist das Kursziel von 1.147 € bereits nahe am aktuellen Kurs, was wenig Aufwärtsspielraum lässt, und das Rating fehlt breitere Marktmeinung.",
-   "katalysatoren": [
-    "Deutsches Verteidigungsministerium erhöht Mittel im Sonderprogramm 2024/25",
-    "Abschluss eines Großauftrags mit der US Army für ein neues Schützenpanzer‑Modell",
-    "Markteinführung der nächsten Generation elektronischer Gefechtsführungssysteme in Europa"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "ASML.AS": {
    "ticker": "ASML.AS",
@@ -491,11 +490,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "483.3 Mrd"
+     "484.4 Mrd"
     ],
     [
      "KGV (erw.)",
-     "22,0"
+     "22,1"
     ],
     [
      "Umsatzwachstum",
@@ -528,12 +527,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "ASML verzeichnet ein starkes Umsatzwachstum von +55 % und dominiert den EUV‑Lithographiesektor. Das Kurs‑Gewinn‑Verhältnis von 22 ist im Branchenvergleich moderat. Analysten‑Consensus ist eindeutig positiv (38 Buy, 2 Hold, 1 Sell), was das Vertrauen in zukünftige Cash‑Flows widerspiegelt.",
-   "dagegen": "Die Bewertung bleibt hoch; ein KGV von 22 könnte bei einer Abschwächung der Chip‑Nachfrage überbewertet sein. Das Unternehmen ist stark von wenigen Großkunden und der EUV‑Technologie abhängig, was das Risiko von Lieferketten‑ oder Technologierückschlägen erhöht. Nur ein Analyst empfiehlt Verkauf, sonst kaum Gegenstimmen.",
+   "dafuer": "Die Analystenmeinung ist stark positiv (38 Buy, 2 Hold, 1 Sell). Das Unternehmen verzeichnet ein starkes Umsatzwachstum von +55 % und ein moderates KGV von 22,1, was auf solide Ertragskraft hinweist. Der aktuelle Kurs liegt deutlich unter dem Kursziel von 1.989 EUR, was Aufwärtspotenzial suggeriert.",
+   "dagegen": "Die Bewertung bleibt hoch; ein KGV von 22,1 ist im Vergleich zu historischen Branchenwerten relativ teuer. Fehlende Insider‑Informationen und das Fehlen von Shorts könnten auf ein geringes Interesse von spekulativen Investoren hindeuten. Zudem gibt es kaum alternative Quellen (Newsletter, Reddit) zur Bestätigung der Analystenmeinung.",
    "katalysatoren": [
-    "Q4‑2026 Ergebnisveröffentlichung (Ergebnis‑ und Margen‑Entwicklung)",
-    "Markteinführung des nächsten High‑NA EUV‑Systems",
-    "Kapazitätserweiterungs‑Ankündigungen von Schlüssel‑Kunden (z. B. TSMC, Samsung)"
+    "Lieferung neuer High‑NA‑EUV‑Systeme im nächsten Quartal",
+    "Ausbau von TSMC‑ und Intel‑Fertigungsvolumen, das ASML‑Auslastung erhöht",
+    "Veröffentlichung der Q3‑Ergebnisse mit Fokus auf EUV‑Umsatz"
    ]
   },
   "SU.PA": {
@@ -544,11 +543,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "136.1 Mrd"
+     "137.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "18,4"
+     "18,6"
     ],
     [
      "Umsatzwachstum",
@@ -566,7 +565,7 @@
     ],
     [
      "Newsletter",
-     "in 9 Clustern"
+     "in 11 Clustern"
     ],
     [
      "Reddit",
@@ -593,11 +592,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "211.7 Mrd"
+     "211.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "30,3"
+     "30,2"
     ],
     [
      "Umsatzwachstum",
@@ -630,13 +629,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Mehrheit der Analysten (30 Kauf‑Empfehlungen) bewertet GEV positiv, gestützt durch starkes Umsatzwachstum von 27 % und ein Kursziel von 1.097 USD, das über dem aktuellen Kurs liegt. Das breite geografische Geschäft und das diversifizierte Segment‑Portfolio (Power, Wind, Electrification) reduzieren Risiko.",
-   "dagegen": "Insider‑Transaktionen zeigen ein negatives Signal: drei Verkäufe gegenüber nur einem Kauf, was auf Bedenken im Management hindeuten könnte. Das hohe erwartete KGV von 30,3 deutet auf eine teure Bewertung hin. Zudem fehlt breitere Markt‑ und Medienberichterstattung, was Unsicherheit über die zukünftige Performance erzeugt.",
-   "katalysatoren": [
-    "Q4‑2026 Ergebnisveröffentlichung",
-    "Inbetriebnahme neuer Offshore‑Windparks in Europa",
-    "Genehmigung für neues Kernkraft‑Projekt in den USA"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "CCJ": {
    "ticker": "CCJ",
@@ -646,7 +641,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "29.1 Mrd"
+     "29.0 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -788,186 +783,6 @@
  },
  "shorts": [
   {
-   "land": "NL",
-   "halter": "PDT Partners, LLC",
-   "emittent": "Signify N.V.",
-   "prozent": 1.29,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Citadel Advisors LLC",
-   "emittent": "Signify N.V.",
-   "prozent": 1.21,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Citadel Advisors LLC",
-   "emittent": "Signify N.V.",
-   "prozent": 1.19,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Citadel Advisors LLC",
-   "emittent": "Signify N.V.",
-   "prozent": 1.19,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Capital Fund Management S.A.",
-   "emittent": "IMCD N.V.",
-   "prozent": 0.88,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Jefferies Financial Group Inc.",
-   "emittent": "argenx SE",
-   "prozent": 0.7,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Citadel Securities (Europe) Limited",
-   "emittent": "Sif Holding N.V.",
-   "prozent": 0.68,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Millennium International Management LP",
-   "emittent": "DSM-Firmenich AG",
-   "prozent": 0.59,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Elliott Investment Management, L.P",
-   "emittent": "Shell plc",
-   "prozent": 0.53,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Citadel Securities (Europe) Limited",
-   "emittent": "NSI N.V.",
-   "prozent": 0.52,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Citadel Advisors LLC",
-   "emittent": "ASR Nederland N.V.",
-   "prozent": 0.52,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Marshall Wace LLP",
-   "emittent": "Randstad N.V.",
-   "prozent": 0.51,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "D. E. Shaw & Co., L.P.",
-   "emittent": "Akzo Nobel N.V.",
-   "prozent": 0.51,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Citadel Advisors LLC",
-   "emittent": "TomTom N.V.",
-   "prozent": 0.5,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "AQR Capital Management, LLC",
-   "emittent": "Adyen N.V.",
-   "prozent": 0.5,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "BlackRock Financial Management, Inc.",
-   "emittent": "Flow Traders Ltd.",
-   "prozent": 0.5,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "PDT Partners, LLC",
-   "emittent": "Theon International Plc",
-   "prozent": 0.49,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Citadel Advisors LLC",
-   "emittent": "TomTom N.V.",
-   "prozent": 0.49,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Citadel Advisors LLC",
-   "emittent": "TomTom N.V.",
-   "prozent": 0.48,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
-   "land": "NL",
-   "halter": "Acadian Asset Management LLC.",
-   "emittent": "Fugro N.V.",
-   "prozent": 0.47,
-   "datum": "",
-   "status": "neu",
-   "zuvor": null
-  },
-  {
    "land": "UK",
    "halter": "Anavio Capital Partners LLP",
    "emittent": "Canadian Overseas Petroleum Limited",
@@ -1056,10 +871,190 @@
    "datum": "2019-07-03",
    "status": "aufgestockt",
    "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 16.53,
+   "datum": "2019-06-28",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Citadel Securities GP LLC",
+   "emittent": "Biodexa Pharmaceuticals PLC",
+   "prozent": 16.48,
+   "datum": "2023-03-31",
+   "status": "aufgestockt",
+   "zuvor": 8.09
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 16.42,
+   "datum": "2019-07-01",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 16.41,
+   "datum": "2019-06-27",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 16.29,
+   "datum": "2019-06-26",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 16.16,
+   "datum": "2019-06-25",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 16.03,
+   "datum": "2019-06-24",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 15.9,
+   "datum": "2019-06-21",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 15.78,
+   "datum": "2019-06-20",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 15.65,
+   "datum": "2019-06-19",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 15.52,
+   "datum": "2019-06-18",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 15.17,
+   "datum": "2019-06-17",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 14.83,
+   "datum": "2019-06-14",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 14.49,
+   "datum": "2019-06-13",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 14.29,
+   "datum": "2019-06-12",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 14.08,
+   "datum": "2019-06-11",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 13.82,
+   "datum": "2019-06-10",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "GUEVOURA FUND LTD",
+   "emittent": "HAMMERSON PLC",
+   "prozent": 13.78,
+   "datum": "2020-09-24",
+   "status": "aufgestockt",
+   "zuvor": 0.57
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 13.68,
+   "datum": "2019-06-07",
+   "status": "aufgestockt",
+   "zuvor": 0.53
+  },
+  {
+   "land": "UK",
+   "halter": "Asia Research & Capital Management Ltd",
+   "emittent": "Premier Oil PLC",
+   "prozent": 13.5,
+   "datum": "2019-06-06",
+   "status": "aufgestockt",
+   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 20,
+  "neu_diese_woche": 0,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
@@ -1072,22 +1067,6 @@
  },
  "gespraech": [],
  "termine": [
-  {
-   "datum": "2026-12-22",
-   "zeit": "",
-   "region": "us",
-   "was": "FOMC Press Release",
-   "konsens": "",
-   "wucht": "hoch"
-  },
-  {
-   "datum": "2026-12-22",
-   "zeit": "",
-   "region": "us",
-   "was": "Monthly State Retail Sales",
-   "konsens": "",
-   "wucht": "hoch"
-  },
   {
    "datum": "2026-12-23",
    "zeit": "",
@@ -1167,8 +1146,24 @@
    "was": "FOMC Press Release",
    "konsens": "",
    "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-28",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2026-12-29",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 137,
+ "meldungen_gesamt": 133,
  "llm_aktiv": false
 }
