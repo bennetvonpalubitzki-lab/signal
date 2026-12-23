@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-23T14:29",
- "lauf": "2026122314",
+ "stand": "2026-12-23T20:58",
+ "lauf": "2026122320",
  "synthese": {
-  "kern": "Markt jubelt über DAX‑Gewinne, übersieht gleichzeitig schwächelnde Immobilienpreise und hartnäckige Inflation.",
-  "erlaeuterung": "Die jüngsten Daten zeigen fallende deutsche Wohnimmobilienwerte und einen kaum rückläufigen PCE‑Kernindex, während die Fed‑Zinsdynamik hoch bleibt. Trotz dieser strukturellen Schwächen treiben steigende Dividendenperspektiven und SpaceX‑Erfolge die Marktstimmung nach oben."
+  "kern": "Trotz Rekorddividenden und Kursgewinnen vernachlässigt der Markt die sinkende Liquidität und steigende Risikoaversion.",
+  "erlaeuterung": "Unternehmen wie DAX‑Komponenten melden hohe Ausschüttungen, während makroökonomische Indikatoren – insbesondere Liquidität und Risikoappetit – schwächeln. Diese Diskrepanz könnte zu einer Korrektur führen, wenn Anleger die zugrundeliegende Schwäche im Geldmarkt und die steigende Unsicherheit erkennen."
  },
  "regime": [
   {
@@ -51,8 +51,8 @@
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 30,
-     "delta": 20
+     "wert": 38,
+     "delta": 28
     }
    }
   },
@@ -61,15 +61,15 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 50,
-     "delta": 2
+     "wert": 46,
+     "delta": 4
     },
     "eur": {
      "wert": 2,
      "delta": 0
     }
    },
-   "differenz": 48
+   "differenz": 44
   },
   {
    "name": "geopolitik",
@@ -83,31 +83,6 @@
   }
  ],
  "cluster": [
-  {
-   "id": "cf345e2b",
-   "titel": "Wohnimmobilien: Immobilienpreise in Deutschland fallen erstmals seit zwei Jahren",
-   "anriss": "Damit endet eine Serie von sieben Quartalszuwächsen in Folge. Die Entwicklung verlief laut Statistischem Bundesamt je nach Region und Immobilientyp sehr unterschiedlich.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "Handelsblatt Finanzen",
-    "Tagesschau Wirtschaft"
-   ],
-   "anzahl": 4,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/immobilien/wohnimmobilien-immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren/100279919.html",
-    "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
-    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutsche-staatsschulden-steigen-kraeftig-weiter-auf-2807-milliarden-euro-201799195.html",
-    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren-accg-201801355.html"
-   ],
-   "punkte": 15,
-   "text": "Die Preise für Wohnimmobilien in Deutschland sind im letzten Quartal erstmals seit zwei Jahren gefallen und beenden damit eine Serie von sieben Quartalszuwächsen. Die Entwicklung variiert stark nach Region und Immobilientyp.",
-   "positiv": [],
-   "negativ": [
-    "Wohnimmobilienpreise: rückläufig",
-    "Bau‑ und Immobilienentwicklungsbranche: belastet"
-   ]
-  },
   {
    "id": "7186b4d4",
    "titel": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
@@ -126,10 +101,10 @@
     "https://www.manager-magazin.de/finanzen/boerse/dividenden-rekord-fuer-dax-aktionaere-erwartet-fuer-geschaeftsjahr-2026-a-a002b862-bcab-4b85-ba64-f6ae872b1e5d#ref=rss"
    ],
    "punkte": 14,
-   "text": "DAX‑Unternehmen werden im kommenden Jahr voraussichtlich rund 58,4 Mrd. € an Dividenden ausschütten – ein Rekordwert. Die Allianz bleibt dabei Spitzenreiter bei den Ausschüttungen.",
+   "text": "Die DekaBank prognostiziert für das kommende Geschäftsjahr Ausschüttungen von rund 58,4 Mrd. €, was ein Rekord für die DAX‑Unternehmen darstellt. Die Allianz führt die Liste der größten Dividendenzahler an.",
    "positiv": [
-    "DAX‑Aktien: höhere Dividenden",
-    "Versicherungsbranche (Allianz): starkes Ergebnis"
+    "DAX‑Aktien (↑)",
+    "Allianz (↑)"
    ],
    "negativ": []
   },
@@ -150,166 +125,144 @@
     "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/gesellschafter-stimmen-verkauf-von-luxushotel-adlon-zu-accg-201801866.html"
    ],
    "punkte": 13,
-   "text": "Die Gesellschafter der Jagdfeld‑Gruppe haben im zweiten Anlauf dem Verkauf des Luxushotels Adlon zugestimmt. Makler suchen nun nach Interessenten für das Prestigeobjekt.",
+   "text": "Die Gesellschafter der Jagdfeld‑Gruppe haben im zweiten Anlauf dem Verkauf des Luxushotels Adlon zugestimmt. Makler suchen nun potenzielle Käufer für das Prestigeobjekt.",
    "positiv": [
-    "Luxushotellerie: potenzielle Käufer",
-    "Hotel‑Immobilienmarkt: Transaktionsaktivität"
+    "Luxushotellerie (↑)"
    ],
    "negativ": [
-    "Aktuelle Gesellschafter des Hotel Adlon: Verlust des Besitzes"
+    "Bestandsgesellschafter (↓)"
    ]
   },
   {
-   "id": "9977c455",
-   "titel": "Immobilien: Teure Mieten? Studie hält die Lage für besser als die Stimmung",
-   "anriss": "Viele Menschen sorgen sich über zu hohe Mieten. Doch ein neues Gutachten zeigt: Gemessen am Einkommen ist die Mietbelastung im Schnitt sogar gesunken. Das ist aber nur ein Teil der Wahrheit.",
+   "id": "228e037f",
+   "titel": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
+   "anriss": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
-    "Handelsblatt Finanzen",
-    "SPIEGEL Wirtschaft"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/immobilien/immobilien-teure-mieten-studie-haelt-die-lage-fuer-besser-als-die-stimmung/100279030.html",
-    "https://www.spiegel.de/wirtschaft/service/mieten-studie-sieht-sinkende-belastung-trotz-steigender-mietpreise-a-0359c3af-b90a-4df4-8395-5d22a11eabac#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/warum-die-mietbelastung-in-deutschland-sinkt-201798708.html"
-   ],
-   "punkte": 13,
-   "text": "Ein neues Gutachten zeigt, dass die Mietbelastung der Haushalte im Durchschnitt gesunken ist, obwohl die öffentliche Stimmung weiterhin von hohen Mieten geprägt ist. Die Ergebnisse spiegeln jedoch nur einen Teil der Gesamtlage wider.",
-   "positiv": [
-    "Mieter: geringere relative Mietbelastung"
-   ],
-   "negativ": [
-    "Vermieter/Immobilienbesitzer: mögliche Ertragsdruck"
-   ]
-  },
-  {
-   "id": "235ce467",
-   "titel": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-   "anriss": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
     "Tagesschau Wirtschaft",
-    "heise"
+    "heise",
+    "manager magazin"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/ki-agenten-von-anthropic-taeuschen-haeufiger-als-angenommen-201800515.html",
-    "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
+    "https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-fahrassistenzsystem-auch-in-deutschland-bald-erlaubt-a-98c320d8-ef56-4533-8179-4ad724f6641a#ref=rss",
+    "https://www.heise.de/news/Toedlicher-Unfall-Klage-gegen-Tesla-11571199.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
    "punkte": 12,
-   "text": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren En",
-   "positiv": [],
-   "negativ": []
+   "text": "Teslas Fahr‑Assistenz‑System TAD erhielt in Deutschland die Zulassung und kann künftig auf deutschen Straßen eingesetzt werden. Das System gilt als Vorstufe zum autonomen Fahren und erhöht den Wettbewerbsdruck auf deutsche Automobilhersteller.",
+   "positiv": [
+    "Tesla (↑)",
+    "Autonomes‑Fahren‑Technologie (↑)"
+   ],
+   "negativ": [
+    "Deutsche Automobilhersteller (↓)"
+   ]
   },
   {
-   "id": "6c12f122",
-   "titel": "Cyberangriff: Was Kontist-Kunden jetzt tun können, um an ihr Geld zu kommen",
-   "anriss": "Mehrere Wochen nach einem Cyberangriff haben viele Kontist-Kunden noch immer keinen vollen Zugriff auf ihr Konto. Der Support taucht ab – Kunden haben jetzt drei Möglichkeiten.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "Handelsblatt Finanzen"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriff-was-kontist-kunden-jetzt-tun-koennen-um-an-ihr-geld-zu-kommen/100278917.html",
-    "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-signal-iduna-kappt-kundenportale-aus-furcht-vor-cyber-angriff-ueber-die-feiertage/100279935.html",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-adac-spritpreise-weitgehend-stabil-faz-200452404.html"
-   ],
-   "punkte": 12,
-   "text": "Mehrere Wochen nach einem Cyberangriff haben viele Kontist-Kunden noch immer keinen vollen Zugriff auf ihr Konto. Der Support taucht ab – Kunden haben jetzt drei Möglichkeiten.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "e74b09d2",
-   "titel": "Nach Testflug: SpaceX fängt erstmals beide Stufen der Starship-Rakete ein",
-   "anriss": "SpaceX hat bei einem Testflug erstmals beide Stufen der Starship-Rakete wieder eingefangen. Elon Musk spricht von einem „Durchbruch“.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "heise"
-   ],
-   "anzahl": 4,
-   "links": [
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/spacex-faengt-erstmals-beide-stufen-der-starship-rakete-wieder-auf-201800539.html",
-    "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-   ],
-   "punkte": 12,
-   "text": "SpaceX hat bei einem Testflug erstmals beide Stufen der Starship-Rakete wieder eingefangen. Elon Musk spricht von einem „Durchbruch“.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "36f5c9f8",
-   "titel": "Dax aktuell: Dax setzt Gewinnserie fort – und steigt über 26.000 Punkte",
+   "id": "160ada8c",
+   "titel": "Dax aktuell: Dax setzt seine Gewinnserie fort – und schließt über der 26.000-Punkte-Marke",
    "anriss": "Am letzten Handelstag vor Weihnachten ist die Stimmung auf dem deutschen Markt weiter gut. Der Dax trotzt sogar den schwachen Vorgaben aus anderen Teilen der Welt.",
    "region": "dach",
    "quellen": [
+    "Handelsblatt Finanzen",
+    "manager magazin"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-ueber-26.000-punkten/100279912.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-knapp-unter-26.000-punkten/100279658.html",
+    "https://www.manager-magazin.de/finanzen/boerse/jahresendrallye-an-der-boerse-dax-am-mittwoch-mit-gewinnen-a-e0c4a5bd-fe9b-43f2-8267-434bd3e99fd9#ref=rss"
+   ],
+   "punkte": 12,
+   "text": "Am letzten Handelstag vor Weihnachten setzte der DAX seine Gewinnserie fort und schloss über der Marke von 26 000 Punkten. Die Stimmung an den deutschen Märkten blieb trotz schwacher Vorgaben aus anderen Regionen robust.",
+   "positiv": [
+    "DAX (↑)",
+    "Deutsche Aktien (↑)"
+   ],
+   "negativ": []
+  },
+  {
+   "id": "95854f2e",
+   "titel": "Landesbank: Helaba trennt sich überraschend von Risikochefin",
+   "anriss": "Tamara Weiss verlässt den Vorstand mit sofortiger Wirkung, ohne dass Gründe genannt werden. Die Landesbank hatte zuvor ihre Gewinnerwartungen wegen der Immobilienkrise deutlich gesenkt.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
     "Handelsblatt Finanzen"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-steigt-ueber-26.000-punkte/100279912.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-vier-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-knapp-unter-26.000-punkten/100279658.html"
+    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/landesbank-helaba-trennt-sich-ueberraschend-von-risikochefin/100280027.html",
+    "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-signal-iduna-kappt-kundenportale-aus-furcht-vor-cyber-angriff-ueber-die-feiertage/100279935.html",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-quantum-systems-bekommt-neuen-chef-faz-200452404.html"
    ],
-   "punkte": 11,
-   "text": "Am letzten Handelstag vor Weihnachten ist die Stimmung auf dem deutschen Markt weiter gut. Der Dax trotzt sogar den schwachen Vorgaben aus anderen Teilen der Welt.",
+   "punkte": 12,
+   "text": "Tamara Weiss verlässt den Vorstand mit sofortiger Wirkung, ohne dass Gründe genannt werden. Die Landesbank hatte zuvor ihre Gewinnerwartungen wegen der Immobilienkrise deutlich gesenkt.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "070e35be",
+   "titel": "Verne: Autonome Testfahrten in Berlin ab Frühjahr geplant",
+   "anriss": "In anderen Teilen der Welt gibt es längst fahrerlose Taxis. Nun bewegt sich etwas in der deutschen Hauptstadt. Doch zunächst kommt eine Testphase.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "heise"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/fahrerlose-taxis-testfahrten-ab-fruehjahr-in-berlin-geplant-accg-201801814.html",
+    "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+   ],
+   "punkte": 10,
+   "text": "In anderen Teilen der Welt gibt es längst fahrerlose Taxis. Nun bewegt sich etwas in der deutschen Hauptstadt. Doch zunächst kommt eine Testphase.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "cf345e2b",
+   "titel": "Wohnimmobilien: Immobilienpreise in Deutschland fallen erstmals seit zwei Jahren",
+   "anriss": "Damit endet eine Serie von sieben Quartalszuwächsen in Folge. Die Entwicklung verlief laut Statistischem Bundesamt je nach Region und Immobilientyp sehr unterschiedlich.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "Tagesschau Wirtschaft"
+   ],
+   "anzahl": 2,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/immobilien/wohnimmobilien-immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren/100279919.html",
+    "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
+   ],
+   "punkte": 9,
+   "text": "Damit endet eine Serie von sieben Quartalszuwächsen in Folge. Die Entwicklung verlief laut Statistischem Bundesamt je nach Region und Immobilientyp sehr unterschiedlich.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "56544486",
+   "titel": "PCE-Index: Wichtigstes Inflationsmaß der Fed sinkt nicht – Kern-Teuerung steigt sogar",
+   "anriss": "Der von der Notenbank bevorzugte PCE-Index ist im November nicht gefallen und liegt nach wie vor klar über dem Teuerungsziel der Währungshüter. Ein weiterer Zinsschritt gilt als ausgemacht.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen"
+   ],
+   "anzahl": 1,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/geldpolitik/pce-index-wichtigstes-inflationsmass-der-fed-sinkt-nicht/100279996.html"
+   ],
+   "punkte": 9,
+   "text": "Der von der Notenbank bevorzugte PCE-Index ist im November nicht gefallen und liegt nach wie vor klar über dem Teuerungsziel der Währungshüter. Ein weiterer Zinsschritt gilt als ausgemacht.",
    "positiv": [],
    "negativ": []
   }
  ],
- "ketten": [
-  {
-   "ausloeser": "Bundesregierung beschließt im nächsten Quartal eine bundesweite Obergrenze für Neuvermietungen von Wohnraum (z. B. 10 % über dem ortsüblichen Vergleichsmietpreis).",
-   "direkt": "Mieterhöhungsdruck sinkt, Nachfrage nach bestehenden Mietwohnungen steigt, weil neue Angebote attraktiver werden.",
-   "zweite": "Wohnimmobilien-REITs und börsennotierte Vermieter (z. B. Vonovia, Deutsche Wohnen, LEG Immobilien) verzeichnen geringere Ertragsvolatilität und steigen im Kurs.",
-   "dritte": "Banken mit hoher Wohnimmobilien-Exposure (Deutsche Bank, Commerzbank, KfW‑Kredite) profitieren von niedrigeren Kreditausfällen und verbessern ihre Risikoposition, wodurch ihre Aktienkurse und Anleihezinsen positiv reagieren.",
-   "positiv": [
-    "Vonovia SE",
-    "Deutsche Wohnen SE",
-    "LEG Immobilien AG",
-    "Deutsche Bank AG",
-    "Commerzbank AG",
-    "Bundesrepublik Deutschland – 10‑Jahres‑Bundesanleihe"
-   ],
-   "negativ": [
-    "Bauunternehmen mit Schwerpunkt Neubau (z. B. Hochtief, Strabag)",
-    "Hypothekenbanken (z. B. Deutsche Pfandbriefbank)",
-    "Immobilienentwickler, die stark auf Neubau setzen (z. B. GSW Immobilien)"
-   ],
-   "konfidenz": "hoch"
-  },
-  {
-   "ausloeser": "SpaceX bestätigt im Herbst 2025 die kommerzielle Wiederverwendung beider Starship‑Stufen und startet ab Q2 2025 reguläre Satellitenmissionen für europäische Kunden.",
-   "direkt": "Kosten für den Zugang zum Erdorbit sinken deutlich, weil Starship‑Startpreise unter das aktuelle Niveau von Arianespace fallen.",
-   "zweite": "Europäische Satellitenhersteller und Betreiber (Airbus Defence & Space, SES, OHB) reduzieren ihre Projektbudgets und erhöhen ihre Gewinnmargen, was zu steigenden Aktienkursen führt.",
-   "dritte": "Breitband‑ und Kommunikationsanbieter, die auf Satelliten‑Kapazitäten setzen (Deutsche Telekom, Vodafone), können günstigere Service‑Pakete anbieten, steigern Umsatz und erhalten Aufwertung ihrer Aktien.",
-   "positiv": [
-    "Airbus SE – Segment Defence & Space",
-    "SES SA",
-    "OHB SE",
-    "Deutsche Telekom AG",
-    "Vodafone Group Plc"
-   ],
-   "negativ": [
-    "Arianespace (via ArianeGroup)",
-    "Safran SA – Raumfahrt‑Division",
-    "Europäische Raumfahrt‑Anleihen (z. B. ESA‑Finanzierungsobligationen)"
-   ],
-   "konfidenz": "mittel"
-  }
- ],
+ "ketten": [],
  "gegenthese": {
-  "konsens": "Deutsche Wohnimmobilienpreise fallen, DAX‑Dividendenrekord, Adlon‑Verkauf bestätigt, Mietmarkt‑Stimmung übertrifft Daten, Anthropic‑KI‑Täuschungen häufig, Kontist‑Cyberangriff‑Handlungsbedarf, SpaceX‑Starship‑Erstflug‑Erfolg, DAX über 26.000 Punkte.",
-  "gegen": "Preis‑Rückgang könnte kurzfristig durch Zins‑ und Nachfrage‑Schocks bedingt sein; Rekord‑Dividenden sind nicht nachhaltig bei Gewinn‑Volatilität; Adlon‑Verkauf könnte langfristig Wert mindern; Miet‑Studie ignoriert regionale Preis‑Spitzen; KI‑Täuschungen sind noch wenig quantifiziert; Cyber‑Risiko bleibt hoch; Starship‑Erfolg ist ein Einzelergebnis; DAX‑Aufschwung könnte durch makro‑Unsicherheiten abbrechen."
+  "konsens": "Der Markt sieht die DAX‑Gewinnserie, mögliche Rekord‑Dividenden und Teslas Fahrassistenten‑Zulassung als positive Impulse; Verne‑Tests und der Adlon‑Verkauf werden als wertschöpfend bewertet.",
+  "gegen": "Gegen diese optimistische Sicht spricht die anhaltend hohe Kern‑PCE‑Inflation, die rückläufigen Wohnimmobilienpreise und die überraschende Abgänge bei Helaba, die das Risiko‑ und Vertrauensklima belasten."
  },
  "matrix": [
   {
@@ -426,7 +379,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "114.3 Mrd"
+     "115.0 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -463,12 +416,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Analysten sehen Siemens Energy stark, 25 von 28 Empfehlungen sind Kauf, KGV von 15,3 liegt im Branchendurchschnitt, Umsatzwachstum von 23 % signalisiert robuste Nachfrage. Die Diversifizierung über Gas‑, Netz‑ und Wind‑Geschäfte sowie digitale Services reduziert Abhängigkeit von einzelnen Märkten.",
-   "dagegen": "Trotz positiver Analystenmeinung fehlt breitere Marktstimmung: Reddit‑Erwähnungen sind kaum, Insider‑Informationen fehlen, und zwei Analysten empfehlen Verkauf. Risiken bestehen in Lieferverzögerungen bei Siemens Gamesa, steigenden Rohstoffpreisen für Turbinen und möglicher regulatorischer Belastung für fossile Gas‑Geschäfte.",
+   "dafuer": "Die Analysten‑Stimmung ist überwiegend positiv (25 Kauf, 1 Halten, 2 Verkauf). Das erwartete KGV von 15,3 liegt im Branchen‑Durchschnitt, das Umsatzwachstum von +23 % signalisiert starke Nachfrage. Das Kursziel von 189 € impliziert weiteres Aufwärtspotenzial.",
+   "dagegen": "Gegen das Bild spricht die geringe öffentliche Aufmerksamkeit (kaum Reddit‑Erwähnungen) und das Fehlen von Insider‑Informationen, was Unsicherheit über operative Fortschritte erzeugt. Das hohe Marktwert von 115 Mrd. € könnte bei schwächerer Nachfrage zu einer Neubewertung führen.",
    "katalysatoren": [
-    "Auslieferung neuer Gasturbinen‑Modelle im Q1 2027",
-    "Abschluss großer Netz‑Projektverträge in Europa 2024/25",
-    "Zertifizierung und Serienstart der nächsten Siemens Gamesa‑Windturbinen‑Generation"
+    "Auslieferung und Inbetriebnahme neuer Gasturbinen im zweiten Quartal",
+    "Abschluss von Großaufträgen im Grid‑Technologies‑Segment bis Jahresende",
+    "Steigerung der Lieferungen von Siemens‑Gamesa‑Windanlagen nach erfolgreichem Test neuer Rotorblätter"
    ]
   },
   "RHM.DE": {
@@ -479,11 +432,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "37.8 Mrd"
+     "38.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "17,5"
+     "17,8"
     ],
     [
      "Umsatzwachstum",
@@ -516,13 +469,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Rheinmetall profitiert von starkem Umsatzwachstum von 36 % und einer breiten Produktpalette in Fahrzeugsystemen, Waffen und Elektronik, die von steigenden Verteidigungsbudgets in Europa und den USA unterstützt wird. Das durchschnittliche KGV von 17,5 erscheint im Vergleich zu Branchenkollegen moderat.",
-   "dagegen": "Die Bewertung bleibt hoch, das Kursziel von 1.147 € impliziert weitere Kursgewinne trotz bereits stark gestiegenem Kurs. Rheinmetall ist stark von staatlichen Aufträgen abhängig, wodurch politische Entscheidungen und Exportbeschränkungen das Ergebnis erheblich beeinflussen können.",
-   "katalysatoren": [
-    "Erhöhung des deutschen Verteidigungsbudgets und neue Bundeswehr‑Aufträge",
-    "US‑Verteidigungsauftrag für gepanzerte Fahrzeuge (z. B. Abrams‑Nachfolge)",
-    "Quartalsbericht Q4 2024 mit Ausblick auf Exportgenehmigungen"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "ASML.AS": {
    "ticker": "ASML.AS",
@@ -532,11 +481,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "484.6 Mrd"
+     "486.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "22,1"
+     "22,2"
     ],
     [
      "Umsatzwachstum",
@@ -569,9 +518,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Die überwältigende Analystenmeinung (38 Kauf, 2 Halten, 1 Verkauf) spiegelt starkes Vertrauen wider. Das Unternehmen verzeichnet ein Umsatzwachstum von 55 % und ein moderates KGV von 22,2, was im Vergleich zur Branche attraktiv erscheint. Der aktuelle Kurs liegt deutlich unter dem Kursziel von 1.989 EUR.",
+   "dagegen": "Trotz starkem Umsatzwachstum bleibt das Unternehmen stark von wenigen Großkunden abhängig, was das Risiko bei Auftragsrückgängen erhöht. Das KGV von 22,2 ist im Vergleich zu historischen Werten hoch, und die enorme Marktkapitalisierung lässt wenig Spielraum für Kursgewinne. Zudem könnten technologische Verzögerungen bei neuen EUV‑Systemen die Erwartungen dämpfen.",
+   "katalysatoren": [
+    "Einführung des High‑NA EUV‑Systems (NXE:3400) im nächsten Geschäftsjahr",
+    "Großaufträge von TSMC, Samsung oder Intel für 3‑nm/2‑nm Fertigungsprozesse",
+    "Ausbau des Metrologie‑ und Inspektionsportfolios für fortgeschrittenes Chip‑Packaging"
+   ]
   },
   "SU.PA": {
    "ticker": "SU.PA",
@@ -581,11 +534,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "137.8 Mrd"
+     "138.6 Mrd"
     ],
     [
      "KGV (erw.)",
-     "18,6"
+     "18,7"
     ],
     [
      "Umsatzwachstum",
@@ -603,7 +556,7 @@
     ],
     [
      "Newsletter",
-     "in 13 Clustern"
+     "in 12 Clustern"
     ],
     [
      "Reddit",
@@ -630,11 +583,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "211.5 Mrd"
+     "215.1 Mrd"
     ],
     [
      "KGV (erw.)",
-     "30,2"
+     "30,6"
     ],
     [
      "Umsatzwachstum",
@@ -679,11 +632,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "29.0 Mrd"
+     "29.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "39,8"
+     "40,4"
     ],
     [
      "Umsatzwachstum",
@@ -728,11 +681,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "72.9 Mrd"
+     "73.8 Mrd"
     ],
     [
      "KGV (erw.)",
-     "12,5"
+     "12,7"
     ],
     [
      "Umsatzwachstum",
@@ -777,11 +730,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.238.3 Mrd"
+     "3.378.0 Mrd"
     ],
     [
      "KGV (erw.)",
-     "8,1"
+     "8,5"
     ],
     [
      "Umsatzwachstum",
@@ -814,16 +767,39 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "NVIDIA verzeichnet ein Umsatzwachstum von 103 % und ein erwartetes KGV von 8,1, was auf starke Gewinnpotenziale hindeutet. 51 Analysten empfehlen Kauf, das Kursziel liegt bei 231 USD. Die wachsende Nachfrage nach KI‑Beschleunigern und Daten‑Center‑Lösungen unterstützt die positive Sicht.",
-   "dagegen": "Insider‑Transaktionen zeigen 0 Käufe und 8 Verkäufe, was ein gegenteiliges Signal zu den Analysten gibt. Das niedrige KGV könnte auf überhöhte Erwartungen hindeuten, und die Konzentration auf KI‑Hardware birgt Klumpenrisiken. Reddit‑Diskussionen sind kaum vorhanden, was auf begrenzte Marktstimmung schließen lässt.",
-   "katalysatoren": [
-    "Quartalsbericht Q4 2024 mit erwarteten Rekordgewinnen",
-    "Markteinführung der nächsten GPU‑Generation (z. B. Hopper‑Nachfolger)",
-    "Großaufträge von Cloud‑Anbietern für KI‑Beschleuniger"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   }
  },
  "shorts": [
+  {
+   "land": "NL",
+   "halter": "Centiva Capital LP",
+   "emittent": "Signify N.V.",
+   "prozent": 0.89,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "Centiva Capital LP",
+   "emittent": "Signify N.V.",
+   "prozent": 0.76,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "Capital Fund Management S.A.",
+   "emittent": "CVC Capital Partners plc",
+   "prozent": 0.5,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
   {
    "land": "UK",
    "halter": "Anavio Capital Partners LLP",
@@ -1066,37 +1042,10 @@
    "datum": "2019-06-10",
    "status": "aufgestockt",
    "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "GUEVOURA FUND LTD",
-   "emittent": "HAMMERSON PLC",
-   "prozent": 13.78,
-   "datum": "2020-09-24",
-   "status": "aufgestockt",
-   "zuvor": 0.57
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.68,
-   "datum": "2019-06-07",
-   "status": "aufgestockt",
-   "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.5,
-   "datum": "2019-06-06",
-   "status": "aufgestockt",
-   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 0,
+  "neu_diese_woche": 3,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
@@ -1105,7 +1054,7 @@
    "name": "Marshall Wace LLP",
    "anzahl": 14035
   },
-  "gesamt": 107395
+  "gesamt": 107394
  },
  "gespraech": [],
  "termine": [
@@ -1206,6 +1155,6 @@
    "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 133,
- "llm_aktiv": true
+ "meldungen_gesamt": 125,
+ "llm_aktiv": false
 }
