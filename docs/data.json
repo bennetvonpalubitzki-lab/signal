@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-24T14:30",
- "lauf": "2026122414",
+ "stand": "2026-12-24T20:56",
+ "lauf": "2026122420",
  "synthese": {
-  "kern": "Der Tag verbindet regulatorische Eingriffe in Tech und sinkende Energieeinnahmen, während Märkte den regulatorischen Gegenwind unterschätzen.",
-  "erlaeuterung": "EU‑Datenschutzverbote für Meta‑Brillen und Forderungen nach KI‑Regulierung zeigen steigenden politischen Druck auf digitale Produkte. Gleichzeitig sinken Russlands Öl‑ und Gaseinnahmen sowie Zentralbank‑Goldverkäufe, was die erwarteten Erträge aus Rohstoffen reduziert."
+  "kern": "Markt fokussiert US‑Rally, übersieht regulatorische Eingriffe und sinkende Energieeinnahmen als Gegenwind.",
+  "erlaeuterung": "Während die US‑Börsen im Plus schließen, treiben neue Regulierungen im Technologiesektor und rückläufige russische Energieerlöse Unsicherheit. Diese Faktoren könnten die aktuelle Marktstimmung bald dämpfen."
  },
  "regime": [
   {
@@ -36,23 +36,23 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 54,
-     "delta": -11
+     "wert": 56,
+     "delta": -9
     },
     "eur": {
-     "wert": 69,
-     "delta": -2
+     "wert": 70,
+     "delta": -1
     }
    },
-   "differenz": 15
+   "differenz": 14
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 40,
-     "delta": 23
+     "wert": 44,
+     "delta": 27
     }
    }
   },
@@ -61,15 +61,15 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 46,
-     "delta": 4
+     "wert": 47,
+     "delta": 6
     },
     "eur": {
      "wert": 2,
      "delta": 0
     }
    },
-   "differenz": 44
+   "differenz": 45
   },
   {
    "name": "geopolitik",
@@ -83,48 +83,6 @@
   }
  ],
  "cluster": [
-  {
-   "id": "5ee8a97c",
-   "titel": "Meta Glasses Banned in the Netherlands",
-   "anriss": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 342 # Comments: 57",
-   "region": "global",
-   "quellen": [
-    "Hacker News Top"
-   ],
-   "anzahl": 12,
-   "links": [
-    "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-    "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-    "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-    "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-    "https://www.fermionresearch.com/research/neutrino-2/"
-   ],
-   "punkte": 14,
-   "text": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 342 # Comments: 57",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "66ca4972",
-   "titel": "Gold: Australien verkauft Gold: Gibt es eine Trendwende bei den Zentralbanken?",
-   "anriss": "Die Zentralbanken haben mit ihren rekordhohen Goldkäufen seit 2022 den Goldpreis gestützt. Nun hat die australische Notenbank in großem Stil Gold verkauft. Ist dies das Ende eines Trends?",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen",
-    "SPIEGEL Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/gold-australien-verkauft-gold-trendwende-bei-zentralbanken/100278977.html",
-    "https://www.spiegel.de/wirtschaft/hacker-angriffe-auf-banken-wie-viel-bargeld-sollte-man-zu-hause-haben-a-e247f2de-034f-4666-8caf-b8232fe08e8f#ref=rss",
-    "https://www.manager-magazin.de/finanzen/boerse/wann-wird-sich-gold-wieder-erholen-a-17399397-ab44-4aaf-af20-c4928d22e146#ref=rss"
-   ],
-   "punkte": 13,
-   "text": "Die Zentralbanken haben mit ihren rekordhohen Goldkäufen seit 2022 den Goldpreis gestützt. Nun hat die australische Notenbank in großem Stil Gold verkauft. Ist dies das Ende eines Trends?",
-   "positiv": [],
-   "negativ": []
-  },
   {
    "id": "50a290ed",
    "titel": "Luxushotel: Gesellschafter stimmen doch noch für Verkauf des Hotel Adlon",
@@ -143,6 +101,27 @@
    ],
    "punkte": 13,
    "text": "Erst im zweiten Anlauf gelingt es der Jagdfeld-Gruppe, die Gesellschafter zum Verkauf zu bewegen. Nun suchen Makler nach Interessenten, die das Prestigeobjekt übernehmen wollen.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "28e948b3",
+   "titel": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
+   "anriss": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
+    "https://www.spiegel.de/wirtschaft/soziales/pflegekosten-wirtschaftsweise-monika-schnitzer-haelt-hausverkauf-fuer-pflege-fuer-zumutbar-a-f215dd8b-16b0-4aee-b1c0-c49620361c40#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/chefin-der-wirtschaftsweisen-fuer-schaerfere-pflegereform-haus-verkauf-ist-zumutbar-accg-201804549.html"
+   ],
+   "punkte": 12,
+   "text": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
    "positiv": [],
    "negativ": []
   },
@@ -168,8 +147,8 @@
    "negativ": []
   },
   {
-   "id": "e7ad2078",
-   "titel": "Smart Glasses: Niederlande verbieten Verkauf von Metas KI-Brillen aus Datenschutzgründen",
+   "id": "f3342323",
+   "titel": "Smart Glasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
    "anriss": "Niederländische Richter haben den Verkauf von Metas KI-Brillen untersagt. Die Geräte seien eine unzumutbare Bedrohung für die Privatsphäre. Bei einem Verstoß drohen dem Konzern 100.000 Euro Bußgeld – je Tag.",
    "region": "dach",
    "quellen": [
@@ -179,7 +158,7 @@
    ],
    "anzahl": 3,
    "links": [
-    "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss",
+    "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss",
     "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-faz-200452404.html",
     "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
@@ -210,57 +189,127 @@
    "negativ": []
   },
   {
-   "id": "7186b4d4",
-   "titel": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
-   "anriss": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz.",
+   "id": "a26f2d73",
+   "titel": "Dow, S&P 500, Nasdaq: Weihnachts-Rally an der Wall Street – US-Märkte schließen im Plus",
+   "anriss": "Nachdem der Dow Jones am Mittwoch über der 50.000-Punkte-Marke schloss, verlief auch der Handel an Heiligabend positiv. Im Fokus steht der Handelsfrieden zwischen China und den USA.",
    "region": "dach",
    "quellen": [
-    "Tagesschau Wirtschaft",
-    "manager magazin"
+    "Handelsblatt Finanzen"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
-    "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
-    "https://www.manager-magazin.de/finanzen/boerse/dividenden-rekord-fuer-dax-aktionaere-erwartet-fuer-geschaeftsjahr-2026-a-a002b862-bcab-4b85-ba64-f6ae872b1e5d#ref=rss"
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-weihnachts-rally-an-der-wall-street-us-maerkte-schliessen-im-plus/100280145.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-dow-jones-steigt-ueber-50.000-punkte-seltene-erden-aktien-legen-zu/100279949.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-ueber-26.000-punkten/100279912.html"
    ],
-   "punkte": 10,
-   "text": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz.",
+   "punkte": 11,
+   "text": "Nachdem der Dow Jones am Mittwoch über der 50.000-Punkte-Marke schloss, verlief auch der Handel an Heiligabend positiv. Im Fokus steht der Handelsfrieden zwischen China und den USA.",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "cf345e2b",
-   "titel": "Wohnimmobilien: Immobilienpreise in Deutschland fallen erstmals seit zwei Jahren",
-   "anriss": "Damit endet eine Serie von sieben Quartalszuwächsen in Folge. Die Entwicklung verlief laut Statistischem Bundesamt je nach Region und Immobilientyp sehr unterschiedlich.",
+   "id": "5154f152",
+   "titel": "Musterdepot – Zukunftsdepot: Die Aktien dieser drei Versicherer könnten von KI profitieren",
+   "anriss": "In der Versicherungsbranche sind die Vorsteuergewinne seit 2005 langsamer gewachsen als die Prämieneinnahmen. Künstliche Intelligenz könnte das ändern.",
    "region": "dach",
    "quellen": [
     "Handelsblatt Finanzen",
-    "Tagesschau Wirtschaft"
+    "SPIEGEL Wirtschaft"
    ],
    "anzahl": 2,
    "links": [
-    "https://www.handelsblatt.com/finanzen/immobilien/wohnimmobilien-immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren/100279919.html",
-    "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
+    "https://www.handelsblatt.com/finanzen/anlagestrategie/musterdepots/musterdepot-die-aktien-dieser-drei-versicherer-koennten-von-ki-profitieren/100274832.html",
+    "https://www.spiegel.de/wirtschaft/rente-beamte-in-die-rentenversicherung-hohe-huerden-nutzen-fuer-spaetere-generationen-a-241c244b-a86d-4a01-8388-c08086fc8792#ref=rss"
    ],
    "punkte": 9,
-   "text": "Damit endet eine Serie von sieben Quartalszuwächsen in Folge. Die Entwicklung verlief laut Statistischem Bundesamt je nach Region und Immobilientyp sehr unterschiedlich.",
+   "text": "In der Versicherungsbranche sind die Vorsteuergewinne seit 2005 langsamer gewachsen als die Prämieneinnahmen. Künstliche Intelligenz könnte das ändern.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "29842507",
+   "titel": "USA: Emirate ziehen sich aus Trumps Krypto-Firma zurück",
+   "anriss": "Die Vereinigten Arabischen Emirate hielten 49 Prozent an der von Trump und seinen Söhnen gegründeten World Liberty Financial. Vor dem Machtwechsel im US-Kongress geht der Anteil an eine Stiftung.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "SPIEGEL Wirtschaft"
+   ],
+   "anzahl": 2,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/usa-emirate-ziehen-sich-aus-trumps-krypto-firma-zurueck/100280046.html",
+    "https://www.spiegel.de/wirtschaft/world-liberty-financial-emirate-ziehen-sich-aus-donald-trumps-krypto-firma-zurueck-a-95c2ee93-e0ab-4622-aba1-98f41c6a2844#ref=rss"
+   ],
+   "punkte": 9,
+   "text": "Die Vereinigten Arabischen Emirate hielten 49 Prozent an der von Trump und seinen Söhnen gegründeten World Liberty Financial. Vor dem Machtwechsel im US-Kongress geht der Anteil an eine Stiftung.",
    "positiv": [],
    "negativ": []
   }
  ],
  "ketten": [],
  "gegenthese": {
-  "konsens": "Die Märkte haben die meisten Meldungen bereits eingepreist, erwarten stabile DAX‑Dividenden, sehen den Verkauf des Hotel Adlon als realistisch und bewerten den Rückgang der deutschen Wohnimmobilienpreise als vorübergehend.",
-  "gegen": "Gegenargument: Die Daten zu Zentralbank‑Goldkäufen sind dünn, das Verbot von Meta‑Brillen könnte Datenschutz‑Risiken erhöhen, und KI‑Regulierungsbestrebungen von Altman könnten zukünftige Gewinne belasten."
+  "konsens": "Die aktuelle Stimmung ist überwiegend positiv: Der Adlon‑Verkauf wird als Entlastung gesehen, steigende Spritpreise treiben Inflation, Tesla‑Assistenz stärkt EV‑Markt, US‑Weihnachtsrally beflügelt Aktien, KI‑Versicherer gelten als Wachstumschancen.",
+  "gegen": "Gegenargument: Höhere Spritpreise erhöhen Kosten, regulatorische Unsicherheiten bei KI‑Brillen und Krypto, mögliche Überbewertung von KI‑Aktien und Rechtsstreit um Meta‑Verkauf könnten die Märkte belasten."
  },
  "matrix": [
   {
+   "ticker": "SU.PA",
+   "name": "SCHNEIDER ELECTRIC SE",
+   "region": "eu",
+   "quellen": {
+    "Analysten": 1,
+    "Newsletter": 0,
+    "Reddit": 0,
+    "Insider": 0,
+    "Shorts": -1
+   },
+   "gruppe": "divergenz"
+  },
+  {
+   "ticker": "GEV",
+   "name": "GE Vernova Inc.",
+   "region": "us",
+   "quellen": {
+    "Analysten": 1,
+    "Newsletter": 0,
+    "Reddit": 0,
+    "Insider": -1,
+    "Shorts": 0
+   },
+   "gruppe": "divergenz"
+  },
+  {
+   "ticker": "FCX",
+   "name": "Freeport-McMoRan, Inc.",
+   "region": "us",
+   "quellen": {
+    "Analysten": 1,
+    "Newsletter": 0,
+    "Reddit": 0,
+    "Insider": -1,
+    "Shorts": 0
+   },
+   "gruppe": "divergenz"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corporation",
+   "region": "us",
+   "quellen": {
+    "Analysten": 1,
+    "Newsletter": 0,
+    "Reddit": 0,
+    "Insider": -1,
+    "Shorts": 0
+   },
+   "gruppe": "divergenz"
+  },
+  {
    "ticker": "ENR.DE",
-   "name": "ENR.DE",
+   "name": "Siemens Energy AG             N",
    "region": "dach",
    "quellen": {
-    "Analysten": 0,
+    "Analysten": 1,
     "Newsletter": 0,
     "Reddit": 0,
     "Insider": 0,
@@ -270,10 +319,10 @@
   },
   {
    "ticker": "RHM.DE",
-   "name": "RHM.DE",
+   "name": "RHEINMETALL AG                I",
    "region": "dach",
    "quellen": {
-    "Analysten": 0,
+    "Analysten": 1,
     "Newsletter": 0,
     "Reddit": 0,
     "Insider": 0,
@@ -283,36 +332,10 @@
   },
   {
    "ticker": "ASML.AS",
-   "name": "ASML.AS",
+   "name": "ASML HOLDING",
    "region": "eu",
    "quellen": {
-    "Analysten": 0,
-    "Newsletter": 0,
-    "Reddit": 0,
-    "Insider": 0,
-    "Shorts": 0
-   },
-   "gruppe": "gemischt"
-  },
-  {
-   "ticker": "SU.PA",
-   "name": "SU.PA",
-   "region": "eu",
-   "quellen": {
-    "Analysten": 0,
-    "Newsletter": 0,
-    "Reddit": 0,
-    "Insider": 0,
-    "Shorts": -1
-   },
-   "gruppe": "gemischt"
-  },
-  {
-   "ticker": "GEV",
-   "name": "GEV",
-   "region": "us",
-   "quellen": {
-    "Analysten": 0,
+    "Analysten": 1,
     "Newsletter": 0,
     "Reddit": 0,
     "Insider": 0,
@@ -322,36 +345,10 @@
   },
   {
    "ticker": "CCJ",
-   "name": "CCJ",
+   "name": "Cameco Corporation",
    "region": "us",
    "quellen": {
-    "Analysten": 0,
-    "Newsletter": 0,
-    "Reddit": 0,
-    "Insider": 0,
-    "Shorts": 0
-   },
-   "gruppe": "gemischt"
-  },
-  {
-   "ticker": "FCX",
-   "name": "FCX",
-   "region": "us",
-   "quellen": {
-    "Analysten": 0,
-    "Newsletter": 0,
-    "Reddit": 0,
-    "Insider": 0,
-    "Shorts": 0
-   },
-   "gruppe": "gemischt"
-  },
-  {
-   "ticker": "NVDA",
-   "name": "NVDA",
-   "region": "us",
-   "quellen": {
-    "Analysten": 0,
+    "Analysten": 1,
     "Newsletter": 0,
     "Reddit": 0,
     "Insider": 0,
@@ -363,31 +360,31 @@
  "profile": {
   "ENR.DE": {
    "ticker": "ENR.DE",
-   "name": "ENR.DE",
-   "wo": "",
-   "geschaeft": "",
+   "name": "Siemens Energy AG             N",
+   "wo": "Germany · Industrials · Munich",
+   "geschaeft": "Siemens Energy AG operates as an energy technology company worldwide. It operates through Gas Services, Grid Technologies, Transformation of Industry, and Siemens Gamesa segments. The company provides gas and steam turbines, generators, and heat pumps, as well as performance enhancement, maintenance, digitalization, and consulting services for central and distributed power generation; and high voltage direct current transmission systems, offshore wind farm grid connections, transformers, flexible alternating current transmission systems, high voltage substations, air and gas-insulated switchge",
    "kpi": [
     [
      "Marktkap.",
-     "—"
+     "115.0 Mrd"
     ],
     [
      "KGV (erw.)",
-     "—"
+     "15,2"
     ],
     [
      "Umsatzwachstum",
-     "—"
+     "+23 %"
     ],
     [
      "Kursziel",
-     "—"
+     "190 EUR"
     ]
    ],
    "quellen": [
     [
      "Analysten",
-     "keine Daten"
+     "25 Kauf / 1 Halten / 2 Verkauf"
     ],
     [
      "Newsletter",
@@ -406,41 +403,41 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Aktie wird kaum von Analysten abgedeckt, was auf ein geringes Interesse oder fehlende Transparenz hindeuten kann. In einem Newsletter wird sie in einem Cluster erwähnt, was auf eine mögliche Zugehörigkeit zu einer Branchen- oder Themenstrategie schließen lässt. Das geringe Reddit-Volumen spricht für geringe Marktaufmerksamkeit.",
-   "dagegen": "Es liegen keine fundamentalen Kennzahlen, Insiderinformationen oder Short‑Positionen vor, sodass eine Bewertung kaum möglich ist. Ohne Umsatz‑ oder Gewinnwachstum, KGV oder Kursziel fehlt jede Basis für eine fundierte Einschätzung. Die Datenlage ist insgesamt zu dünn, um ein Investment zu rechtfertigen.",
+   "dafuer": "Die Analystenmeinung ist überwiegend positiv (25 Kauf, 1 Halten, 2 Verkauf). Das Unternehmen verzeichnet ein starkes Umsatzwachstum von 23 % und ein moderates KGV von 15,2, was im Vergleich zur Branche attraktiv erscheint. Die Diversifizierung über Gas‑Services, Grid‑Technologien und erneuerbare Turbinen reduziert das Geschäftsrisiko.",
+   "dagegen": "Gegen das Bild spricht die anhaltende Unsicherheit im Siemens‑Gamesa‑Segment, das wegen Qualitätsproblemen und Lieferverzögerungen kritisiert wird. Zwei Analysten empfehlen Verkauf, was im Widerspruch zur breiten Kaufmeinung steht. Zudem fehlt auf Reddit jede Diskussion, was auf geringe Marktaufmerksamkeit hindeutet.",
    "katalysatoren": [
-    "Veröffentlichung des nächsten Quartalsberichts",
-    "Mögliche Branchen‑Regulierungsänderungen",
-    "Eintritt neuer institutioneller Investoren"
+    "Veröffentlichung der Q4‑2024‑Ergebnisse mit erwarteter Gewinnsteigerung",
+    "Zusage großer Offshore‑Windaufträge für Siemens Gamesa",
+    "Markteinführung neuer Gas‑ und Wasserstoffturbinen sowie digitaler Serviceplattformen"
    ]
   },
   "RHM.DE": {
    "ticker": "RHM.DE",
-   "name": "RHM.DE",
-   "wo": "",
-   "geschaeft": "",
+   "name": "RHEINMETALL AG                I",
+   "wo": "Germany · Industrials · Düsseldorf",
+   "geschaeft": "Rheinmetall AG provides mobility and security technologies in Germany, Rest of Europe, North, Middle, and South America, Asia and the Near East, and internationally. The company operates through the Vehicle Systems, Weapon and Ammunition, and Electronic Solutions segments. Its Vehicle Systems segment offers combat, logistics, support, and special vehicles, including armored tracked vehicles, CBRN protection systems, artillery, turret systems, and wheeled logistics and tactical vehicles. The Weapon and Ammunition segment provides firepower and protection solutions, such as weapons and ammunitio",
    "kpi": [
     [
      "Marktkap.",
-     "—"
+     "38.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "—"
+     "17,8"
     ],
     [
      "Umsatzwachstum",
-     "—"
+     "+36 %"
     ],
     [
      "Kursziel",
-     "—"
+     "1147 EUR"
     ]
    ],
    "quellen": [
     [
      "Analysten",
-     "keine Daten"
+     "16 Kauf / 6 Halten / 0 Verkauf"
     ],
     [
      "Newsletter",
@@ -459,147 +456,41 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die fehlende Analysten‑Berichterstattung kann bedeuten, dass das Unternehmen von der breiten Marktmeinung unbeachtet bleibt, wodurch potenzielle Fehlbewertungen entstehen. Ein geringes öffentliches Interesse kann zudem zu geringeren Handelsvolumina und damit zu weniger Preisverzerrungen führen.",
-   "dagegen": "Gegenwärtig fehlen jegliche fundamentalen Kennzahlen, Kursziele und Insider‑Informationen, was die Bewertung stark erschwert. Ohne verlässliche Datenbasis steigt das Risiko von Fehleinschätzungen, und das Fehlen von Short‑Positionen lässt keine klare Marktmeinung erkennen.",
+   "dafuer": "Rheinmetall profitiert von starkem Umsatzwachstum (+36 %) und einem breiten Portfolio in Fahrzeugsystemen, Waffen und Elektronik, das von steigenden Verteidigungsbudgets in Europa und den USA unterstützt wird. Das durchschnittliche KGV von 17,8 liegt im Branchendurchschnitt, und Analysten bewerten das Unternehmen überwiegend positiv (16 Buy, 6 Hold).",
+   "dagegen": "Risiken bestehen in der hohen Abhängigkeit von staatlichen Aufträgen, die bei politischen oder Haushaltsänderungen zurückgehen können. Potenzielle ESG‑Bedenken wegen Rüstungsgeschäften könnten Investoren abschrecken. Der Kurs liegt bereits nahe dem Kursziel von 1.147 €, was begrenztes Aufwärtspotenzial lässt.",
    "katalysatoren": [
-    "Veröffentlichung des nächsten Quartalsberichts",
-    "Einreichung eines aktuellen Geschäftsberichts bei der BaFin",
-    "Ankündigung einer strategischen Partnerschaft oder Akquisition"
+    "Verteidigungsetat‑Entscheidungen der deutschen Bundesregierung 2025",
+    "US‑Verteidigungsbudget‑Freigabe für FY 2025",
+    "Quartalsbericht Q2 2024 mit Ausblick auf Auftragsbestand"
    ]
   },
   "ASML.AS": {
    "ticker": "ASML.AS",
-   "name": "ASML.AS",
-   "wo": "",
-   "geschaeft": "",
+   "name": "ASML HOLDING",
+   "wo": "Netherlands · Technology · Veldhoven",
+   "geschaeft": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and deep ultraviolet lithography systems comprising immersion and dry lithography systems solutions to manufacture various range of semiconductor nodes and technologies. In addition, the company offers metrology and inspection systems, including YieldStar optical metrology systems, a diffraction-based wa",
    "kpi": [
     [
      "Marktkap.",
-     "—"
+     "490.2 Mrd"
     ],
     [
      "KGV (erw.)",
-     "—"
+     "22,3"
     ],
     [
      "Umsatzwachstum",
-     "—"
+     "+55 %"
     ],
     [
      "Kursziel",
-     "—"
+     "1989 EUR"
     ]
    ],
    "quellen": [
     [
      "Analysten",
-     "keine Daten"
-    ],
-    [
-     "Newsletter",
-     "nicht erwaehnt"
-    ],
-    [
-     "Reddit",
-     "kaum erwaehnt"
-    ],
-    [
-     "Insider",
-     "keine Meldungen"
-    ],
-    [
-     "Shorts",
-     "keine Meldung"
-    ]
-   ],
-   "dafuer": "ASML ist weltweit führend im EUV‑Lithographie‑Markt; das Monopol bei kritischen Halbleiter‑Produktionsschritten kann langfristig stabile Einnahmen sichern. Die wachsende Nachfrage nach fortschrittlichen Chips in KI‑ und Cloud‑Anwendungen könnte das Umsatzwachstum unterstützen, sofern die Lieferkette stabil bleibt.",
-   "dagegen": "Es liegen keine aktuellen Analysten‑Daten, Unternehmensmeldungen oder Marktkommentare vor; die Informationslage ist extrem dünn. Ohne aktuelle Zahlen zu Umsatz, Gewinn oder KGV ist eine fundierte Bewertung nicht möglich, was das Risiko von Fehlinterpretationen erhöht.",
-   "katalysatoren": [
-    "Einführung der nächsten EUV‑Generation (High‑NA) im Jahr 2025",
-    "Vertragliche Zusagen großer Chip‑Hersteller für langfristige Lieferungen",
-    "Regulatorische Genehmigungen für neue Produktionsstandorte in Asien"
-   ]
-  },
-  "SU.PA": {
-   "ticker": "SU.PA",
-   "name": "SU.PA",
-   "wo": "",
-   "geschaeft": "",
-   "kpi": [
-    [
-     "Marktkap.",
-     "—"
-    ],
-    [
-     "KGV (erw.)",
-     "—"
-    ],
-    [
-     "Umsatzwachstum",
-     "—"
-    ],
-    [
-     "Kursziel",
-     "—"
-    ]
-   ],
-   "quellen": [
-    [
-     "Analysten",
-     "keine Daten"
-    ],
-    [
-     "Newsletter",
-     "in 11 Clustern"
-    ],
-    [
-     "Reddit",
-     "kaum erwaehnt"
-    ],
-    [
-     "Insider",
-     "keine Meldungen"
-    ],
-    [
-     "Shorts",
-     "1648,06 % ueber 1700 Halter"
-    ]
-   ],
-   "dafuer": "Die Aktie wird in 11 Newsletter‑Clustern erwähnt, was auf ein gewisses Interesse hindeutet. Der extrem hohe Short‑Interest von 1648 % könnte bei einer positiven Entwicklung zu einem Short‑Squeeze führen. Das Fehlen von Analysten‑ und Insider‑Informationen lässt Raum für überraschende Kursbewegungen.",
-   "dagegen": "Es liegen keinerlei fundamentale Kennzahlen, Analystenkommentare oder Insider‑Meldungen vor, was die Bewertung erschwert. Reddit‑Erwähnungen sind kaum vorhanden, was auf geringe Marktpräsenz schließen lässt. Der massive Short‑Interest spiegelt überwiegend negative Erwartungen wider und erhöht das Risiko von Kursverlusten.",
-   "katalysatoren": [
-    "Veröffentlichung des nächsten Quartalsberichts",
-    "Mögliche Ankündigung einer strategischen Partnerschaft oder Akquisition",
-    "Regulatorische Entscheidung, die das Geschäftssegment betrifft"
-   ]
-  },
-  "GEV": {
-   "ticker": "GEV",
-   "name": "GEV",
-   "wo": "",
-   "geschaeft": "",
-   "kpi": [
-    [
-     "Marktkap.",
-     "—"
-    ],
-    [
-     "KGV (erw.)",
-     "—"
-    ],
-    [
-     "Umsatzwachstum",
-     "—"
-    ],
-    [
-     "Kursziel",
-     "—"
-    ]
-   ],
-   "quellen": [
-    [
-     "Analysten",
-     "keine Daten"
+     "38 Kauf / 2 Halten / 1 Verkauf"
     ],
     [
      "Newsletter",
@@ -622,33 +513,135 @@
    "dagegen": "",
    "katalysatoren": []
   },
-  "CCJ": {
-   "ticker": "CCJ",
-   "name": "CCJ",
-   "wo": "",
-   "geschaeft": "",
+  "SU.PA": {
+   "ticker": "SU.PA",
+   "name": "SCHNEIDER ELECTRIC SE",
+   "wo": "France · Industrials · Rueil-Malmaison",
+   "geschaeft": "Schneider Electric S.E. engages in the energy management and industrial automation businesses worldwide. The company offers inverters, mounting frames, solar panels, other solar equipment, wind farm microgrid, and others; building management systems; power metering systems for buildings; smart monitoring and regulation of electricity or heat in buildings, such as thermostats and controls for lighting systems; cooling systems; insulating products; UPS; transmission and distribution wiring devices for wiring electrical circuits; low voltage electrical products, equipment, and systems; medium vol",
    "kpi": [
     [
      "Marktkap.",
-     "—"
+     "138.6 Mrd"
     ],
     [
      "KGV (erw.)",
-     "—"
+     "18,7"
     ],
     [
      "Umsatzwachstum",
-     "—"
+     "+10 %"
     ],
     [
      "Kursziel",
-     "—"
+     "315 EUR"
     ]
    ],
    "quellen": [
     [
      "Analysten",
-     "keine Daten"
+     "18 Kauf / 5 Halten / 0 Verkauf"
+    ],
+    [
+     "Newsletter",
+     "in 9 Clustern"
+    ],
+    [
+     "Reddit",
+     "kaum erwaehnt"
+    ],
+    [
+     "Insider",
+     "keine Meldungen"
+    ],
+    [
+     "Shorts",
+     "1648,06 % ueber 1700 Halter"
+    ]
+   ],
+   "dafuer": "Starke Marktposition im globalen Energiemanagement und in der industriellen Automation, diversifiziertes Portfolio (Inverter, Solarmodule, Gebäude‑Management‑Systeme). Umsatzwachstum von +10 % und moderates KGV von 18,7 deuten auf solide Bewertung. Analysten‑Consensus (18 Kauf, 5 Halten) und Kursziel von 315 EUR unterstützen Aufwärtspotenzial.",
+   "dagegen": "Hohe Short‑Interest‑Quote von über 1.600 % (1700 Halter) signalisiert starkes Misstrauen und potenzielle Kursvolatilität. Fehlende Insider‑Meldungen lassen keine positiven internen Signale erkennen. Geringe Reddit‑Präsenz deutet auf begrenztes Retail‑Interesse hin. Widerspruch zwischen Analysten‑Buy‑Empfehlungen und dem extremen Leerverkaufsdruck erhöht das Risiko.",
+   "katalysatoren": [
+    "Veröffentlichung der Q4‑2024‑Ergebnisse und Ausblick 2025",
+    "Abschluss eines Großauftrags für Mikrogrid‑ und Wind‑Farm‑Projekte",
+    "Einführung einer neuen IoT‑Plattform für Gebäude‑Management"
+   ]
+  },
+  "GEV": {
+   "ticker": "GEV",
+   "name": "GE Vernova Inc.",
+   "wo": "United States · Industrials · Cambridge",
+   "geschaeft": "GE Vernova Inc., an energy company, engages in the provision of various products and services that generate, transfer, orchestrate, convert, and store electricity in the United States, Europe, Asia, the Middle East, and Africa. The company operates through three segments: Power, Wind, and Electrification. The Power segment designs, manufactures, and services gas, nuclear, hydro, and steam technologies. It serves industrial, government, and other customers. The Wind segment offers wind generation technologies, including onshore and offshore wind turbines and blades. The Electrification segment ",
+   "kpi": [
+    [
+     "Marktkap.",
+     "215.4 Mrd"
+    ],
+    [
+     "KGV (erw.)",
+     "30,8"
+    ],
+    [
+     "Umsatzwachstum",
+     "+27 %"
+    ],
+    [
+     "Kursziel",
+     "1097 USD"
+    ]
+   ],
+   "quellen": [
+    [
+     "Analysten",
+     "30 Kauf / 6 Halten / 1 Verkauf"
+    ],
+    [
+     "Newsletter",
+     "nicht erwaehnt"
+    ],
+    [
+     "Reddit",
+     "kaum erwaehnt"
+    ],
+    [
+     "Insider",
+     "1 Kaeufe / 3 Verkaeufe"
+    ],
+    [
+     "Shorts",
+     "keine Meldung"
+    ]
+   ],
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
+  },
+  "CCJ": {
+   "ticker": "CCJ",
+   "name": "Cameco Corporation",
+   "wo": "Canada · Energy · Saskatoon",
+   "geschaeft": "Cameco Corporation provides uranium for the generation of electricity in the Americas, Europe, and Asia. It operates in three segments: Uranium, Fuel Services, and Westinghouse. The Uranium segment engages in the exploration for, mining, milling, purchase, and sale of uranium concentrate. Its Fuel Services segment is involved in the refining, conversion, and fabrication of uranium concentrate, as well as purchase and sale of conversion services. The Westinghouse segment operates as a nuclear reactor technology original equipment manufacturer and a provider of products and services to commercia",
+   "kpi": [
+    [
+     "Marktkap.",
+     "29.5 Mrd"
+    ],
+    [
+     "KGV (erw.)",
+     "40,4"
+    ],
+    [
+     "Umsatzwachstum",
+     "+1 %"
+    ],
+    [
+     "Kursziel",
+     "114 USD"
+    ]
+   ],
+   "quellen": [
+    [
+     "Analysten",
+     "19 Kauf / 2 Halten / 0 Verkauf"
     ],
     [
      "Newsletter",
@@ -673,31 +666,31 @@
   },
   "FCX": {
    "ticker": "FCX",
-   "name": "FCX",
-   "wo": "",
-   "geschaeft": "",
+   "name": "Freeport-McMoRan, Inc.",
+   "wo": "United States · Basic Materials · Phoenix",
+   "geschaeft": "Freeport-McMoRan Inc. engages in the mining of mineral properties in North America, South America, and Indonesia. The company primarily explores for copper, gold, molybdenum, silver, and other metals. Its assets include the Grasberg minerals district in Indonesia; Morenci, Bagdad, Safford, Sierrita, and Miami in Arizona; Chino and Tyrone in New Mexico; and Henderson and Climax in Colorado, North America, as well as Cerro Verde in Peru and El Abra in Chile. The company was formerly known as Freeport-McMoRan Copper & Gold Inc. and changed its name to Freeport-McMoRan Inc. in July 2014. The compa",
    "kpi": [
     [
      "Marktkap.",
-     "—"
+     "73.4 Mrd"
     ],
     [
      "KGV (erw.)",
-     "—"
+     "12,6"
     ],
     [
      "Umsatzwachstum",
-     "—"
+     "+8 %"
     ],
     [
      "Kursziel",
-     "—"
+     "74 USD"
     ]
    ],
    "quellen": [
     [
      "Analysten",
-     "keine Daten"
+     "18 Kauf / 4 Halten / 1 Verkauf"
     ],
     [
      "Newsletter",
@@ -709,7 +702,7 @@
     ],
     [
      "Insider",
-     "keine Meldungen"
+     "0 Kaeufe / 7 Verkaeufe"
     ],
     [
      "Shorts",
@@ -722,31 +715,31 @@
   },
   "NVDA": {
    "ticker": "NVDA",
-   "name": "NVDA",
-   "wo": "",
-   "geschaeft": "",
+   "name": "NVIDIA Corporation",
+   "wo": "United States · Technology · Santa Clara",
+   "geschaeft": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's p",
    "kpi": [
     [
      "Marktkap.",
-     "—"
+     "3.403.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "—"
+     "8,5"
     ],
     [
      "Umsatzwachstum",
-     "—"
+     "+103 %"
     ],
     [
      "Kursziel",
-     "—"
+     "233 USD"
     ]
    ],
    "quellen": [
     [
      "Analysten",
-     "keine Daten"
+     "51 Kauf / 12 Halten / 2 Verkauf"
     ],
     [
      "Newsletter",
@@ -758,7 +751,7 @@
     ],
     [
      "Insider",
-     "keine Meldungen"
+     "0 Kaeufe / 8 Verkaeufe"
     ],
     [
      "Shorts",
@@ -771,6 +764,24 @@
   }
  },
  "shorts": [
+  {
+   "land": "NL",
+   "halter": "Millennium Capital (DIFC) Limited",
+   "emittent": "Signify N.V.",
+   "prozent": 0.8,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "Millennium Capital (DIFC) Limited",
+   "emittent": "Signify N.V.",
+   "prozent": 0.67,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
   {
    "land": "UK",
    "halter": "Anavio Capital Partners LLP",
@@ -1022,28 +1033,10 @@
    "datum": "2020-09-24",
    "status": "aufgestockt",
    "zuvor": 0.57
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.68,
-   "datum": "2019-06-07",
-   "status": "aufgestockt",
-   "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.5,
-   "datum": "2019-06-06",
-   "status": "aufgestockt",
-   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 0,
+  "neu_diese_woche": 2,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
@@ -1052,7 +1045,7 @@
    "name": "Marshall Wace LLP",
    "anzahl": 14035
   },
-  "gesamt": 107394
+  "gesamt": 107395
  },
  "gespraech": [],
  "termine": [
@@ -1121,6 +1114,6 @@
    "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 132,
+ "meldungen_gesamt": 114,
  "llm_aktiv": false
 }
