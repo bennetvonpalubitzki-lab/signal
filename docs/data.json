@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-27T20:15",
- "lauf": "2026122720",
+ "stand": "2026-12-28T13:33",
+ "lauf": "2026122813",
  "synthese": {
-  "kern": "Der Markt vernachlässigt steigenden Zinsdruck und Stellenabbau, während er von KI‑ und EV‑Hype abgelenkt wird.",
-  "erlaeuterung": "Zinsdruck in den USA und Europa erreicht hohe Perzentile, die Arbeitsmarktdaten zeigen wachsende Unsicherheit. Trotzdessen dominieren spekulative Themen wie KI, Elektroautos und Kryptowährungen die Berichterstattung und verzerren die Risikobewertung."
+  "kern": "Alle Meldungen betonen steigende strukturelle Belastungen, während der Markt weiterhin kurzfristige Gewinn‑ und Liquiditäts‑Signale überbewertet.",
+  "erlaeuterung": "Die Daten zeigen Druck auf Zins, Energie und Risiko, während EV‑Nachfrage und Rüstungsexporte langfristige Preis‑ und Sicherheitsrisiken erhöhen. Investoren vernachlässigen diese fundamentalen Belastungen zugunsten von Tagesgewinnen und Liquiditätsoptimierung."
  },
  "regime": [
   {
@@ -36,23 +36,23 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 56,
-     "delta": -9
+     "wert": 49,
+     "delta": -16
     },
     "eur": {
-     "wert": 69,
+     "wert": 70,
      "delta": -2
     }
    },
-   "differenz": 13
+   "differenz": 21
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 44,
-     "delta": 27
+     "wert": 32,
+     "delta": 3
     }
    }
   },
@@ -76,43 +76,65 @@
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 75,
-     "delta": -1
+     "wert": 74,
+     "delta": 0
     }
    }
   }
  ],
  "cluster": [
   {
-   "id": "4c0a8ffb",
-   "titel": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
-   "anriss": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.",
+   "id": "605e2179",
+   "titel": "Nikkei, Topix, CSI 300: Asiens Börsen schwächeln – US-Chip-Gesetz belastet Technologiewerte",
+   "anriss": "US-Präsident Donald Trump will das Chip-Gesetz weder unterzeichnen noch stoppen. In Tokio gehörten Halbleiterwerte zu den größten Verlierern.",
    "region": "dach",
    "quellen": [
-    "FAZ Wirtschaft",
+    "Handelsblatt Finanzen",
     "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
     "heise",
+    "manager magazin"
+   ],
+   "anzahl": 4,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-schwaecheln-us-chip-gesetz-belastet-technologiewerte/100280527.html",
+    "https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5#ref=rss",
+    "https://www.manager-magazin.de/politik/weltwirtschaft/nvidia-skandal-donald-trump-verzichtet-auf-veto-schaerfere-exportregeln-ab-2027-a-2f9c9d9f-f645-4fc9-962f-ff8acf95845e#ref=rss",
+    "https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+   ],
+   "punkte": 21,
+   "text": "Die Aktienmärkte in Asien (Nikkei, Topix, CSI 300) verlieren an Wert, weil das US‑Chip‑Gesetz die Technologiewerte belastet. In Tokio gehören Halbleiteraktien zu den stärksten Verlierern, während US‑Tech‑ und Halbleiterunternehmen ebenfalls unter Druck stehen.",
+   "positiv": [],
+   "negativ": [
+    "Asiatische Aktien",
+    "US‑Technologiewerte",
+    "Halbleiterbranche"
+   ]
+  },
+  {
+   "id": "befe595c",
+   "titel": "Dax aktuell: Sechster Gewinntag in Folge? Dax gibt Tagesplus wieder her",
+   "anriss": "Der Angriff der USA auf Kuba, das umstrittene Chip-Gesetz, die Lage im Libanon: eine lange Liste an geopolitischen Unsicherheitsfaktoren. Der Dax aber zeigt sich vorerst stabil.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "Tagesschau Wirtschaft",
     "manager magazin"
    ],
    "anzahl": 5,
    "links": [
-    "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
-    "https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-verbaende-hoffen-industrie-streicht-stellen-buerger-sorgen-sich-a-b9237b1a-6740-422e-ada4-9b596c0a27fa#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-deutsche-industrie-baut-auch-2027-job-ab-faz-200452404.html",
-    "https://www.manager-magazin.de/unternehmen/industrie/deutsche-industrie-jeder-vierte-betrieb-will-2027-arbeitsplaetze-abbauen-a-26c08c72-f4df-4d66-ac24-a7acaa2a175e#ref=rss",
-    "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-gibt-tagesplus-wieder-her/100280554.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
+    "https://www.manager-magazin.de/politik/weltwirtschaft/usa-greifen-kuba-militaerisch-an-a-dae6027a-a8de-494e-a715-b46187fd6ba4#ref=rss",
+    "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-unberuehrt-von-us-schlag-gegen-kuba-a-d9b00e73-8178-43e6-bdba-274cefe891c3#ref=rss"
    ],
-   "punkte": 20,
-   "text": "Eine aktuelle Konjunkturumfrage zeigt, dass jeder vierte Industriebetrieb Stellen streicht, weil hohe Energiekosten und Bürokratie die Wettbewerbsfähigkeit schwächen. Gleichzeitig könnten Künstliche Intelligenz und junge Start‑ups neue Arbeitsplätze schaffen und das Investitionsklima langfristig verbessern.",
+   "punkte": 17,
+   "text": "Der DAX verzeichnet den sechsten Gewinn‑Tag in Folge und bleibt trotz zahlreicher geopolitischer Unsicherheiten stabil. Die deutsche Leitindex‑Performance wird als positiv bewertet.",
    "positiv": [
-    "KI‑Start‑ups",
-    "Technologie‑Sektor"
+    "DAX",
+    "Deutsche Aktien"
    ],
-   "negativ": [
-    "Industrie",
-    "Energieintensive Produktion"
-   ]
+   "negativ": []
   },
   {
    "id": "92b4fc6f",
@@ -124,159 +146,136 @@
     "heise",
     "manager magazin"
    ],
-   "anzahl": 5,
+   "anzahl": 4,
    "links": [
     "https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667#ref=rss",
     "https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss",
     "https://www.manager-magazin.de/unternehmen/mobilitaet/china-gewinne-der-autoindustrie-um-fast-30-prozent-eingebrochen-a-64676d07-e065-4f63-a145-64fee8e72da4#ref=rss",
-    "https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "https://www.heise.de/news/Auf-gefragte-E-Autos-gibt-es-weniger-Rabatt-11571893.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    "https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
-   "punkte": 16,
-   "text": "Die starke Nachfrage nach Elektroautos im Jahr 2026 treibt die Preise im Vergleich zu Verbrennern um durchschnittlich 3.327 Euro nach oben und verlängert die Lieferzeiten. Das erhöht die Attraktivität von Herstellern von Batterien und Ladestationen, während traditionelle Verbrennerhersteller unter Preis‑ und Nachfrage‑druck geraten.",
+   "punkte": 14,
+   "text": "Die starke Nachfrage nach Elektroautos im Jahr 2026 treibt die Preise für Neuwagen deutlich nach oben und verlängert die Lieferzeiten. Der Preisunterschied zu Verbrennern steigt durchschnittlich um 3 327 Euro, was die Kaufkraft der Verbraucher belastet.",
    "positiv": [
-    "Elektroauto‑Hersteller",
-    "Batterie‑ und Ladeinfrastruktur‑Unternehmen"
+    "Elektroauto‑Branche"
    ],
    "negativ": [
-    "Verbrenner‑Autohersteller",
-    "Kraftstoff‑Industrie"
+    "Neuwagenpreise",
+    "Verbraucher"
    ]
   },
   {
-   "id": "af08fa60",
-   "titel": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
-   "anriss": "Investoren wollen im nächsten Börsenjahr harte Gewinne und Cashflows statt bloßer Versprechen sehen. Wo Experten die größten Risiken, Chancen und den S&amp;P 500 Ende 2027 sehen.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen",
-    "SPIEGEL Wirtschaft"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/us-boerse-2027-experten-sehen-chancen-und-risiken-beim-sp-500/100274495.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/anleger-tipp-warum-japans-boerse-2027-wieder-top-sein-koennte-auch-wegen-ki/100274829.html",
-    "https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut-a-009c9739-c482-420e-899f-203e3237e747#ref=rss"
-   ],
-   "punkte": 12,
-   "text": "Investoren erwarten im kommenden Börsenjahr, dass der KI‑Boom an der Wall Street greifbare Gewinne und stabile Cashflows liefert, anstatt nur Versprechen zu bedienen. Experten sehen dabei sowohl erhebliche Chancen im Bereich KI‑Software und Cloud‑Dienstleistungen als auch Risiken durch überhöhte Bewertungen und regulatorische Eingriffe, was die Gesamtentwicklung des S&P 500 bis Ende 2027 unsicher macht.",
-   "positiv": [
-    "KI‑Software‑ und Cloud‑Anbieter"
-   ],
-   "negativ": [
-    "Unternehmen mit hohen KI‑Bewertungen",
-    "Sektor mit regulatorischen Risiken"
-   ]
-  },
-  {
-   "id": "e9f05d8e",
-   "titel": "Gastronomie ohne Alkohol: Was der Verzicht für Restaurants bedeutet",
-   "anriss": "Weniger Promille, mehr Disziplin: Viele Deutsche verzichten auf Alkohol – zum Leidwesen von Bars und Restaurants. Ein Gastronom rechnet vor, wie teuer sein Essen werden muss, wenn die Deutschen so abstinent bleiben.",
+   "id": "68dc8376",
+   "titel": "Bahn rechnet mit zwei Jahren \"Geduldsprobe\" wegen Baustellen",
+   "anriss": "Durchhalten, weil es besser werden soll: Auch in den kommenden Jahren wird auf wichtigen Bahnstrecken gebaut. Für Fahrgäste heißt das häufig: längere Fahrtzeiten. InfraGO-Chef Nagl lobt aber auch den bisherigen Fortschritt.",
    "region": "dach",
    "quellen": [
     "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
     "manager magazin"
    ],
-   "anzahl": 2,
+   "anzahl": 3,
    "links": [
-    "https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0#ref=rss",
-    "https://www.manager-magazin.de/lifestyle/leute/restaurants-warum-so-viele-sternerestaurants-ums-ueberleben-kaempfen-a-992abb6d-b727-44d8-938e-0b9104ed45af#ref=rss"
+    "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html",
+    "https://www.spiegel.de/wirtschaft/bahnfahren-bleibt-auch-2027-eine-geduldsprobe-a-35e1bb35-6f10-47fd-805f-0c849d7822b9#ref=rss",
+    "https://www.manager-magazin.de/unternehmen/mobilitaet/deutsche-bahn-stimmt-kunden-auf-zwei-weitere-harte-jahre-ein-a-a9abe051-34e5-41e2-aa09-412e767e3850#ref=rss"
    ],
    "punkte": 12,
-   "text": "Der zunehmende Verzicht auf Alkohol in Deutschland belastet Bars und Restaurants, die ihr Angebot an alkoholischen Getränken reduzieren müssen, was zu höheren Lebensmittelpreisen führen kann. Gleichzeitig profitieren Hersteller von alkoholfreien Getränken und Unternehmen, die alternative Gastronomiekonzepte anbieten.",
+   "text": "Die Deutsche Bahn rechnet mit einer zweijährigen „Geduldsprobe“, weil umfangreiche Bauarbeiten zu längeren Fahrzeiten führen. Die Bauindustrie profitiert von den anhaltenden Infrastrukturprojekten, während die Service‑Qualität für Fahrgäste leidet.",
    "positiv": [
-    "Alkoholfreie Getränke‑Hersteller",
-    "Non‑Alcohol‑Gastronomie‑Konzepte"
+    "Bauindustrie"
    ],
    "negativ": [
-    "Alkoholische Gastronomie",
-    "Bars"
+    "Deutsche Bahn",
+    "Fahrgäste"
    ]
   },
   {
-   "id": "c8aa6703",
-   "titel": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "anriss": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 258 # Comments: 54",
+   "id": "36aac5aa",
+   "titel": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+   "anriss": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/iceye-destinus-uforce-das-sind-europas-wichtigste-ruestungs-einhoerner-accg-201785848.html",
+    "https://www.manager-magazin.de/unternehmen/industrie/deutsche-ruestungsexporte-auf-rekordhoch-a-843bd027-62f0-47fc-bd94-a3f4a25e3434#ref=rss"
+   ],
+   "punkte": 12,
+   "text": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "428bf497",
+   "titel": "Lufthansa: Flugbegleiter lehnen vereinbartes Tarifpaket ab",
+   "anriss": "Nur gut ein Drittel der Ufo-Mitglieder stimmt für das mit der Lufthansa vereinbarte Tarifpaket. Jetzt lotet die Kabinengewerkschaft weitere Möglichkeiten aus.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-lufthansa-kabinenpersonal-laesst-tarifpaket-scheitern-faz-200452404.html",
+    "https://www.manager-magazin.de/unternehmen/mobilitaet/lufthansa-flugbegleiter-lehnen-vereinbarten-tarifvertrag-ab-a-8485e3e7-7de7-442a-89b3-ea6019b588e9#ref=rss"
+   ],
+   "punkte": 12,
+   "text": "Nur gut ein Drittel der Ufo-Mitglieder stimmt für das mit der Lufthansa vereinbarte Tarifpaket. Jetzt lotet die Kabinengewerkschaft weitere Möglichkeiten aus.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "b0bf3725",
+   "titel": "I Give Up on Games",
+   "anriss": "Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 216 # Comments: 182",
    "region": "global",
    "quellen": [
     "Hacker News Top"
    ],
    "anzahl": 10,
    "links": [
-    "http://chunkofcoal.com/posts/gpu-json/",
-    "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-    "https://tinyapps.org/",
-    "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "https://eprint.iacr.org/2026/3595"
+    "https://ivysly.com/blog/i-give-up-on-games",
+    "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+    "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+    "https://twitter.com/addyosmani/status/2137276318526148657",
+    "https://axxzywastaken.github.io/aurora-feed/"
    ],
    "punkte": 12,
-   "text": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 258 # Comments: 54",
+   "text": "Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 216 # Comments: 182",
    "positiv": [],
    "negativ": []
   },
   {
-   "id": "362532ec",
-   "titel": "Sam Altman: Baut der OpenAI-Chef seine Ranch in Kalifornien zu einer Doomsday-Festung um?",
-   "anriss": "Immer wieder warnt er vor den Gefahren künstlicher Intelligenz. Nun schildert ein Medienbericht, wie OpenAI-Chef Sam Altman sein Anwesen in Kalifornien offenbar zu einer Prepper-Burg macht.",
+   "id": "eae36a7d",
+   "titel": "Geldanlage: Nachgerechnet: So hoch ist der Steuervorteil beim Altersvorsorgedepot wirklich",
+   "anriss": "Das neue staatlich geförderte Depot soll die Rente der Deutschen aufbessern. Doch ist es steuerlich günstiger als ein normales Depot? Exklusive Berechnungen zeigen, wer am Ende mehr behält.",
    "region": "dach",
    "quellen": [
-    "SPIEGEL Wirtschaft",
-    "manager magazin"
+    "Handelsblatt Finanzen"
    ],
    "anzahl": 3,
    "links": [
-    "https://www.spiegel.de/wirtschaft/sam-altman-baut-der-openai-chef-seine-ranch-in-kalifornien-zu-einer-doomsday-festung-um-a-9219d756-b1e1-473a-9519-5705702c5fa6#ref=rss",
-    "https://www.spiegel.de/wirtschaft/unternehmen/kuenstliche-intelligenz-digitalminister-karsten-wildberger-haelt-handwerk-fuer-zukunftssicher-a-8fe89946-44da-437d-afff-b39d12da37b3#ref=rss",
-    "https://www.manager-magazin.de/politik/weltwirtschaft/kuenstliche-intelligenz-was-uebrigbleibt-wenn-die-ki-blase-geplatzt-ist-a-17e515b4-b720-43fa-ad52-2ec0e7b9e18f#ref=rss"
+    "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-wann-sich-das-altersvorsorgedepot-steuerlich-besonders-lohnt/100268247.html",
+    "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/vermoegen-was-sie-zum-start-des-altersvorsorgedepot-2027-wissen-muessen/100265976.html",
+    "https://www.handelsblatt.com/finanzen/vorsorge/versicherung/geldanlage-welches-vorsorgemodell-sich-fuer-gutverdiener-besonders-lohnt/100256477.html"
    ],
-   "punkte": 10,
-   "text": "Immer wieder warnt er vor den Gefahren künstlicher Intelligenz. Nun schildert ein Medienbericht, wie OpenAI-Chef Sam Altman sein Anwesen in Kalifornien offenbar zu einer Prepper-Burg macht.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "3d3d0671",
-   "titel": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
-   "anriss": "Gelder von Privatkunden seien von dem Angriff nicht betroffen, erklärt das Unternehmen. Man arbeite nun daran, das gestohlene Firmengeld zurückzuholen.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen",
-    "heise"
-   ],
-   "anzahl": 2,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html",
-    "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-   ],
-   "punkte": 9,
-   "text": "Gelder von Privatkunden seien von dem Angriff nicht betroffen, erklärt das Unternehmen. Man arbeite nun daran, das gestohlene Firmengeld zurückzuholen.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "6073740c",
-   "titel": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
-   "anriss": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt.",
-   "region": "dach",
-   "quellen": [
-    "Tagesschau Wirtschaft",
-    "heise"
-   ],
-   "anzahl": 2,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
-    "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-   ],
-   "punkte": 8,
-   "text": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls um",
+   "punkte": 11,
+   "text": "Das neue staatlich geförderte Depot soll die Rente der Deutschen aufbessern. Doch ist es steuerlich günstiger als ein normales Depot? Exklusive Berechnungen zeigen, wer am Ende mehr behält.",
    "positiv": [],
    "negativ": []
   }
  ],
  "ketten": [],
  "gegenthese": {
-  "konsens": "Der Markt geht davon aus, dass KI‑Aktien im neuen Jahr stark steigen und die Wall‑Street‑Gewinne deutlich erhöhen werden.",
-  "gegen": "Gegenargument: Viele KI‑Firmen haben noch keine nachhaltigen Umsätze, Bewertungen sind spekulativ und könnten bei enttäuschenden Ergebnissen stark korrigieren."
+  "konsens": "Technologiewerte bleiben schwach, DAX stabil, EV‑Nachfrage treibt Preise, Infrastruktur‑ und Arbeitskonflikte belasten, Rüstungsexporte steigen, Steuervorteil der Altersvorsorge gering.",
+  "gegen": "Das US‑Chip‑Gesetz stärkt langfristig Innovation und könnte Asiens Erholung auslösen; EV‑Kosten könnten durch Massenproduktion fallen; steigende Rüstungsexporte erhöhen geopolitische Risiken."
  },
  "matrix": [
   {
@@ -393,7 +392,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "115.0 Mrd"
+     "115.1 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -415,7 +414,7 @@
     ],
     [
      "Newsletter",
-     "nicht erwaehnt"
+     "in 2 Clustern"
     ],
     [
      "Reddit",
@@ -430,12 +429,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Für Siemens Energy spricht das robuste Umsatzwachstum von +23 % und ein moderates KGV von 15,2, das im Branchenvergleich attraktiv ist. Die Marktkapitalisierung von 115 Mrd EUR unterstreicht die Größe. 25 Analysten empfehlen Kauf, was ein starkes Sentiment signalisiert.",
-   "dagegen": "Ein Gegenargument ist die hohe Abhängigkeit von Gas‑ und Dampfturbinen, deren Nachfrage konjunkturell schwankt und durch die Energiewende unter Druck geraten kann. Siemens Gamesa hat Lieferverzögerungen erlebt, was das Vertrauen mindert. Trotz Kauf‑Mehrheit gibt es zwei Verkaufsempfehlungen, die das Risiko betonen.",
+   "dafuer": "Die Analystenmehrheit (25 Kauf, 1 Halten, 2 Verkauf) spricht für Siemens Energy. Ein starkes Umsatzwachstum von 23 % und ein erwartetes KGV von 15,2 deuten auf attraktive Bewertung hin. Das Kursziel von 190 € impliziert erhebliches Aufwärtspotenzial gegenüber dem aktuellen Kurs.",
+   "dagegen": "Trotz positiver Analystenmeinung birgt Siemens Energy Risiken: Die Marktkapitalisierung von 115,1 Mrd. € ist hoch, was bei schwankender Auftragslage die Bewertung belasten kann. Fehlende Insider‑Informationen und kaum Reddit‑Erwähnungen deuten auf geringe Marktaufmerksamkeit hin. Zudem gibt es nur wenige Shorts, was die Risikoabschätzung erschwert.",
    "katalysatoren": [
-    "Markteinführung der neuen SG‑8‑Gas‑Turbinen‑Serie im zweiten Quartal",
-    "Abschluss großer Grid‑Technologie‑Aufträge in Europa und den USA",
-    "Zunehmende Offshore‑Wind‑Auftragszusage für Siemens Gamesa bis Jahresende"
+    "Ausblick auf neue Großaufträge für Gasturbinen im Industrie‑ und Energiesektor",
+    "Vertragserweiterungen im Grid‑Technologies‑Segment, insbesondere für digitale Netzlösungen",
+    "Veröffentlichung des Quartalsberichts Q4 2025 mit Fokus auf Margenentwicklung"
    ]
   },
   "RHM.DE": {
@@ -446,11 +445,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "38.5 Mrd"
+     "39.5 Mrd"
     ],
     [
      "KGV (erw.)",
-     "17,8"
+     "18,3"
     ],
     [
      "Umsatzwachstum",
@@ -483,9 +482,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Dafür spricht ein robustes Auftragsvolumen im Verteidigungssektor, das 2023 um 36 % wuchs, sowie steigende Rüstungsausgaben in Deutschland und Europa. Die Vehicle‑Systems‑ und Weapon‑Segments liefern stabile Margen, und das Kursziel von 1.147 € impliziert weiteres Aufwärtspotenzial.",
+   "dagegen": "Dagegen spricht das relativ hohe KGV von 18,3, das im Vergleich zu anderen Industrie‑ und Rüstungswerten überbewertet erscheint. Die Abhängigkeit von staatlichen Aufträgen macht das Unternehmen anfällig für Budgetkürzungen, und Lieferketten‑Engpässe könnten die Produktion bremsen.",
+   "katalysatoren": [
+    "Bundeswehr erhöht Beschaffung von gepanzerten Fahrzeugen 2024",
+    "Q3‑2024 Quartalsbericht mit starkem Auftragseingang",
+    "Exportgenehmigung für neues Luftverteidigungssystem in Nahost"
+   ]
   },
   "ASML.AS": {
    "ticker": "ASML.AS",
@@ -495,11 +498,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "490.2 Mrd"
+     "484.2 Mrd"
     ],
     [
      "KGV (erw.)",
-     "22,3"
+     "22,0"
     ],
     [
      "Umsatzwachstum",
@@ -532,12 +535,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "ASML dominiert den EUV-Markt, was ihm nachhaltige Preisgestaltung ermöglicht. Das Unternehmen verzeichnet ein starkes Umsatzwachstum von 55 % und ein relativ niedriges KGV von 22,3 im Vergleich zu Peer‑Group. 38 Analysten bewerten die Aktie als Kauf, was das Vertrauen in zukünftige Aufträge unterstreicht.",
-   "dagegen": "Die Bewertung bleibt hoch; ein KGV von 22,3 impliziert starkes Gewinnwachstum, das schwer zu halten ist. Die Nachfrage nach Halbleitern ist konjunkturabhängig, und Lieferengpässe könnten die Produktion bremsen. Nur ein Analyst empfiehlt Verkauf, während andere Quellen kaum Erwähnung finden – ein Hinweis auf Unsicherheit.",
+   "dafuer": "ASML verzeichnet ein Umsatzwachstum von 55 % und ein moderates KGV von 22, was im Vergleich zur Branche attraktiv erscheint. Die Marktkapitalisierung von 484 Mrd. EUR unterstreicht die Marktführerschaft. Analysten‑Consensus ist stark bullish: 38 Kauf‑Empfehlungen gegenüber nur 2 Halten und 1 Verkauf.",
+   "dagegen": "Trotz starkem Wachstum bleibt ASML stark von EUV‑Technologie abhängig, was bei konjunktureller Abschwächung der Chipnachfrage Risiken birgt. Das Kursziel von 1.989 EUR impliziert ein hohes Bewertungsniveau. Widerspruch: Analysten‑Stimmung ist extrem positiv, während Reddit und Newsletter kaum Erwähnungen finden, was Unsicherheit signalisiert.",
    "katalysatoren": [
-    "Einführung des High‑NA‑EUV‑Systems (NXE:3400B) im 2025‑H2",
-    "Großaufträge von TSMC, Samsung und Intel für 3‑nm/2‑nm Prozesse",
-    "Quartalsbericht Q4 2025 mit Umsatz‑ und Gewinnzahlen"
+    "Q4‑2024 Ergebnisbericht",
+    "Markteinführung des EUV High‑NA Systems",
+    "Neue Großaufträge von TSMC oder Samsung"
    ]
   },
   "SU.PA": {
@@ -548,7 +551,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "138.6 Mrd"
+     "138.3 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -570,7 +573,7 @@
     ],
     [
      "Newsletter",
-     "in 6 Clustern"
+     "in 7 Clustern"
     ],
     [
      "Reddit",
@@ -1073,14 +1076,6 @@
  "gespraech": [],
  "termine": [
   {
-   "datum": "2026-12-27",
-   "zeit": "",
-   "region": "us",
-   "was": "FOMC Press Release",
-   "konsens": "",
-   "wucht": "hoch"
-  },
-  {
    "datum": "2026-12-28",
    "zeit": "",
    "region": "us",
@@ -1113,6 +1108,6 @@
    "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 82,
+ "meldungen_gesamt": 115,
  "llm_aktiv": false
 }
