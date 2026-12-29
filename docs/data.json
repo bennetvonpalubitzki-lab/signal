@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-29T15:31",
- "lauf": "2026122915",
+ "stand": "2026-12-29T21:58",
+ "lauf": "2026122921",
  "synthese": {
-  "kern": "US‑Tech‑Rally dank KI, Europa verliert Anschluss – Markt unterschätzt wachsende Divergenz in Wachstum und Risiko.",
-  "erlaeuterung": "Die Meldungen verdeutlichen, dass KI‑Investitionen US‑Unternehmen beflügeln, während europäische Firmen zurückfallen. Gleichzeitig bleibt die Marktstimmung gedämpft, weil Liquidität und Risikoappetit niedrig sind, wodurch die strukturelle Kluft übersehen wird."
+  "kern": "Der Markt feiert die DAX‑Rallye, übersieht jedoch wachsende Risiken in Altersvorsorge, KI‑Wettlauf, Cyber‑ und Klimaschutz.",
+  "erlaeuterung": "Selbstverwaltete Vorsorgeportfolios geraten unter Druck, während Europa im KI‑Wettbewerb zurückfällt und Cyber‑Bedrohungen Banken lähmen. Gleichzeitig erhöhen steigende Zinsen die Immobilienattraktivität, doch extreme Wetterereignisse und Insolvenzen verdeutlichen strukturelle Schwächen, die der aktuelle Optimismus vernachlässigt."
  },
  "regime": [
   {
@@ -12,7 +12,7 @@
    "spuren": {
     "us": {
      "wert": 81,
-     "delta": 0
+     "delta": -1
     },
     "eur": {
      "wert": 88,
@@ -36,23 +36,23 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 46,
-     "delta": -23
+     "wert": 44,
+     "delta": -25
     },
     "eur": {
-     "wert": 69,
-     "delta": -7
+     "wert": 68,
+     "delta": -8
     }
    },
-   "differenz": 23
+   "differenz": 24
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 40,
-     "delta": 12
+     "wert": 41,
+     "delta": 11
     }
    }
   },
@@ -65,11 +65,11 @@
      "delta": -4
     },
     "eur": {
-     "wert": 2,
-     "delta": 0
+     "wert": 9,
+     "delta": 7
     }
    },
-   "differenz": 44
+   "differenz": 37
   },
   {
    "name": "geopolitik",
@@ -84,36 +84,6 @@
  ],
  "cluster": [
   {
-   "id": "7ab9a516",
-   "titel": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
-   "anriss": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "SPIEGEL Wirtschaft",
-    "Tagesschau Wirtschaft",
-    "manager magazin"
-   ],
-   "anzahl": 6,
-   "links": [
-    "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-    "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss",
-    "https://www.faz.net/aktuell/wirtschaft/deutsche-konzerne-verlieren-im-weltweiten-boersen-ranking-accg-201811926.html",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/unternehmer-krone-zur-afd-und-regierung-ich-halte-eine-brandmauer-fuer-falsch-accg-201633072.html",
-    "https://www.faz.net/aktuell/wirtschaft/unternehmen/jetzt-muessen-die-manager-um-ihren-job-fuerchten-201796246.html"
-   ],
-   "punkte": 20,
-   "text": "Der aktuelle KI‑Boom stärkt die US‑Technologieriesen Apple, Alphabet und Microsoft, die nun neun der zehn wertvollsten Unternehmen weltweit stellen. Gleichzeitig verlieren europäische Konzerne, insbesondere aus Deutschland, an Marktbewertung und laufen Gefahr, weiter hinter den USA zurückzufallen.",
-   "positiv": [
-    "US‑Technologieaktien",
-    "US‑Aktienmarkt"
-   ],
-   "negativ": [
-    "europäische Großunternehmen",
-    "deutsche Aktien"
-   ]
-  },
-  {
    "id": "d61b42ce",
    "titel": "Rente: „Wer in Eigenregie anlegt, läuft Gefahr, teure Fehler zu begehen“ – Die zwölf wichtigsten Antworten zum Vorsorgedepot",
    "anriss": "Das Altersvorsorgedepot ersetzt ab 2027 die Riester-Rente und lockt mit staatlicher Förderung. Das sorgt bei vielen Fachleuten für Begeisterung. Doch die neue Förderrente ist nicht in allen Belangen spitze.",
@@ -127,92 +97,76 @@
    "links": [
     "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/vermoegen-das-muessen-sie-zum-start-des-altersvorsorgedepot-2027-wissen/100265976.html",
     "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/vermoegen-das-sollten-erben-beim-neuen-altersvorsorgedepot-beachten/100267569.html",
-    "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-wann-sich-das-altersvorsorgedepot-steuerlich-besonders-lohnt/100268247.html",
     "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
+    "https://www.manager-magazin.de/ueber-uns/gedraenge-bei-n26-zuschaueransturm-auf-harry-potter-a-70833ab0-431b-440d-9419-dfdd331d6806#ref=rss",
     "https://www.manager-magazin.de/finanzen/geldanlage/altersvorsorgedepot-fuer-die-rente-was-anleger-beachten-sollten-a-52637d7a-3420-477b-b522-c6aeadd0da84#ref=rss"
    ],
-   "punkte": 19,
-   "text": "Ab 2027 ersetzt das neue Altersvorsorgedepot die Riester‑Rente und wird durch staatliche Zulagen gefördert, was das Interesse privater Anleger an langfristigen Sparprodukten erhöhen dürfte. Die Umstellung kann jedoch traditionelle Riester‑Anbieter und Produkte, die stark von der bisherigen Regelung abhängen, benachteiligen.",
+   "punkte": 18,
+   "text": "Ab 2027 ersetzt das Altersvorsorgedepot die Riester‑Rente und wird durch staatliche Zulagen gefördert. Wer das Depot eigenständig verwaltet, läuft Gefahr, teure Fehlentscheidungen zu treffen.",
    "positiv": [
-    "deutsche Retail‑Sparer",
-    "Vermögensverwaltungs‑ und Fondsgesellschaften"
+    "Altersvorsorgedepot",
+    "Staatliche Förderung"
    ],
    "negativ": [
-    "Riester‑Produktanbieter",
-    "bestehende Riester‑Verträge"
+    "Selbstverwaltete Vorsorgeanlagen",
+    "Riester‑Rente (Auslauf)"
    ]
   },
   {
-   "id": "e794edf5",
-   "titel": "Fed: Donald Trump bezeichnet US-Notenbank als »größten und gefährlichsten Feind« der USA",
-   "anriss": "Die Klatsche bei den US-Wahlen zum Kongress hatte US-Präsident Trump zunächst zu etwas mehr Zurückhaltung veranlasst. Die Mäßigung hat jetzt ein Ende, wie die jüngste Attacke gegen die Fed zeigt.",
-   "region": "dach",
-   "quellen": [
-    "SPIEGEL Wirtschaft",
-    "heise",
-    "manager magazin"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5#ref=rss",
-    "https://www.manager-magazin.de/politik/weltwirtschaft/kuba-gaesa-die-milliardenschwere-holding-des-kubanischen-militaers-a-afcff98f-fdf4-4e59-95a8-3a7f28ddd9b8#ref=rss",
-    "https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-   ],
-   "punkte": 16,
-   "text": "Donald Trump bezeichnet die US‑Notenbank als den größten und gefährlichsten Feind der USA, was die politische Unsicherheit rund um die Geldpolitik erhöht. Die damit verbundene Marktvolatilität könnte riskante Anlagen belasten, während sichere Häfen wie Gold profitieren könnten.",
-   "positiv": [
-    "Gold",
-    "sichere Hafen‑Anlagen"
-   ],
-   "negativ": [
-    "US‑Aktien",
-    "US‑Anleihen (bei steigender Volatilität)"
-   ]
-  },
-  {
-   "id": "965b97da",
-   "titel": "Dax aktuell: Dax verteidigt Gewinne der Weihnachtsrally – beste Serie seit Juni",
-   "anriss": "Viele Börsianer haben ihre Bücher für das nun endende Börsenjahr bereits geschlossen. Die verbliebenen Marktakteure treiben den Dax den siebten Tag in Folge an.",
+   "id": "2eb8fa79",
+   "titel": "Dax aktuell: Dax sieben Tage in Folge im Plus – Längste Serie seit einem Jahr",
+   "anriss": "Viele Börsianer haben ihre Bücher für das nun endende Börsenjahr bereits geschlossen. Die verbliebenen Marktakteure bescheren dem Dax eine siebentägige Gewinnserie.",
    "region": "dach",
    "quellen": [
     "Handelsblatt Finanzen",
+    "Tagesschau Wirtschaft",
     "manager magazin"
    ],
    "anzahl": 4,
    "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-zeigt-sich-stabil-beste-serie-seit-juni/100280791.html",
+    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-sieben-tage-in-folge-im-plus-laengste-serie-seit-einem-jahr/100280791.html",
     "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html",
-    "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-die-weihnachtsrally-hat-die-marktstimmung-komplett-gedreht/100278383.html",
+    "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
     "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-mit-moderaten-gewinnen-aktien-von-infineon-und-aixtron-gefragt-a-b505fe68-7c10-4d26-9e3b-03268d569379#ref=rss"
    ],
-   "punkte": 15,
-   "text": "Der DAX verteidigt seine Weihnachtsrallye und verzeichnet seit sieben Tagen steigende Kurse – die längste Aufwärtsserie seit Juni. Das deutet auf anhaltende Kaufkraft im deutschen Aktienmarkt hin, obwohl das Jahresende naht.",
+   "punkte": 16,
+   "text": "Der DAX verzeichnet seit sieben Handelstagen Gewinne – die längste Aufwärtsserie seit einem Jahr. Marktteilnehmer, die ihre Positionen bereits geschlossen haben, verpassen die aktuelle Kursentwicklung.",
    "positiv": [
-    "DAX‑Komponenten",
-    "deutsche Aktien"
+    "DAX",
+    "Deutsche Großunternehmen"
    ],
-   "negativ": []
+   "negativ": [
+    "Geschlossene Positionen/Short‑Positionen"
+   ]
   },
   {
-   "id": "43f40682",
-   "titel": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-   "anriss": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 316 # Comments: 174",
-   "region": "global",
+   "id": "7ab9a516",
+   "titel": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
+   "anriss": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
+   "region": "dach",
    "quellen": [
-    "Hacker News Top"
+    "FAZ Wirtschaft",
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
    ],
-   "anzahl": 12,
+   "anzahl": 4,
    "links": [
-    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-    "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "https://openuncensored.com",
-    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-    "https://www.yanirnulman.com/humane"
+    "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
+    "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/unternehmer-krone-zur-afd-und-regierung-ich-halte-eine-brandmauer-fuer-falsch-accg-201633072.html",
+    "https://www.manager-magazin.de/unternehmen/boerse-apple-ist-wertvollster-konzern-der-welt-sap-rutscht-ab-a-912b85e7-7bf4-46af-91ba-442bb774f2b0#ref=rss"
    ],
-   "punkte": 14,
-   "text": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 316 # Comments: 174",
-   "positiv": [],
-   "negativ": []
+   "punkte": 16,
+   "text": "US‑Technologiekonzerne wie Apple, Alphabet und Microsoft dominieren weiterhin die weltweiten Börsen und treiben den US‑Markt nach oben. Europäische Unternehmen, insbesondere in Deutschland, verlieren an relativer Bewertung und Marktanteil.",
+   "positiv": [
+    "US‑Tech‑Aktien",
+    "NASDAQ"
+   ],
+   "negativ": [
+    "Europäische Aktien",
+    "Deutsche Unternehmen"
+   ]
   },
   {
    "id": "d1641b3f",
@@ -231,9 +185,15 @@
     "https://www.manager-magazin.de/finanzen/immobilien/immobilien-krise-wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-7f9de205-7870-4798-9f09-c91dc3f334b8#ref=rss"
    ],
    "punkte": 13,
-   "text": "Der Erschwinglichkeitsindex von Interhyp und IW überrascht mit guten Aussichten für Kaufinteressierte. Zwischen den einzelnen Regionen gibt es aber erhebliche Unterschiede.",
-   "positiv": [],
-   "negativ": []
+   "text": "Steigende Zinsen drücken die Immobilienpreise, wodurch die Erschwinglichkeit von Eigenheimen laut Interhyp‑ und IW‑Index zunimmt. Die Preisrückgänge variieren stark zwischen den Regionen.",
+   "positiv": [
+    "Erschwinglichkeit von Eigenheimen",
+    "Kaufinteressenten"
+   ],
+   "negativ": [
+    "Immobilienpreise",
+    "Bestandsimmobilien‑Wert"
+   ]
   },
   {
    "id": "acbb7ff9",
@@ -257,6 +217,26 @@
    "negativ": []
   },
   {
+   "id": "ea819274",
+   "titel": "Geldhäuser: Drei niederländische Banken sperren Online-Dienste wegen Sorge vor Cyberangriffen",
+   "anriss": "Wegen der Gefahr, die von Hackerangriffen ausgeht, sperren die niederländischen Banken NIBC, Ayvens und BNG ihre Plattformen. Die EZB rät Bürgerinnen und Bürgern Bargeld zu Hause zu haben.",
+   "region": "dach",
+   "quellen": [
+    "Handelsblatt Finanzen",
+    "heise"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-drei-niederlaendische-banken-sperren-dienste-nach-cyber-bedrohungen/100280867.html",
+    "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-hackerangriffe-auf-finanzfirmen-sorgen-weiter-fuer-stoerungen/100280638.html",
+    "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+   ],
+   "punkte": 12,
+   "text": "Wegen der Gefahr, die von Hackerangriffen ausgeht, sperren die niederländischen Banken NIBC, Ayvens und BNG ihre Plattformen. Die EZB rät Bürgerinnen und Bürgern Bargeld zu Hause zu haben.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
    "id": "6c9ccb57",
    "titel": "Übernahme: Commerzbank-Aufsichtsräte wehren sich gegen Abwahl bei Unicredit-Hauptversammlung",
    "anriss": "Im Machtkampf mit Unicredit wehrt sich der Commerzbank-Aufsichtsrat gegen seine geplante Ablösung. Er fürchtet einen zu großen Einfluss der italienischen Großbank.",
@@ -275,12 +255,33 @@
    "text": "Im Machtkampf mit Unicredit wehrt sich der Commerzbank-Aufsichtsrat gegen seine geplante Ablösung. Er fürchtet einen zu großen Einfluss der italienischen Großbank.",
    "positiv": [],
    "negativ": []
+  },
+  {
+   "id": "d3e22ca8",
+   "titel": "A 26-year-old glibc bug that gives you root without a password",
+   "anriss": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 242 # Comments: 60",
+   "region": "global",
+   "quellen": [
+    "Hacker News Top"
+   ],
+   "anzahl": 9,
+   "links": [
+    "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "https://osano.ai/words/anthropic-is-evil",
+    "https://380kv.eu/",
+    "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "https://github.com/simeronAI/marlin"
+   ],
+   "punkte": 11,
+   "text": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 242 # Comments: 60",
+   "positiv": [],
+   "negativ": []
   }
  ],
  "ketten": [],
  "gegenthese": {
-  "konsens": "Markt favorisiert US‑Technologie‑ und KI‑Aktien, sieht DAX‑Gewinne als kurzfristige Rallye, erwartet weiter fallende Immobilienpreise, betrachtet Eigenvorsorge als fehleranfällig, und beobachtet politischen Druck auf die Fed.",
-  "gegen": "US‑KI‑Boom könnte überbewertet sein, europäische Unternehmen könnten regulatorische Vorteile nutzen, DAX‑Rallye könnte sich fortsetzen, Immobilienpreise stabilisieren, Eigenvorsorge bei guter Diversifikation erfolgreich sein, Fed‑Unabhängigkeit bleibt erhalten."
+  "konsens": "Derzeit herrscht Optimismus für US‑Technologie‑ und KI‑Aktien, während europäische Märkte und Immobilien als moderat‑riskant gelten; Selbstverwaltung der Altersvorsorge wird als fehleranfällig angesehen.",
+  "gegen": "Gegenargument: Die Bewertung von US‑KI‑Unternehmen ist stark überdehnt, die DAX‑Rallye ist historisch kurz, und steigende Zinsen könnten die Erholung am Immobilienmarkt wieder bremsen."
  },
  "matrix": [
   {
@@ -419,7 +420,7 @@
     ],
     [
      "Newsletter",
-     "in 2 Clustern"
+     "in 1 Clustern"
     ],
     [
      "Reddit",
@@ -434,12 +435,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmeinung ist stark positiv (25 Kauf, 1 Halten, 2 Verkauf), was das Vertrauen in die Geschäftsaussichten widerspiegelt. Umsatzwachstum von +23 % und ein moderates KGV von 15,5 deuten auf solide Ertragskraft hin. Die vier Segmente bieten Diversifikation und profitieren von der Energiewende.",
-   "dagegen": "Ein Risiko besteht in der Abhängigkeit von Gas‑ und Dampfturbinen, wo Preis‑ und Nachfrageschwankungen die Margen drücken können. Fehlende Insider‑Meldungen und keine Short‑Positionen lassen Zweifel an verborgenen Problemen aufkommen. Hohe Investitionskosten in Wind‑ und Grid‑Projekte könnten die Bilanz belasten.",
+   "dafuer": "Die Analystenmeinung ist eindeutig positiv: 25 Kauf‑Empfehlungen, nur ein Halten und zwei Verkäufe. Das Kurs‑Ziel von 190 € liegt über dem aktuellen Kurs, das KGV von 15,5 erscheint moderat, und das Umsatzwachstum von +23 % signalisiert starkes Top‑Line‑Momentum.",
+   "dagegen": "Gegenargumente: Das Kurs‑Ziel von 190 € setzt starkes Wachstum voraus, das bei schwankender Gasnachfrage und Lieferkettenproblemen bei Siemens Gamesa fragil sein könnte. Reddit‑Erwähnungen fehlen, was auf geringes Retail‑Interesse hindeutet, und die geringe Insider‑Aktivität lässt keine zusätzlichen Informationsvorteile erkennen.",
    "katalysatoren": [
-    "Auslieferung der nächsten Generation von Gasturbinen (z. B. SG 8.0) im Q1 2025",
-    "Großaufträge im Grid‑Technologies‑Segment für erneuerbare Netzintegration",
-    "Ergebnisse der Offshore‑Wind‑Auftragsbücher von Siemens Gamesa im Q4 2024"
+    "Q3‑2026 Ergebnisveröffentlichung",
+    "Auftragseingang für Offshore‑Windanlagen bei Siemens Gamesa",
+    "EU‑Förderprogramme für Netzausbau und Wasserstoff"
    ]
   },
   "RHM.DE": {
@@ -450,7 +451,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "40.1 Mrd"
+     "40.2 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -487,9 +488,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Die Rheinmetall‑AG profitiert von anhaltend hohen Rüstungsausgaben in Deutschland und Europa, einem robusten Auftragsbestand in den Segmenten Vehicle Systems und Weapon & Ammunition sowie einem Umsatzwachstum von 36 % im letzten Geschäftsjahr. Das Unternehmen verfügt über technologische Führungspositionen und langfristige Lieferverträge, die stabile Cashflows unterstützen.",
+   "dagegen": "Das aktuelle KGV von 18,6 liegt über dem Branchendurchschnitt, was die Bewertung relativ teuer macht. Rheinmetall ist stark von staatlichen Rüstungsetats abhängig; bei politischen Kurswechseln oder Budgetkürzungen könnte die Auftragslage sinken. Zudem birgt die Konzentration auf Verteidigungstechnologie ein regulatorisches Risiko.",
+   "katalysatoren": [
+    "Erhöhung des deutschen Verteidigungsbudgets 2025",
+    "Gewinnung eines Großauftrags für Leopard‑2‑Modernisierung",
+    "Quartalsbericht Q1 2025 mit erwarteter Umsatzsteigerung"
+   ]
   },
   "ASML.AS": {
    "ticker": "ASML.AS",
@@ -499,11 +504,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "501.0 Mrd"
+     "500.0 Mrd"
     ],
     [
      "KGV (erw.)",
-     "22,8"
+     "22,7"
     ],
     [
      "Umsatzwachstum",
@@ -536,13 +541,9 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmehrheit (38 Kauf‑Empfehlungen) signalisiert starkes Vertrauen. ASML verzeichnet ein Umsatzwachstum von +55 % und hält mit 22,8‑fachem KGV ein moderates Bewertungsniveau für ein Technologieführer. Marktführer im EUV‑Lithografie‑Segment, hohe Marktkapitalisierung (501 Mrd €) und stabile Auftragslage stärken das Bild.",
-   "dagegen": "Trotz starkem Wachstum bleibt das Unternehmen stark zyklisch abhängig von der Halbleitnachfrage, die bei Abschwächungen schnell sinken kann. Das KGV von 22,8 ist im Vergleich zu Peer‑Group‑Durchschnitt hoch. Lieferkettenengpässe bei kritischen Komponenten und das Fehlen von Insider‑Transaktionen erhöhen das Risiko.",
-   "katalysatoren": [
-    "Q4‑2026 Auslieferung der nächsten Generation NXE:3400 EUV‑Werkzeuge",
-    "Einführung von High‑NA EUV‑Systemen ab 2027",
-    "Verstärkte Nachfrage aus KI‑ und Automotive‑Halbleitern durch neue Kundenaufträge"
-   ]
+   "dafuer": "",
+   "dagegen": "",
+   "katalysatoren": []
   },
   "SU.PA": {
    "ticker": "SU.PA",
@@ -552,11 +553,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "139.5 Mrd"
+     "140.1 Mrd"
     ],
     [
      "KGV (erw.)",
-     "18,8"
+     "18,9"
     ],
     [
      "Umsatzwachstum",
@@ -574,7 +575,7 @@
     ],
     [
      "Newsletter",
-     "in 13 Clustern"
+     "in 15 Clustern"
     ],
     [
      "Reddit",
@@ -589,9 +590,13 @@
      "1648,06 % ueber 1700 Halter"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "Dafür spricht die solide Marktposition von Schneider Electric mit einer Marktkapitalisierung von 140 Mrd. €, ein erwartetes KGV von 18,9 und ein Umsatzwachstum von 10 % im letzten Jahr. Die breite Produktpalette in Energie‑Management, Industrie‑Automation und Smart‑Building‑Lösungen profitiert von der globalen Energiewende.",
+   "dagegen": "Entgegen steht das extrem hohe Short‑Interest von über 1.600 % der Aktionäre, was auf erhebliche Bedenken hinsichtlich der Bewertung oder zukünftiger Ertragsentwicklung hindeutet. Zudem gibt es keine Insider‑Meldungen, und 5 Analysten halten die Aktie nur neutral, was ein divergierendes Bild erzeugt.",
+   "katalysatoren": [
+    "Q3‑Ergebnisbericht (voraussichtlich im Oktober) mit Fokus auf Umsatz‑ und Margenentwicklung",
+    "Markteinführung der neuen IoT‑Plattform für Smart‑Building‑Steuerungen",
+    "Abschluss der geplanten Übernahme eines Mikro‑Grid‑Anbieters im zweiten Halbjahr"
+   ]
   },
   "GEV": {
    "ticker": "GEV",
@@ -601,11 +606,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "215.8 Mrd"
+     "214.2 Mrd"
     ],
     [
      "KGV (erw.)",
-     "30,7"
+     "30,5"
     ],
     [
      "Umsatzwachstum",
@@ -650,11 +655,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "29.2 Mrd"
+     "28.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "40,0"
+     "39,5"
     ],
     [
      "Umsatzwachstum",
@@ -699,11 +704,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "73.8 Mrd"
+     "72.9 Mrd"
     ],
     [
      "KGV (erw.)",
-     "12,7"
+     "12,5"
     ],
     [
      "Umsatzwachstum",
@@ -748,11 +753,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.412.3 Mrd"
+     "3.362.6 Mrd"
     ],
     [
      "KGV (erw.)",
-     "8,5"
+     "8,4"
     ],
     [
      "Umsatzwachstum",
@@ -791,6 +796,24 @@
   }
  },
  "shorts": [
+  {
+   "land": "NL",
+   "halter": "Actus Ray Partners Limited",
+   "emittent": "NSI N.V.",
+   "prozent": 0.7,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "Algert Global, LLC",
+   "emittent": "Fugro N.V.",
+   "prozent": 0.6,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
   {
    "land": "NL",
    "halter": "Algert Global, LLC",
@@ -1042,28 +1065,10 @@
    "datum": "2019-06-10",
    "status": "aufgestockt",
    "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "GUEVOURA FUND LTD",
-   "emittent": "HAMMERSON PLC",
-   "prozent": 13.78,
-   "datum": "2020-09-24",
-   "status": "aufgestockt",
-   "zuvor": 0.57
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.68,
-   "datum": "2019-06-07",
-   "status": "aufgestockt",
-   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 1,
+  "neu_diese_woche": 3,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
@@ -1099,8 +1104,80 @@
    "was": "FOMC Press Release",
    "konsens": "",
    "wucht": "hoch"
+  },
+  {
+   "datum": "2027-01-01",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2027-01-02",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2027-01-03",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2027-01-04",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2027-01-05",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2027-01-06",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2027-01-07",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2027-01-08",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
+  },
+  {
+   "datum": "2027-01-09",
+   "zeit": "",
+   "region": "us",
+   "was": "FOMC Press Release",
+   "konsens": "",
+   "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 134,
+ "meldungen_gesamt": 125,
  "llm_aktiv": false
 }
