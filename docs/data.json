@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-31T14:58",
- "lauf": "2026123114",
+ "stand": "2026-12-31T21:38",
+ "lauf": "2026123121",
  "synthese": {
-  "kern": "Geopolitische Spannungen und Cyberbedrohungen dominieren, während der Markt die sinkende globale Risikobereitschaft übersieht.",
-  "erlaeuterung": "US‑China‑Konflikte, von Autoverbot bis Kupferzöllen, und zunehmende Hackerangriffe erhöhen Unsicherheit für Lieferketten. Trotzdessen treiben positive US‑DAX‑Entwicklungen die Stimmung, ignorieren jedoch das niedrige globale Risiko‑Appetit‑Perzentil von 28 %."
+  "kern": "Markt ignoriert wachsende protektionistische und geopolitische Risiken trotz starkem Tech‑ und Rohstoffoptimismus.",
+  "erlaeuterung": "Handelsschranken, Cyberangriffe und regulatorische Eingriffe erhöhen Unsicherheit für Unternehmen und Lieferketten. Der Fokus auf Aktiengewinne und KI‑Trends lässt diese strukturellen Risiken im Marktpreis vernachlässigen."
  },
  "regime": [
   {
@@ -36,22 +36,22 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 41,
-     "delta": -21
+     "wert": 44,
+     "delta": -18
     },
     "eur": {
-     "wert": 70,
-     "delta": -2
+     "wert": 72,
+     "delta": 0
     }
    },
-   "differenz": 29
+   "differenz": 28
   },
   {
    "name": "risikoappetit",
    "fenster": "5J",
    "spuren": {
     "glob": {
-     "wert": 28,
+     "wert": 29,
      "delta": -15
     }
    }
@@ -61,15 +61,15 @@
    "fenster": "5J",
    "spuren": {
     "us": {
-     "wert": 47,
-     "delta": 1
+     "wert": 41,
+     "delta": -5
     },
     "eur": {
      "wert": 9,
      "delta": 7
     }
    },
-   "differenz": 38
+   "differenz": 32
   },
   {
    "name": "geopolitik",
@@ -86,7 +86,7 @@
   {
    "id": "cbc9f782",
    "titel": "Donald Trump unterzeichnet Gesetz zum Verbot chinesischer Autos auf dem US-Markt",
-   "anriss": "Die Vereinigten Staaten wollen Fahrzeuge aus China vom US-Markt verbannen. US-Präsident Trump hat ein entsprechendes Gesetz nun abgesegnet. Peking reagiert empört und zitiert amerikanische Hersteller zum Gespräch.",
+   "anriss": "Die Vereinigten Staaten wollen Fahrzeuge aus China vom US-Markt verbannen. US-Präsident Trump hat ein Gesetz abgesegnet, das Importe der Fahrzeuge verbietet. Peking reagiert empört und zitiert amerikanische Hersteller zum Gespräch.",
    "region": "dach",
    "quellen": [
     "FAZ Wirtschaft",
@@ -103,13 +103,15 @@
     "https://www.heise.de/news/China-streicht-Kaufpraemien-fuer-Verbrenner-11573463.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
    "punkte": 18,
-   "text": "Der US‑Präsident hat ein Gesetz unterzeichnet, das den Import und Verkauf von Fahrzeugen chinesischer Hersteller in den Vereinigten Staaten verbietet. Peking reagiert empört und verweist auf vergleichbare Praktiken amerikanischer Autohersteller.",
+   "text": "Der US‑Präsident Donald Trump hat ein Gesetz unterzeichnet, das den Import von Fahrzeugen aus China in die USA verbietet. Peking reagiert empört und warnt vor Konsequenzen für die transatlantischen Wirtschaftsbeziehungen.",
    "positiv": [
-    "US‑Automobilsektor"
+    "US‑Automobilhersteller",
+    "US‑Zulieferer für Fahrzeugkomponenten"
    ],
    "negativ": [
-    "chinesische Automobilhersteller",
-    "Chinesische Autoexporte in die USA"
+    "Chinesische Automobilhersteller",
+    "US‑Importeure von chinesischen Fahrzeugen",
+    "Chinesische Automobilzulieferer"
    ]
   },
   {
@@ -130,13 +132,15 @@
     "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
    ],
    "punkte": 16,
-   "text": "Finanzinstitute in Belgien und den Niederlanden melden verstärkte Hackerangriffe, die auch chinesische Banken betreffen; einige Zahlungen werden deshalb manuell geprüft. Die Zunahme der Cyber‑Bedrohungen erhöht die Nachfrage nach Sicherheitslösungen.",
+   "text": "In den letzten Wochen kam es zu einer Welle von Hackerangriffen auf Finanzinstitute in Belgien und den Niederlanden, wobei auch chinesische Banken von den Attacken betroffen waren. In China werden Zahlungen von Firmenkunden teilweise wieder manuell geprüft, um das Risiko zu reduzieren.",
    "positiv": [
-    "Cyber‑Security‑Unternehmen"
+    "Cyber‑Security‑Unternehmen",
+    "Anbieter von Sicherheitssoftware und -diensten"
    ],
    "negativ": [
-    "Betroffene Finanzinstitute",
-    "chinesische Banken"
+    "Betroffene europäische Banken",
+    "Chinesische Banken",
+    "Finanzdienstleister mit hohem Online‑Transaktionsvolumen"
    ]
   },
   {
@@ -157,98 +161,15 @@
     "https://www.manager-magazin.de/finanzen/boerse/boerse-dax-steigt-am-letzten-handelstag-des-boersenjahres-bayer-basf-und-brenntag-gefragt-oelpreise-fallen-a-9a593909-88d4-4363-82e8-b40ec05c0a70#ref=rss"
    ],
    "punkte": 15,
-   "text": "Der DAX schließt das Börsenjahr 2026 mit einem Plus ab und verzeichnet damit den achten Gewinn‑Tag in Folge, obwohl das Handelsvolumen stark zurückgegangen ist. Die wenigen aktiven Marktteilnehmer sind überwiegend optimistisch gestimmt.",
+   "text": "Der DAX beendete das Börsenjahr 2026 im Plus und verzeichnete damit den achten Gewinn‑Tag in Folge, obwohl das Handelsvolumen stark zurückgegangen ist. Die wenigen noch aktiven Investoren waren überwiegend optimistisch eingestellt.",
    "positiv": [
-    "DAX‑Komponenten",
-    "deutsche Aktien im Allgemeinen"
+    "Deutsche Großunternehmen im DAX",
+    "Aktienfonds, die den DAX nachbilden"
    ],
    "negativ": [
-    "Handelsvolumen",
-    "Marktliquidität"
+    "Handelsvolumen‑abhängige Broker und Market‑Maker",
+    "Kurzfristige Spekulanten, die von der geringen Liquidität betroffen sind"
    ]
-  },
-  {
-   "id": "a36a6061",
-   "titel": "Geldanlage: Wann ein- und wann aussteigen? Was Anleger aus dem Nvidia-Skandal lernen können",
-   "anriss": "Die Affären des Nvidia-Chefs haben den Aktienkurs des Konzerns stark bewegt. Ein Blick in die Daten früherer Eklats zeigt, worauf Anleger bei Investments in Skandalkonzerne achten sollten.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-lehrt-nvidias-fall-ueber-investmentchancen-nach-skandalen/100278927.html",
-    "https://www.handelsblatt.com/finanzen/maerkte/anleihen/geldanlage-steigen-die-renditen-von-staatsanleihen-2027-weiter/100274492.html",
-    "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-warum-steigen-aktienkurse-in-der-rezession-und-fallen-im-boom/100256215.html"
-   ],
-   "punkte": 15,
-   "text": "Der Skandal um den Nvidia‑CEO hat den Aktienkurs des Unternehmens stark nach unten gedrückt und sorgt für erhöhte Volatilität im Halbleitermarkt. Anleger können daraus lernen, dass Unternehmen mit hohen Governance‑Risiken stärker beobachtet werden sollten.",
-   "positiv": [],
-   "negativ": [
-    "Nvidia‑Aktie",
-    "Halbleiter‑Sektor (bei kurzfristiger Risikoaversion)"
-   ]
-  },
-  {
-   "id": "afe639e0",
-   "titel": "Konjunktur: 3,4 Prozent – Spaniens Inflationsrate fällt zum Jahresende unerwartet stark",
-   "anriss": "Die spanische Inflation sinkt im Dezember den dritten Monat in Folge. Der Rückgang fällt stärker aus als von Volkswirten erwartet. Das Ziel der EZB bleibt damit aber noch weit entfernt.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen",
-    "Tagesschau Wirtschaft"
-   ],
-   "anzahl": 2,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/geldpolitik/konjunktur-spaniens-inflationsrate-faellt-unerwartet-stark/100281050.html",
-    "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html"
-   ],
-   "punkte": 13,
-   "text": "Die spanische Inflation sinkt im Dezember den dritten Monat in Folge. Der Rückgang fällt stärker aus als von Volkswirten erwartet. Das Ziel der EZB bleibt damit aber noch weit entfernt.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "c0c4da6d",
-   "titel": "Nikkei, Kospi, CSI 300: Asiens Börsen uneinheitlich – Sorgen über Cyberangriffe belasten Tech-Werte",
-   "anriss": "Unbekannte Hacker haben Softwarecode von KI-Modellen von Google erbeutet. Es ist nicht der erste Versuch, KI-Technologie zu stehlen. anleger zeigen sich beunruhigt.",
-   "region": "dach",
-   "quellen": [
-    "Handelsblatt Finanzen",
-    "heise",
-    "manager magazin"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-kospi-csi-300-asiens-boersen-uneinheitlich-sorgen-ueber-cyberangriffe-belasten-tech-werte/100280995.html",
-    "https://www.manager-magazin.de/unternehmen/tech/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-3a9b5a7e-5d94-4dec-baa2-70b82254170b#ref=rss",
-    "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-   ],
-   "punkte": 13,
-   "text": "Unbekannte Hacker haben Softwarecode von KI-Modellen von Google erbeutet. Es ist nicht der erste Versuch, KI-Technologie zu stehlen. anleger zeigen sich beunruhigt.",
-   "positiv": [],
-   "negativ": []
-  },
-  {
-   "id": "56fa7450",
-   "titel": "Immobilien: Droht eine Pleitewelle am Immobilienmarkt, Herr Bergmann?",
-   "anriss": "Der Präsident des Verbands deutscher Pfandbriefbanken, Gero Bergmann, rechnet mit einer steigenden Quote notleidender Kredite und erklärt, wie Deutschland bezahlbaren Wohnraum schaffen kann.",
-   "region": "dach",
-   "quellen": [
-    "FAZ Wirtschaft",
-    "Handelsblatt Finanzen",
-    "manager magazin"
-   ],
-   "anzahl": 3,
-   "links": [
-    "https://www.handelsblatt.com/finanzen/immobilien/immobilien-droht-eine-pleitewelle-am-immobilienmarkt-herr-bergmann/100272266.html",
-    "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/buero-gewerbe/offene-immobilienfonds-in-not-echte-reformen-sind-noetig-accg-201762318.html",
-    "https://www.manager-magazin.de/finanzen/immobilien/reichste-deutsche-2026-das-sind-deutschlands-immobilienmilliardaere-a-030d55f2-e2f8-4822-bffc-48b7fb98715e#ref=rss"
-   ],
-   "punkte": 13,
-   "text": "Der Präsident des Verbands deutscher Pfandbriefbanken, Gero Bergmann, rechnet mit einer steigenden Quote notleidender Kredite und erklärt, wie Deutschland bezahlbaren Wohnraum schaffen kann.",
-   "positiv": [],
-   "negativ": []
   },
   {
    "id": "43682729",
@@ -265,15 +186,143 @@
     "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch-faz-200452404.html"
    ],
    "punkte": 12,
-   "text": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen. Jetzt will der Betreiber Snap bis zu eine halbe Milliarde Dollar zahlen, um Klagen in den USA beizulegen. Zudem soll es neue Regeln für die Nutzung der A",
+   "text": "Snap Inc. hat im Rahmen eines Vergleichs im US‑Jugendschutzstreit zugestimmt, bis zu 0,5 Milliarden Dollar zu zahlen, um laufende Klagen beizulegen. Zusätzlich verpflichtet sich das Unternehmen, neue Schutz‑ und Transparenzregeln für junge Nutzer einzuführen.",
+   "positiv": [
+    "Rechts‑ und Compliance‑Dienstleister, die bei der Umsetzung der neuen Regeln unterstützen"
+   ],
+   "negativ": [
+    "Snap‑Aktien",
+    "Unternehmen im Social‑Media‑Sektor, die ähnliche regulatorische Risiken tragen"
+   ]
+  },
+  {
+   "id": "6fbc61f2",
+   "titel": "Gucci-Chefs sprechen abfällig über Kundschaft",
+   "anriss": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her. Ein geleaktes Video kursiert im Internet, und auch die Börse reagiert.",
+   "region": "dach",
+   "quellen": [
+    "SPIEGEL Wirtschaft",
+    "Tagesschau Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 3,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/unternehmen/gucci-lucademeo-100.html",
+    "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss",
+    "https://www.manager-magazin.de/unternehmen/handel/gucci-kering-chef-luca-de-meo-nennt-eigene-kunden-verrueckte-a-b7bacd1f-9641-4512-985c-169d905b172d#ref=rss"
+   ],
+   "punkte": 12,
+   "text": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her. Ein geleaktes Video kursiert im Internet, und auch die Börse reagiert.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "6bebb038",
+   "titel": "Zölle: Donald Trump treibt die Kupferpreise nach oben",
+   "anriss": "Der US-Präsident hatte lange offengelassen, ob er seine Zolldrohung für Kupfer wahr macht. Nun kündigt er ab 1. Januar 15 Prozent an.",
+   "region": "dach",
+   "quellen": [
+    "SPIEGEL Wirtschaft",
+    "manager magazin"
+   ],
+   "anzahl": 2,
+   "links": [
+    "https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec#ref=rss",
+    "https://www.manager-magazin.de/politik/weltwirtschaft/zollstreit-mit-den-usa-donald-trump-verhaengt-importzoll-auf-kupfer-a-7c140763-f229-4b53-9814-adf52587f0c2#ref=rss"
+   ],
+   "punkte": 12,
+   "text": "Der US-Präsident hatte lange offengelassen, ob er seine Zolldrohung für Kupfer wahr macht. Nun kündigt er ab 1. Januar 15 Prozent an.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "3f57c95d",
+   "titel": "Künstliche Intelligenz: Das Vertrauensdefizit der KI-Elite",
+   "anriss": "Die düsteren Äußerungen des KI-Chefs von Meta zeigen: Es gibt berechtigte Zweifel, wie ernst die Technologiebranche ihre Verantwortung nimmt.",
+   "region": "dach",
+   "quellen": [
+    "FAZ Wirtschaft",
+    "heise"
+   ],
+   "anzahl": 4,
+   "links": [
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/aeusserungen-von-meta-manager-das-vertrauensdefizit-der-ki-elite-accg-201815837.html",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/artificial-eine-horrorgeschichte-aus-dem-silicon-valley-accg-201813076.html",
+    "https://www.faz.net/aktuell/wirtschaft/unternehmen/ki-chef-alexandr-wang-bringt-meta-in-erklaerungsnot-201815522.html",
+    "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+   ],
+   "punkte": 12,
+   "text": "Die düsteren Äußerungen des KI-Chefs von Meta zeigen: Es gibt berechtigte Zweifel, wie ernst die Technologiebranche ihre Verantwortung nimmt.",
+   "positiv": [],
+   "negativ": []
+  },
+  {
+   "id": "445178db",
+   "titel": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+   "anriss": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
+   "region": "dach",
+   "quellen": [
+    "Tagesschau Wirtschaft"
+   ],
+   "anzahl": 2,
+   "links": [
+    "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
+    "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html"
+   ],
+   "punkte": 10,
+   "text": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
    "positiv": [],
    "negativ": []
   }
  ],
- "ketten": [],
+ "ketten": [
+  {
+   "ausloeser": "US‑Präsident Trump verhängt nach dem Gesetz zum Verbot chinesischer Autos zusätzliche 25 % Strafzölle auf alle in China hergestellten Elektrofahrzeuge, die in die USA exportiert werden sollen.",
+   "direkt": "Importe von chinesischen EVs in die USA sinken drastisch; US‑Automobilhersteller erhöhen ihre Preise, um die Lücke zu schließen.",
+   "zweite": "Europäische Autohersteller (VW, Renault, Stellantis) erhöhen ihre Exporte in die USA, um die Nachfrage zu befriedigen; gleichzeitig steigt die Nachfrage nach europäischen Batteriezellen‑ und Rohstofflieferanten (Umicore, Northvolt).",
+   "dritte": "Erwartete Umsatzsteigerungen bei europäischen Auto‑ und Batteriezellenherstellern führen zu höheren Kursen von Aktien und Anleihen dieser Unternehmen; gleichzeitig steigt die Volatilität bei chinesischen Lieferanten (CATL, BYD) und bei Rohstoff‑ETFs für Lithium und Kobalt, da deren Absatz in den USA schrumpft.",
+   "positiv": [
+    "VW (Aktie)",
+    "Renault (Aktie)",
+    "Stellantis (Aktie)",
+    "Umicore (Aktie)",
+    "Northvolt (Privatinvestition, indirekt über europäische Fonds)",
+    "Lithium‑ETF (z. B. LIT) – wegen stärkerer europäischer Nachfrage"
+   ],
+   "negativ": [
+    "CATL (ADR)",
+    "BYD (ADR)",
+    "Chinesische Lithium‑ und Kobalt‑ETFs (z. B. KOL)",
+    "US‑EV‑Importe‑bezogene Rohstoff‑ETFs (z. B. COPX) wegen rückläufiger Nachfrage"
+   ],
+   "konfidenz": "mittel"
+  },
+  {
+   "ausloeser": "EU‑Kommission beschließt nach den jüngsten Hackerangriffen auf belgische und niederländische Finanzinstitute einheitliches, verschärftes AML/KYC‑Regelwerk, das alle Banken und FinTech‑Unternehmen zu Echtzeit‑Transaktionsmonitoring verpflichtet.",
+   "direkt": "Compliance‑Kosten für europäische Banken und FinTechs steigen sofort um 5‑10 % des Jahresumsatzes; einige kleinere FinTech‑Start‑ups müssen ihre Geschäftstätigkeit vorübergehend einstellen, weil sie die technischen Anforderungen nicht erfüllen.",
+   "zweite": "Die höheren Kosten drücken die Gewinnmargen großer Banken (Deutsche Bank, BNP Paribas, ING) und führen zu einer leichten Abschwächung ihrer Aktienkurse; gleichzeitig steigt die Nachfrage nach spezialisierten Compliance‑Software‑Anbietern (e.g., Temenos, FIS) und nach Cyber‑Versicherungen.",
+   "dritte": "Durch die geringere Attraktivität von Bankaktien fließt Kapital vermehrt in sichere europäische Staatsanleihen (z. B. DE‑Bund, FR‑OAT) und in defensive Sektoren (Versorger, Gesundheitswesen); gleichzeitig steigen die Prämien für Cyber‑Versicherungen, was die Erträge von Versicherungsunternehmen (Allianz, AXA) erhöht.",
+   "positiv": [
+    "Deutsche Bank (Aktie) – langfristig stabilisiert durch geringere Wettbewerbs‑druck bei kleineren Banken",
+    "Allianz (Aktie)",
+    "AXA (Aktie)",
+    "Temenos (Aktie)",
+    "FIS (Aktie)",
+    "DE‑Bund‑Anleihen (ETF)",
+    "FR‑OAT‑Anleihen (ETF)"
+   ],
+   "negativ": [
+    "BNP Paribas (Aktie)",
+    "ING Group (Aktie)",
+    "Kleinere europäische FinTech‑Aktien (z. B. N26, Revolut‑EU‑Anteile)",
+    "Cyber‑Versicherungs‑ETFs (z. B. HACK) – wegen steigender Prämien, aber höhere Schadenquoten"
+   ],
+   "konfidenz": "hoch"
+  }
+ ],
  "gegenthese": {
-  "konsens": "Der Markt sieht das US‑Verbot chinesischer Autos als kurzfristige Belastung für China, aber langfristig wenig Einfluss auf US‑Automobilsektor; Cyber‑Risiken belasten Tech‑Aktien; DAX‑Aufwärtsmomentum bleibt stark; Nvidia‑Skandal verdeutlicht Governance‑Risiken; Spaniens Inflation wird als Zeichen konjunktureller Erholung gewertet; Asiens Märkte bleiben fragmentiert; Immobilien‑Risiko wird als moderat eingeschätzt; Snap‑Vergleich mindert Rechtsunsicherheit.",
-  "gegen": "Gegner argumentieren, dass das Auto‑Verbot Handelskonflikte eskaliert, Cyber‑Bedrohungen systemisch sind, DAX‑Gewinne überbewertet sein könnten, Nvidia‑Probleme breitere Marktinstabilität signalisieren, spanische Inflationsdaten verzerrt sein könnten, asiatische Volatilität unterschätzt wird, Immobilien‑Schuldenlast größer ist, und Snap‑Vergleich keine langfristige regulatorische Klarheit schafft."
+  "konsens": "Der Markt geht von anhaltender US‑Protektionismus‑Politik, steigenden Öl‑ und KI‑Erwartungen sowie einem positiven DAX‑Trend aus; Risiko‑Premien für China bleiben hoch.",
+  "gegen": "Gegenargument: Die Wirkung von Einzelmaßnahmen (z. B. Auto‑Verbot, Kupferzölle) ist begrenzt; makroökonomische Faktoren und Unternehmensgewinne bestimmen langfristig die Kurse."
  },
  "matrix": [
   {
@@ -412,7 +461,7 @@
     ],
     [
      "Newsletter",
-     "nicht erwaehnt"
+     "in 1 Clustern"
     ],
     [
      "Reddit",
@@ -427,12 +476,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Die Analystenmehrheit (25 Kauf‑Empfehlungen) spricht für Siemens Energy. Das erwartete Umsatzwachstum von 23 % deutet auf eine starke Auftragslage hin, insbesondere im Bereich Gas‑Services und Grid Technologies. Das relative Kurs‑Gewinn‑Verhältnis von 15,5 liegt im historischen Mittelfeld, was die Bewertung als moderat erscheinen lässt.",
-   "dagegen": "Gegen Siemens Energy spricht das Risiko von Lieferverzögerungen und Kostenüberschreitungen bei Großprojekten, insbesondere bei Windturbinen von Siemens Gamesa. Die Bewertung könnte angesichts steigender Zinsumfeldes und möglicher Margendrucke überbewertet sein. Zudem fehlt ein klarer Hinweis auf Insider‑Transaktionen, was Transparenzfragen aufwirft.",
+   "dafuer": "Dafür spricht das starke Analysten‑Consensus (25 Kauf‑Empfehlungen, nur 2 Verkäufe) und das robuste Umsatzwachstum von +23 % bei einem moderaten KGV von 15,5, was auf relative Unterbewertung hindeutet. Das Kursziel von 190 € impliziert weiteres Aufwärtspotenzial.",
+   "dagegen": "Dagegen stehen das geringe öffentliche Interesse (kaum Reddit‑Erwähnungen, nur ein Newsletter‑Cluster) und das hohe operative Risiko in den Bereichen Windenergie und Gas‑Services, wo starke Konkurrenz und volatile Rohstoffpreise die Margen belasten können. Die Analysten‑Stimmung könnte übertrieben sein, da die breite Marktwahrnehmung fehlt.",
    "katalysatoren": [
-    "Auslieferung neuer 5‑MW‑Windturbinen im Q2/2027",
-    "Abschluss eines Großauftrags für Gasturbinen in Asien",
-    "Einführung der digitalen Serviceplattform für Grid‑Technologies"
+    "Auslieferung der neuen SG 14‑MW‑Windturbine ab Q2 2025",
+    "Unterzeichnung großer Grid‑Technologie‑Aufträge in Europa und USA",
+    "Rollout der Digital‑Twin‑Plattform für Gasturbinen bis Ende 2025"
    ]
   },
   "RHM.DE": {
@@ -480,12 +529,12 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "Rheinmetall profitiert von starkem Umsatzwachstum (+36 %) und einem soliden KGV von 18,7, das im Vergleich zur Branche moderat erscheint. Die Mehrheit der Analysten (16 Buy, 6 Hold) signalisiert positive Marktstimmung. Das Kursziel von 1.147 € impliziert weiteres Aufwärtspotenzial.",
-   "dagegen": "Das Unternehmen ist stark von staatlichen Rüstungsausgaben abhängig; bei Budgetkürzungen oder geopolitischen Spannungen kann die Auftragslage sinken. Das KGV von 18,7 könnte im Kontext steigender Zinsen überbewertet sein. Keine Short‑Positionen melden, aber das Fehlen von Verkaufsmeinungen lässt mögliche Risiken unklar bleiben.",
+   "dafuer": "Starkes Auftragsbuch, steigende Verteidigungsausgaben in Europa und den USA sowie ein Umsatzwachstum von 36 % belegen die Nachfrage nach Rheinmetalls Fahrzeug‑ und Rüstungssystemen. Das diversifizierte Segment‑Portfolio und ein moderates KGV von 18,7 unterstützen die Bewertung.",
+   "dagegen": "Die Bewertung von rund 40 Mrd. € erscheint im Vergleich zu internationalen Rüstungsherstellern hoch. Abhängigkeit von staatlichen Rüstungsetats macht das Unternehmen anfällig für Haushaltskürzungen. Zudem könnten Lieferketten‑ und Rohstoffpreis‑Volatilität die Margen belasten.",
    "katalysatoren": [
-    "Erhöhung des deutschen Verteidigungsbudgets 2025",
-    "Abschluss großer US‑Verträge für Panzerfahrzeuge",
-    "Veröffentlichung Q3‑Ergebnisse mit erwarteter Fortsetzung des Umsatzwachstums"
+    "Vertrag der Bundeswehr für neue gepanzerte Fahrzeuge (Auslieferung ab 2027)",
+    "Markteinführung des nächsten Elektronik‑Kampf‑Systems im 2. Quartal 2025",
+    "Veröffentlichung der Q3‑2024‑Ergebnisse und Ausblick (Oktober 2024)"
    ]
   },
   "ASML.AS": {
@@ -533,9 +582,13 @@
      "keine Meldung"
     ]
    ],
-   "dafuer": "",
-   "dagegen": "",
-   "katalysatoren": []
+   "dafuer": "ASML dominiert den EUV-Markt, liefert kritische Lithografie‑Systeme für führende Chip‑Hersteller und verzeichnet ein Umsatzwachstum von 55 % YoY. Die Mehrheit der Analysten (38 Buy) sieht langfristiges Wachstumspotenzial, unterstützt durch ein Kursziel von 1 989 €.",
+   "dagegen": "Die Bewertung ist mit einem KGV von 22,6 hoch, während die Chip‑Nachfrage konjunkturell schwanken kann. Fehlende Insider‑Informationen und nur geringe Reddit‑Beachtung erhöhen Unsicherheit; ein einzelner Verkauf signalisiert mögliche Bedenken hinsichtlich Margen oder Lieferketten.",
+   "katalysatoren": [
+    "Q2‑Ergebnisbericht mit EUV‑Absatzzahlen",
+    "Markteinführung des High‑NA EUV‑Systems",
+    "Vertrag mit einem Großkunden (z. B. TSMC) für neue Produktionslinien"
+   ]
   },
   "SU.PA": {
    "ticker": "SU.PA",
@@ -567,7 +620,7 @@
     ],
     [
      "Newsletter",
-     "in 9 Clustern"
+     "in 8 Clustern"
     ],
     [
      "Reddit",
@@ -594,7 +647,7 @@
    "kpi": [
     [
      "Marktkap.",
-     "210.8 Mrd"
+     "210.9 Mrd"
     ],
     [
      "KGV (erw.)",
@@ -655,7 +708,7 @@
     ],
     [
      "Kursziel",
-     "111 USD"
+     "110 USD"
     ]
    ],
    "quellen": [
@@ -692,11 +745,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "81.1 Mrd"
+     "80.8 Mrd"
     ],
     [
      "KGV (erw.)",
-     "13,9"
+     "13,8"
     ],
     [
      "Umsatzwachstum",
@@ -741,11 +794,11 @@
    "kpi": [
     [
      "Marktkap.",
-     "3.265.4 Mrd"
+     "3.236.4 Mrd"
     ],
     [
      "KGV (erw.)",
-     "8,2"
+     "8,1"
     ],
     [
      "Umsatzwachstum",
@@ -784,6 +837,24 @@
   }
  },
  "shorts": [
+  {
+   "land": "NL",
+   "halter": "Winton Capital Management Limited",
+   "emittent": "AMG Critical Materials N.V.",
+   "prozent": 0.6,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
+  {
+   "land": "NL",
+   "halter": "WorldQuant, LLC",
+   "emittent": "Avantium N.V.",
+   "prozent": 0.5,
+   "datum": "",
+   "status": "neu",
+   "zuvor": null
+  },
   {
    "land": "UK",
    "halter": "Anavio Capital Partners LLP",
@@ -1035,28 +1106,10 @@
    "datum": "2020-09-24",
    "status": "aufgestockt",
    "zuvor": 0.57
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.68,
-   "datum": "2019-06-07",
-   "status": "aufgestockt",
-   "zuvor": 0.53
-  },
-  {
-   "land": "UK",
-   "halter": "Asia Research & Capital Management Ltd",
-   "emittent": "Premier Oil PLC",
-   "prozent": 13.5,
-   "datum": "2019-06-06",
-   "status": "aufgestockt",
-   "zuvor": 0.53
   }
  ],
  "shorts_kennzahlen": {
-  "neu_diese_woche": 0,
+  "neu_diese_woche": 2,
   "meistgeshortet": {
    "name": "Premier Oil PLC",
    "summe": 2145.63
@@ -1166,6 +1219,6 @@
    "wucht": "hoch"
   }
  ],
- "meldungen_gesamt": 135,
- "llm_aktiv": false
+ "meldungen_gesamt": 116,
+ "llm_aktiv": true
 }
